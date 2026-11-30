@@ -1,5 +1,5 @@
 {
- "gerado": "27/11/2026 às 13:20",
+ "gerado": "30/11/2026 às 16:11",
  "meses": [
   "2026-08",
   "2026-09",
@@ -11332,8 +11332,9 @@
       "8|Material de escritório": -1785.5,
       "2|Cancelamentos e estornos": -5300.0,
       "5|Diversos de operação": -5202.6,
-      "8|Pró-labore": -34000.0,
+      "8|Pró-labore": -26000.0,
       "8|Ajuda de custo": -6000.0,
+      "8|Gestor administrativo PJ": -8000.0,
       "6|FGTS e contribuições": -23199.129999999997,
       "6|Variável": -26655.0,
       "2|COFINS": -28885.36,
@@ -11396,8 +11397,9 @@
       "8|Material de escritório": 1,
       "2|Cancelamentos e estornos": 3,
       "5|Diversos de operação": 10,
-      "8|Pró-labore": 3,
+      "8|Pró-labore": 2,
       "8|Ajuda de custo": 3,
+      "8|Gestor administrativo PJ": 1,
       "6|FGTS e contribuições": 2,
       "6|Variável": 4,
       "2|COFINS": 1,
@@ -23260,7 +23262,7 @@
        "001/001"
       ],
       [
-       "8|Pró-labore",
+       "8|Gestor administrativo PJ",
        "30/09/2026",
        -8000,
        "GEORGE CARTAXO MENDES COSTA",
@@ -27593,11 +27595,11 @@
       "9|Outros de marketing": -4500.0,
       "11|Prestadores de servicos gerais": -33576.53,
       "5|Energia elétrica": -2019.55,
-      "8|Gestor administrativo PJ": -325.0,
+      "8|Gestor administrativo PJ": -8325.0,
       "8|Licenças e alvarás": -289.2,
       "6|Passagens aéreas da equipe": -605.0,
       "6|Uniformes, EPI e exames": -540.0,
-      "8|Pró-labore": -34000.0,
+      "8|Pró-labore": -26000.0,
       "8|Ajuda de custo": -6000.0,
       "2|Cancelamentos e estornos": -1069.92,
       "3|Taxa de cartão crédito": -11668.220000000001,
@@ -27661,11 +27663,11 @@
       "9|Outros de marketing": 1,
       "11|Prestadores de servicos gerais": 22,
       "5|Energia elétrica": 2,
-      "8|Gestor administrativo PJ": 1,
+      "8|Gestor administrativo PJ": 2,
       "8|Licenças e alvarás": 1,
       "6|Passagens aéreas da equipe": 1,
       "6|Uniformes, EPI e exames": 2,
-      "8|Pró-labore": 3,
+      "8|Pró-labore": 2,
       "8|Ajuda de custo": 3,
       "2|Cancelamentos e estornos": 2,
       "3|Taxa de cartão crédito": 178,
@@ -35519,7 +35521,7 @@
        "001/001"
       ],
       [
-       "8|Pró-labore",
+       "8|Gestor administrativo PJ",
        "31/10/2026",
        -8000,
        "GEORGE CARTAXO MENDES COSTA",
@@ -41314,7 +41316,7 @@
       "6|Remuneração PJ": -7000.0,
       "11|Prestadores de servicos gerais": -1150.0,
       "5|Água e esgoto": -1408.68,
-      "8|Pró-labore": -8000.0,
+      "8|Gestor administrativo PJ": -8000.0,
       "8|Ajuda de custo": -2000.0,
       "5|Reposição de utensílios": -2255.4,
       "6|Uniformes, EPI e exames": -564.9,
@@ -41365,7 +41367,7 @@
       "6|Remuneração PJ": 1,
       "11|Prestadores de servicos gerais": 2,
       "5|Água e esgoto": 1,
-      "8|Pró-labore": 1,
+      "8|Gestor administrativo PJ": 1,
       "8|Ajuda de custo": 1,
       "5|Reposição de utensílios": 2,
       "6|Uniformes, EPI e exames": 3,
@@ -43857,7 +43859,7 @@
        "001/013"
       ],
       [
-       "8|Pró-labore",
+       "8|Gestor administrativo PJ",
        "30/11/2026",
        -8000,
        "GEORGE CARTAXO MENDES COSTA",
@@ -59958,7 +59960,8 @@
       "8|Outras despesas administrativas": -551.6,
       "CC|Conta corrente YO Noronha - saída": -100000.0,
       "8|Ajuda de custo": -6000.0,
-      "8|Pró-labore": -34000.0,
+      "8|Gestor administrativo PJ": -8325.0,
+      "8|Pró-labore": -26000.0,
       "7|Seguros": -1059.8,
       "11|Frete de equipamentos e obra": -418.93,
       "6|FGTS e contribuições": -23199.129999999997,
@@ -59969,7 +59972,6 @@
       "4|Gelo e gases": -648.0,
       "8|Telefonia e internet": -119.96,
       "5|Energia elétrica": -1527.3,
-      "8|Gestor administrativo PJ": -325.0,
       "6|Variável": -21324.0,
       "13|Pagamento indevido / a maior": -340.0,
       "2|PIS": -6258.49,
@@ -60020,7 +60022,8 @@
       "8|Outras despesas administrativas": 1,
       "CC|Conta corrente YO Noronha - saída": 1,
       "8|Ajuda de custo": 3,
-      "8|Pró-labore": 3,
+      "8|Gestor administrativo PJ": 2,
+      "8|Pró-labore": 2,
       "7|Seguros": 1,
       "11|Frete de equipamentos e obra": 1,
       "6|FGTS e contribuições": 2,
@@ -60031,7 +60034,6 @@
       "4|Gelo e gases": 1,
       "8|Telefonia e internet": 1,
       "5|Energia elétrica": 1,
-      "8|Gestor administrativo PJ": 1,
       "6|Variável": 3,
       "13|Pagamento indevido / a maior": 1,
       "2|PIS": 1,
@@ -63144,7 +63146,7 @@
        ""
       ],
       [
-       "8|Pró-labore",
+       "8|Gestor administrativo PJ",
        "09/10/2026",
        -8000.0,
        "GEORGE CARTAXO MENDES COSTA",
@@ -69121,7 +69123,7 @@
       "4|Frete de insumos de alimentos e bebidas": -40160.91,
       "14|Artistas e couvert": -39644.600000000006,
       "5|Alojamento e ajuda de custo para moradia": -53200.0,
-      "8|Pró-labore": -34000.0,
+      "8|Pró-labore": -26000.0,
       "8|Ajuda de custo": -6000.0,
       "6|ISS | Permanência": -6437.18,
       "8|Contabilidade, jurídico e consultorias": -9894.369999999999,
@@ -69170,7 +69172,8 @@
       "13|Pagamento indevido / a maior": -13300.0,
       "8|Material de escritório": -899.0,
       "6|13º salário": -16151.06,
-      "11|Frete de materiais de operação": -231.29
+      "11|Frete de materiais de operação": -231.29,
+      "8|Gestor administrativo PJ": -8000.0
      },
      "lanc": {
       "4|Bebidas alcoólicas": 23,
@@ -69180,7 +69183,7 @@
       "4|Frete de insumos de alimentos e bebidas": 12,
       "14|Artistas e couvert": 32,
       "5|Alojamento e ajuda de custo para moradia": 13,
-      "8|Pró-labore": 3,
+      "8|Pró-labore": 2,
       "8|Ajuda de custo": 3,
       "6|ISS | Permanência": 22,
       "8|Contabilidade, jurídico e consultorias": 5,
@@ -69229,7 +69232,8 @@
       "13|Pagamento indevido / a maior": 1,
       "8|Material de escritório": 1,
       "6|13º salário": 32,
-      "11|Frete de materiais de operação": 1
+      "11|Frete de materiais de operação": 1,
+      "8|Gestor administrativo PJ": 1
      },
      "familias": {
       "bar": -130264.86000000002,
@@ -69480,7 +69484,7 @@
        ""
       ],
       [
-       "8|Pró-labore",
+       "8|Gestor administrativo PJ",
        "03/11/2026",
        -8000.0,
        "GEORGE CARTAXO MENDES COSTA",
