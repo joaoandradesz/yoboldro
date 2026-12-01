@@ -2320,12 +2320,22 @@ def ressalva():
         'R$ -311,14 para %s; o lucro l&iacute;quido de setembro saiu de R$ -7.813,62 para %s. '
         'Quem guardou o relat&oacute;rio de 06/11 vai encontrar essa diferen&ccedil;a, e ela &eacute; a soma '
         'das linhas acima. '
+        '<b>Em 30/11/2026 agosto e setembro foram retificados para o 3LM reemitido</b>, a pedido da '
+        'diretoria: a extra&ccedil;&atilde;o de 04/11 deixou venda de fora, e o 3LM reemitido pelo CSC d&aacute; '
+        'R$ 193.665,74 em agosto e R$ 1.085.249,98 em setembro, contra R$ 163.548,50 e '
+        'R$ 1.058.984,27. Outubro bate nas duas extra&ccedil;&otilde;es. A diferen&ccedil;a veio s&oacute; no total do '
+        'm&ecirc;s, sem item nem dia, e entra como linha pr&oacute;pria na abertura da venda; o CMV '
+        'acompanha os 33%% da receita e o IR do trimestre &eacute; rateado de novo pela receita. '
+        'O EBITDA consolidado de agosto saiu de R$ -182.005,58 para %s e o de setembro de '
+        'R$ 88.857,26 para %s; o lucro l&iacute;quido de setembro saiu de R$ 63.895,78 para %s. '
         '%s%s'
         'Dados lidos da API do Omie em %s.'
         % (rec, dias_ago, bloco_cmv, bloco_ir, bloco_out,
            # 25/11/2026: a frase fala de AGOSTO e SETEMBRO. Usava o ultimo mes
            # com DRE e, quando outubro entrou, passou a por outubro no lugar de
            # setembro (a varredura pegou: EBITDA de 179.794,43 rotulado setembro).
+           # 30/11/2026: a frase de 09/11 guarda o numero de 09/11; o atual vai na de 30/11
+           'R$ -182.005,58', 'R$ 88.857,26', 'R$ 63.895,78',
            brlpt(soma('2026-08', EB)), brlpt(soma('2026-09', EB)),
            brlpt(soma('2026-09', EB + ['10', 'IR'])), bloco_dup, bloco_rat, D['gerado']))
 

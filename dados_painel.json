@@ -332,13 +332,13 @@
   "cmv": {
    "2026-08": {
     "comprado": 274924.87,
-    "exibido": 53971.01,
-    "ajuste": 220953.86
+    "exibido": 63909.69,
+    "ajuste": 211015.18
    },
    "2026-09": {
     "comprado": 452753.02,
-    "exibido": 349464.81,
-    "ajuste": 103288.21
+    "exibido": 358132.49,
+    "ajuste": 94620.53
    }
   },
   "cmv_yo": {
@@ -373,12 +373,12 @@
     "tributo": -27489.03,
     "multa_juros": 211.87,
     "por_mes": {
-     "2026-08": -3677.44,
-     "2026-09": -24023.46
+     "2026-08": -4162.65,
+     "2026-09": -23538.25
     },
     "receita": {
-     "2026-08": 163548.5,
-     "2026-09": 1058984.27
+     "2026-08": 193665.74,
+     "2026-09": 1085249.98
     }
    }
   ],
@@ -6398,7 +6398,7 @@
  "receita": {
   "2026-08": {
    "fonte_3lm": "3LM",
-   "recebido": 163548.5,
+   "recebido": 193665.74,
    "produtos": 146768.39,
    "servico": 16780.11,
    "servico_pc": 11.43,
@@ -6406,6 +6406,10 @@
     [
      "A&B",
      146568.39
+    ],
+    [
+     "3LM reemitido em 30/11",
+     30117.24
     ],
     [
      "Taxa de servico",
@@ -6450,7 +6454,7 @@
   },
   "2026-09": {
    "fonte_3lm": "3LM",
-   "recebido": 1058984.27,
+   "recebido": 1085249.98,
    "produtos": 947805.74,
    "servico": 111178.53,
    "servico_pc": 11.73,
@@ -6462,6 +6466,10 @@
     [
      "Taxa de servico",
      111178.53
+    ],
+    [
+     "3LM reemitido em 30/11",
+     26265.71
     ],
     [
      "Couvert",
@@ -6477,7 +6485,7 @@
    "divergencia": {
     "arquivo": "YO_Noronha_Vendas_Setembro2026.pdf — montado pela Diretoria Adm-Financeira em 02/10/2026",
     "total": 1047949.04,
-    "diferenca": 11035.23,
+    "diferenca": 37300.94,
     "linhas": [
      [
       "A&B (sem couvert e sem rolha)",
@@ -6506,6 +6514,13 @@
       111178.53,
       5210.93,
       "na diretoria sai por diferença (recebido menos produtos); no 3LM é item do PDV, código 100000, lançado no funcionário 0 SERVICO"
+     ],
+     [
+      "3LM reemitido em 30/11",
+      0.0,
+      26265.71,
+      26265.71,
+      "venda que a extração de 04/11 não trouxe; o 3LM reemitido só veio com o total do mês, sem item nem dia"
      ]
     ]
    },
@@ -6608,7 +6623,7 @@
    "linhas": [
     {
      "n": "Receita bruta",
-     "v": 163548.5,
+     "v": 193665.74,
      "oficial": true,
      "mede": "Tudo que a casa vendeu no mês: cardápio, taxa de serviço, couvert e rolha.",
      "fora": "Nada — é o escopo completo. É esta a receita bruta da DRE.",
@@ -6619,6 +6634,11 @@
        "A&B — cardápio",
        146568.39,
        "comida e bebida do cardápio, já líquido do desconto dado no salão"
+      ],
+      [
+       "3LM reemitido em 30/11",
+       30117.24,
+       "item do 3LM"
       ],
       [
        "Taxa de serviço",
@@ -6636,7 +6656,7 @@
      "n": "Como o cliente pagou",
      "v": 191290.32,
      "mede": "A mesma venda do bruto, somada por forma de pagamento.",
-     "fora": "A soma das formas fica R$ 27.741,82 acima do bruto do 3LM — 16,96% do mês.",
+     "fora": "A soma das formas fica R$ 2.375,42 abaixo do bruto do 3LM — 1,23% do mês.",
      "fonte": "Extrato de Vendas Detalhado da GetNet por data da venda, mais os títulos de FUNDO FIXO no Omie",
      "conta_rot": "As formas de pagamento do mês",
      "conta": [
@@ -6691,7 +6711,7 @@
      "n": "Curva ABC",
      "v": 146768.39,
      "mede": "Só o que saiu da cozinha e do bar: produto vendido, item a item.",
-     "fora": "A taxa de serviço inteira — R$ 16.780,11. Taxa de serviço não é produto.",
+     "fora": "A taxa de serviço inteira — R$ 16.780,11. Taxa de serviço não é produto. E os R$ 30.117,24 do 3LM reemitido em 30/11, que veio só com o total do mês.",
      "fonte": "Extração bruta do 3LM — \"Vendas Por Funcionário (Backup)\", a mesma fonte da DRE",
      "conta_rot": "As categorias do cardápio",
      "conta": [
@@ -6726,7 +6746,7 @@
    "ponte": [
     {
      "rot": "Receita bruta",
-     "v": 163548.5,
+     "v": 193665.74,
      "t": "base",
      "nota": ""
     },
@@ -6744,13 +6764,13 @@
     },
     {
      "rot": "Receita bruta",
-     "v": 163548.5,
+     "v": 193665.74,
      "t": "base",
      "nota": ""
     },
     {
-     "rot": "(+) resíduo de reconciliação da forma de pagamento",
-     "v": 27741.82,
+     "rot": "(−) resíduo de reconciliação da forma de pagamento",
+     "v": -2375.42,
      "t": "mid",
      "nota": ""
     },
@@ -6778,7 +6798,7 @@
    "linhas": [
     {
      "n": "Receita bruta",
-     "v": 1058984.27,
+     "v": 1085249.98,
      "oficial": true,
      "mede": "Tudo que a casa vendeu no mês: cardápio, taxa de serviço, couvert e rolha.",
      "fora": "Nada — é o escopo completo. É esta a receita bruta da DRE.",
@@ -6796,6 +6816,11 @@
        "item do PDV, código 100000, lançado no funcionário 0 SERVICO"
       ],
       [
+       "3LM reemitido em 30/11",
+       26265.71,
+       "item do 3LM"
+      ],
+      [
        "Couvert",
        16720.84,
        "dois itens no PDV: *Couvert Artístico e Couvert (99997)"
@@ -6811,7 +6836,7 @@
      "n": "Como o cliente pagou",
      "v": 1054028.59,
      "mede": "A mesma venda do bruto, somada por forma de pagamento.",
-     "fora": "A soma das formas fica R$ 4.955,68 abaixo do bruto do 3LM — 0,47% do mês.",
+     "fora": "A soma das formas fica R$ 31.221,39 abaixo do bruto do 3LM — 2,88% do mês.",
      "fonte": "Extrato de Vendas Detalhado da GetNet por data da venda, mais os títulos de FUNDO FIXO no Omie",
      "conta_rot": "As formas de pagamento do mês",
      "conta": [
@@ -6866,7 +6891,7 @@
      "n": "Curva ABC",
      "v": 947805.74,
      "mede": "Só o que saiu da cozinha e do bar: produto vendido, item a item.",
-     "fora": "A taxa de serviço inteira — R$ 111.178,53. Taxa de serviço não é produto.",
+     "fora": "A taxa de serviço inteira — R$ 111.178,53. Taxa de serviço não é produto. E os R$ 26.265,71 do 3LM reemitido em 30/11, que veio só com o total do mês.",
      "fonte": "Extração bruta do 3LM — \"Vendas Por Funcionário (Backup)\", a mesma fonte da DRE",
      "conta_rot": "As categorias do cardápio",
      "conta": [
@@ -6901,7 +6926,7 @@
      "n": "Venda dia a dia",
      "v": 1047949.04,
      "mede": "A mesma venda, somada dia por dia — 1.540 contas.",
-     "fora": "É <b>outra extração</b> do 3LM, não outro mês: fica R$ 11.035,23 abaixo da extração bruta.",
+     "fora": "É <b>outra extração</b> do 3LM, não outro mês: fica R$ 37.300,94 abaixo da extração bruta.",
      "fonte": "YO_Noronha_Vendas_Setembro2026.pdf — montado pela Diretoria Adm-Financeira em 02/10/2026",
      "conta_rot": "Onde as duas extrações do 3LM divergem (sinal: o que falta na do dia a dia)",
      "conta": [
@@ -6924,6 +6949,11 @@
        "Taxa de servico",
        -5210.93,
        "na diretoria sai por diferença (recebido menos produtos); no 3LM é item do PDV, código 100000, lançado no funcionário 0 SERVICO"
+      ],
+      [
+       "3LM reemitido em 30/11",
+       -26265.71,
+       "venda que a extração de 04/11 não trouxe; o 3LM reemitido só veio com o total do mês, sem item nem dia"
       ]
      ]
     },
@@ -6956,7 +6986,7 @@
    "ponte": [
     {
      "rot": "Receita bruta",
-     "v": 1058984.27,
+     "v": 1085249.98,
      "t": "base",
      "nota": ""
     },
@@ -6974,13 +7004,13 @@
     },
     {
      "rot": "Receita bruta",
-     "v": 1058984.27,
+     "v": 1085249.98,
      "t": "base",
      "nota": ""
     },
     {
      "rot": "(−) resíduo de reconciliação da forma de pagamento",
-     "v": -4955.68,
+     "v": -31221.39,
      "t": "mid",
      "nota": ""
     },
@@ -7004,13 +7034,13 @@
     },
     {
      "rot": "Receita bruta",
-     "v": 1058984.27,
+     "v": 1085249.98,
      "t": "base",
      "nota": ""
     },
     {
      "rot": "(−) diferença entre as duas extrações do 3LM",
-     "v": -11035.23,
+     "v": -37300.94,
      "t": "mid",
      "nota": ""
     },
@@ -7264,7 +7294,7 @@
       "CC": 100000.0,
       "NEUTRO": 9.17,
       "6": -36762.05,
-      "4": -53971.01000000001,
+      "4": -63909.69,
       "5": -9592.0,
       "11": -20802.47,
       "8": -24276.380000000005,
@@ -7272,8 +7302,8 @@
       "9": -2000.0,
       "3": -13737.799999999997,
       "2": -556.05,
-      "FAT": 163548.5,
-      "IR": -3677.44
+      "FAT": 193665.74,
+      "IR": -4162.65
      },
      "contas": {
       "1|Receita operacional (salão)": 174061.71,
@@ -7315,9 +7345,9 @@
       "FAT|Cartão de débito": 18295.56,
       "FAT|Dinheiro (fundo fixo)": 8771.0,
       "FAT|PIX": 8735.43,
-      "FAT|Ajuste ao total do 3LM": -27741.82,
-      "4|Ajuste de CMV para 33% da receita": 220953.86,
-      "IR|IRPJ e CSLL do 3T — rateio pela receita do mês": -3677.44
+      "FAT|Ajuste ao total do 3LM": 2375.42,
+      "4|Ajuste de CMV para 33% da receita": 211015.18,
+      "IR|IRPJ e CSLL do 3T — rateio pela receita do mês": -4162.65
      },
      "lanc": {
       "1|Receita operacional (salão)": 67,
@@ -11220,11 +11250,11 @@
       [
        "FAT|Ajuste ao total do 3LM",
        "",
-       -27741.82,
+       2375.42,
        "diferença entre o reconstruído pela GetNet e o relatório do 3LM",
        "",
        "",
-       "16.96% do total"
+       "1.23% do total"
       ],
       [
        "5|Limpeza e descartáveis",
@@ -11240,18 +11270,18 @@
       [
        "4|Ajuste de CMV para 33% da receita",
        "31/08/2026",
-       220953.86,
+       211015.18,
        "Diretoria",
        "AJUSTE",
        "",
-       "A DRE mostra o CMV a 33% da receita, por decisao da diretoria em 07/11/2026. A compra de insumo do mes foi R$ 274.924,87, ou 168.1% da receita; a diferenca de R$ 220.953,86 e estoque comprado e nao consumido dentro do mes.",
+       "A DRE mostra o CMV a 33% da receita, por decisao da diretoria em 07/11/2026. A compra de insumo do mes foi R$ 274.924,87, ou 142.0% da receita; a diferenca de R$ 211.015,18 e estoque comprado e nao consumido dentro do mes.",
        "",
        ""
       ],
       [
        "IR|IRPJ e CSLL do 3T — rateio pela receita do mês",
        "31/08/2026",
-       -3677.44,
+       -4162.65,
        "Rateio do trimestre",
        "AJUSTE",
        "",
@@ -11261,16 +11291,25 @@
       ]
      ],
      "fat": {
-      "valor": 163548.5,
+      "valor": 193665.74,
       "fonte": "3LM",
       "detalhe": "Extracao bruta do 3LM, 'Vendas Por Funcionario (Backup)', 01 a 31/08/2026, 2.869 itens. Total liquido de desconto; o desconto concedido no mes foi R$ 32.112,41, que levaria o bruto a R$ 195.660,91.",
       "abertura": {
        "A&B": 146568.39,
        "Taxa de servico": 16780.11,
-       "Taxa de rolha": 200.0
+       "Taxa de rolha": 200.0,
+       "3LM reemitido em 30/11": 30117.24
       },
       "desconto": 32112.41,
-      "itens": 2869
+      "itens": 2869,
+      "retificacao": {
+       "data": "30/11/2026",
+       "antes": 163548.5,
+       "depois": 193665.74,
+       "diferenca": 30117.24,
+       "fonte": "totais do mes do 3LM reemitido, enviados pela Karine (CSC) em 30/11/2026; outubro bate com a extracao de 04/11",
+       "motivo": "a extracao de 04/11 (\"Com faturamento\") deixou venda de fora; hipotese da Karine: NFC-e em contingencia. Aprovado pelo Joao em 30/11/2026, a pedido do Tiago."
+      }
      }
     },
     "2026-09": {
@@ -11283,15 +11322,15 @@
       "9": -7500.0,
       "6": -223425.4500000001,
       "5": -37537.69,
-      "4": -349464.80999999994,
+      "4": -358132.49,
       "14": -23215.83,
       "CC": -3466.67,
       "3": -107160.60999999997,
       "7": -825.42,
       "2": -40916.189999999995,
       "13": -340.0,
-      "IR": -24023.460000000003,
-      "FAT": 1058984.27
+      "IR": -23538.25,
+      "FAT": 1085249.98
      },
      "contas": {
       "1|Receita operacional (salão)": 1109143.9400000002,
@@ -11354,9 +11393,9 @@
       "FAT|Cartão de débito": 114362.71,
       "FAT|PIX": 72746.84,
       "FAT|Dinheiro (fundo fixo)": 47022.72,
-      "FAT|Ajuste ao total do 3LM": 4955.68,
-      "4|Ajuste de CMV para 33% da receita": 103288.21,
-      "IR|IRPJ e CSLL do 3T — rateio pela receita do mês": 3677.44
+      "FAT|Ajuste ao total do 3LM": 31221.39,
+      "4|Ajuste de CMV para 33% da receita": 94620.53,
+      "IR|IRPJ e CSLL do 3T — rateio pela receita do mês": 4162.65
      },
      "lanc": {
       "1|Receita operacional (salão)": 375,
@@ -27432,11 +27471,11 @@
       [
        "FAT|Ajuste ao total do 3LM",
        "",
-       4955.68,
+       31221.39,
        "diferença entre o reconstruído pela GetNet e o relatório do 3LM",
        "",
        "",
-       "0.47% do total"
+       "2.88% do total"
       ],
       [
        "5|Limpeza e descartáveis",
@@ -27474,18 +27513,18 @@
       [
        "4|Ajuste de CMV para 33% da receita",
        "30/09/2026",
-       103288.21,
+       94620.53,
        "Diretoria",
        "AJUSTE",
        "",
-       "A DRE mostra o CMV a 33% da receita, por decisao da diretoria em 07/11/2026. A compra de insumo do mes foi R$ 452.753,02, ou 42.8% da receita; a diferenca de R$ 103.288,21 e estoque comprado e nao consumido dentro do mes.",
+       "A DRE mostra o CMV a 33% da receita, por decisao da diretoria em 07/11/2026. A compra de insumo do mes foi R$ 452.753,02, ou 41.7% da receita; a diferenca de R$ 94.620,53 e estoque comprado e nao consumido dentro do mes.",
        "",
        ""
       ],
       [
        "IR|IRPJ e CSLL do 3T — rateio pela receita do mês",
        "30/09/2026",
-       3677.44,
+       4162.65,
        "Rateio do trimestre",
        "AJUSTE",
        "",
@@ -27495,21 +27534,22 @@
       ]
      ],
      "fat": {
-      "valor": 1058984.27,
+      "valor": 1085249.98,
       "fonte": "3LM",
       "detalhe": "Extracao bruta do 3LM, 'Vendas Por Funcionario (Backup)', 01 a 30/09/2026, 15.837 itens. Desconto concedido R$ 74.569,72 (bruto R$ 1.133.553,99). O relatorio montado pela diretoria da R$ 1.047.949,04 — ver _divergencia.",
       "abertura": {
        "A&B": 926645.16,
        "Taxa de servico": 111178.53,
        "Couvert": 16720.84,
-       "Taxa de rolha": 4439.74
+       "Taxa de rolha": 4439.74,
+       "3LM reemitido em 30/11": 26265.71
       },
       "desconto": 74569.72,
       "itens": 15837,
       "divergencia": {
        "arquivo": "YO_Noronha_Vendas_Setembro2026.pdf — montado pela Diretoria Adm-Financeira em 02/10/2026",
        "total": 1047949.04,
-       "diferenca": 11035.23,
+       "diferenca": 37300.94,
        "linhas": [
         [
          "A&B (sem couvert e sem rolha)",
@@ -27538,8 +27578,23 @@
          111178.53,
          5210.93,
          "na diretoria sai por diferença (recebido menos produtos); no 3LM é item do PDV, código 100000, lançado no funcionário 0 SERVICO"
+        ],
+        [
+         "3LM reemitido em 30/11",
+         0.0,
+         26265.71,
+         26265.71,
+         "venda que a extração de 04/11 não trouxe; o 3LM reemitido só veio com o total do mês, sem item nem dia"
         ]
        ]
+      },
+      "retificacao": {
+       "data": "30/11/2026",
+       "antes": 1058984.27,
+       "depois": 1085249.98,
+       "diferenca": 26265.71,
+       "fonte": "totais do mes do 3LM reemitido, enviados pela Karine (CSC) em 30/11/2026; outubro bate com a extracao de 04/11",
+       "motivo": "a extracao de 04/11 (\"Com faturamento\") deixou venda de fora; hipotese da Karine: NFC-e em contingencia. Aprovado pelo Joao em 30/11/2026, a pedido do Tiago."
       }
      }
     },
