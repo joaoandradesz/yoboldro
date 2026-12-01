@@ -947,7 +947,7 @@ function vendasBloco(){
     brl(sd)+') e <b>'+(sb?(100*sf/sb).toFixed(1).replace('.',',')+'%':'–')+' é fim de dia</b> ('+
     brl(sf)+'). O resto, '+(sb?(100*sa/sb).toFixed(1).replace('.',',')+'%':'–')+' ('+brl(sa)+
     '), é início do dia. A base são os '+brl(sb)+' que o 3LM carimba com hora — '+
-    pc(sb,V.recebido)+' do mês'+(V.nota_hora?': '+V.nota_hora+'.':': ele não carimba hora na taxa de serviço nem no dia 30/09.')+'</p>'
+    pc(sb,V.recebido)+' do mês'+(V.nota_hora?' (a fonte e o critério estão na nota do horário).':': ele não carimba hora na taxa de serviço nem no dia 30/09.')+'</p>'
     :'<p class="repnote" style="margin-top:8px">'+(V.fonte||'')+
      ' <b>Contas e ticket por dia não aparecem</b> porque este relatório traz o valor '+
      'de cada dia, não a contagem de comandas; o ticket médio do mês ('+brl(V.ticket)+
