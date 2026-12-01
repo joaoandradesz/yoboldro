@@ -4875,8 +4875,8 @@
    "fonte_abc": "Extração bruta do 3LM — \"Vendas Por Funcionário (Backup)\", a mesma fonte da DRE",
    "fonte": "Relatório \"Vendas Por Tipo de Pagamento\" do 3LM, dia a dia. Veio como imagem e foi transcrito: as 7 formas e os 31 dias somam, cada um por si, o Total Geral do mês.",
    "sem_contas_por_dia": true,
-   "fonte_hora": "Itens Vendidos Analítico do 3LM (725 páginas, lido por OCR): contas por dia conferidas com o dia a dia publicado e com as 2.044 mesas do rodapé",
-   "nota_hora": "horário pela hora de lançamento de cada item, sem a taxa de serviço; a base é o que foi lido dos itens, 99,2% da venda de cardápio do relatório"
+   "fonte_hora": "Itens Vendidos Analítico do 3LM (725 páginas, lido por OCR): contas por dia conferidas com o dia a dia publicado e com as 2.044 contas do rodapé",
+   "nota_hora": "horário pela hora de lançamento de cada item, sem a taxa de serviço e antes do desconto dado no salão; a base é o que foi lido dos itens, 99,2% do subtotal do relatório"
   },
   "2026-08": {
    "mes": "2026-08",

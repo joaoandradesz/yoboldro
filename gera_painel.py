@@ -868,7 +868,7 @@ function vendasBloco(){
     brl(sd)+') e <b>'+(sb?(100*sf/sb).toFixed(1).replace('.',',')+'%':'–')+' é fim de dia</b> ('+
     brl(sf)+'). O resto, '+(sb?(100*sa/sb).toFixed(1).replace('.',',')+'%':'–')+' ('+brl(sa)+
     '), é início do dia. A base são os '+brl(sb)+' que o 3LM carimba com hora — '+
-    pc(sb,V.recebido)+' do mês: ele não carimba hora na taxa de serviço nem no dia 30/09.</p>'
+    pc(sb,V.recebido)+' do mês'+(V.nota_hora?': '+V.nota_hora+'.':': ele não carimba hora na taxa de serviço nem no dia 30/09.')+'</p>'
     :'<p class="repnote" style="margin-top:8px">'+(V.fonte||'')+
      ' <b>Contas e ticket por dia não aparecem</b> porque este relatório traz o valor '+
      'de cada dia, não a contagem de comandas; o ticket médio do mês ('+brl(V.ticket)+
@@ -919,6 +919,10 @@ function montaMix(V){
  mix.innerHTML=hm;
 }
 
+/* 01/12/2026: nome de conta que veio do Omie sem acento, so na exibicao (a chave nao muda) */
+var ACENTO={'Prestadores de servicos gerais':'Prestadores de serviços gerais','Emprestimo concedido - saida':'Empréstimo concedido - saída'};
+function nomeCat(s){return ACENTO[s]||s}
+
 /* forma de pagamento: a mesma abertura que abre no clique da receita bruta */
 function pgtoTabela(){
  var F=formasDe();
@@ -933,7 +937,7 @@ function pgtoTabela(){
  h+='<tr class="dfcs"><td class="l">Total</td><td class="num">'+brl(F.total)+
   '</td><td class="av">100,0%</td></tr></tbody></table>'+
   '<p class="repnote">'+fonteFormas(true)+' '+
-  'O total fecha com a <b>venda bruta</b> a menos do ajuste de medição do 3LM.</p>';
+  (Math.abs(F.total-((D.receita||{})[MES]||{}).recebido)>0.01?'O total fecha com a <b>venda bruta</b> a menos do ajuste de medição do 3LM.':'O total fecha exatamente com a <b>venda bruta</b>.')+'</p>';
  return h;
 }
 
@@ -1232,7 +1236,7 @@ function abreCaixa(ev,ck,mes,reg){
  ev.stopPropagation();
  var b=bloco(ENT,reg,mes), its=(b.itens||[]).filter(function(i){return i[0]===ck});
  var tot=its.reduce(function(a,i){return a+i[2]},0);
- var nome=ck.split('|')[1], emp=(ENT==='consol')?'Consolidado':((D.ents[ENT]||{}).nome||ENT);
+ var nome=nomeCat(ck.split('|')[1]), emp=(ENT==='consol')?'Consolidado':((D.ents[ENT]||{}).nome||ENT);
  var h='<div class="cx-cab"><h4>'+nome+' · '+D.meses_nome[mes]+' · '+emp+'</h4>'+
    '<button class="cx-x" onclick="fechaCaixa()">×</button></div>'+
    '<div class="cx-sub"><span>'+its.length+' LANÇAMENTO(S)</span><b>TOTAL: '+mv(tot)+'</b></div>'+
@@ -1428,7 +1432,7 @@ function matriz(reg){
     return sb-sa}).forEach(function(ck){
     var vc=MS.map(function(m){return bl[m].contas[ck]||0});
     /* a conta e a folha: o lancamento abre na caixa, ao clicar no numero */
-    out+=linhaMat(ck.split('|')[1],vc,base,'lvl'+nivel,null,nivel,ck,reg);
+    out+=linhaMat(nomeCat(ck.split('|')[1]),vc,base,'lvl'+nivel,null,nivel,ck,reg);
    });
   }
   /* bloco de um grupo so: o nivel do grupo repetiria o nome do bloco, entao o
@@ -1795,9 +1799,12 @@ function receita(){
     ' do que o salão vendeu','memo');
   }
   h+='</tbody></table>'+
-   '<p class="repnote"><b>Faturamento extra — aluguel de espaço, evento — não aparece como item '+
+   (((vd()||{}).abc||{})['Aluguel de espaço']
+    ?'<p class="repnote"><b>Aluguel de espaço entra no 3LM como item</b> ('+brl(vd().abc['Aluguel de espaço'].receita)+
+     ' no mês) e já está dentro da venda de cardápio acima.</p>'
+    :'<p class="repnote"><b>Faturamento extra — aluguel de espaço, evento — não aparece como item '+
    'no 3LM:</b> tudo que está aqui é cardápio, couvert, rolha e serviço. Se houve receita de '+
-   'evento no mês, ela não passou pelo PDV e não está nesta conta.</p>';
+   'evento no mês, ela não passou pelo PDV e não está nesta conta.</p>');
   el.innerHTML=h;
  }
 
