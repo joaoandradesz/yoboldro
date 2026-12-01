@@ -2027,6 +2027,30 @@ function pdocBuild(){
     b=page(tit,sub+' (continuação)'); t=molde(); b.appendChild(t);
     t.tBodies[0].appendChild(r.cloneNode(true)); n=1; } });
  }
+ /* DRE e DFC em DUAS colunas por folha (padrao do Joao, 01/12/2026): enche a
+    coluna da esquerda, depois a da direita, depois vira a folha */
+ if(!document.getElementById('pdoc2css'))document.head.insertAdjacentHTML('beforeend',
+  '<style id="pdoc2css">.pdoc2{display:flex;gap:7mm;align-items:flex-start}.pdoc2>div{flex:1 1 0;min-width:0}.pdoc2 table{width:100%}</style>');
+ function tabela2(src,tit,sub){
+  if(!src)return;
+  var tbl=src.matches('table')?src:src.querySelector('table');
+  if(!tbl||!tbl.tBodies[0])return;
+  var rows=[].slice.call(tbl.tBodies[0].rows);
+  var molde=function(){ var t=tbl.cloneNode(false);
+   if(tbl.tHead)t.appendChild(tbl.tHead.cloneNode(true));
+   [].slice.call(tbl.querySelectorAll('colgroup')).forEach(function(c){t.appendChild(c.cloneNode(true))});
+   t.appendChild(document.createElement('tbody')); return t; };
+  var b,cols,ci,cont=false;
+  var nova=function(){ b=page(tit,sub+(cont?' (continuação)':'')); cont=true;
+   var w=document.createElement('div'); w.className='pdoc2'; b.appendChild(w);
+   cols=[0,1].map(function(){var c=document.createElement('div');w.appendChild(c);var t=molde();c.appendChild(t);return t}); ci=0; };
+  nova(); var n=0;
+  rows.forEach(function(r){ cols[ci].tBodies[0].appendChild(r.cloneNode(true)); n++;
+   if(!cabe(b)&&n>1){ cols[ci].tBodies[0].removeChild(cols[ci].tBodies[0].lastChild);
+    if(ci===0)ci=1; else nova();
+    cols[ci].tBodies[0].appendChild(r.cloneNode(true)); n=1; } });
+  if(!cols[1].tBodies[0].rows.length)cols[1].parentElement.style.visibility='hidden';
+ }
  var cl=function(sel){var e=document.querySelector(sel);return e?e.cloneNode(true):null};
  var vz=function(sel){var e=document.querySelector(sel);
   return e&&e.innerHTML.trim()?e.cloneNode(true):null};
@@ -2034,10 +2058,10 @@ function pdocBuild(){
  bloco('Resumo do período','Os números do período em um olhar',[cl('#kpis')]);
  /* a DRE sai em UMA folha, com a nota do CMV no pe — e a pagina 3 do padrao.
     Nao quebra: encaixa() no fim reduz a folha inteira ate caber. */
- var _bdre=page('DRE por categoria',
+ tabela2(document.querySelector('#rep-dre table'),'DRE por categoria',
         'Resultado por competência, pela data de emissão dos documentos');
- var _tdre=cl('#rep-dre table'); if(_tdre)_bdre.appendChild(_tdre);
- var _nota=vz('#dre-ajustes'); if(_nota)_bdre.appendChild(_nota);
+ var _nota=vz('#dre-ajustes');
+ if(_nota)bloco('DRE por categoria','Notas da DRE',[_nota]);
  /* o DFC do PDF sai com TODAS as saidas abertas, conta a conta. Reusa o
     proprio renderizador em vez de montar outra tabela — duas tabelas com a
     mesma funcao divergem na primeira mudanca. */
@@ -2045,7 +2069,7 @@ function pdocBuild(){
  /* primeiro a visao resumida: mesma tabela com tudo fechado */
  ABERTO={};
  if(_fc)_fc.innerHTML=matriz('caixa');
- tabela(document.querySelector('#rep-fc table'),'Fluxo de caixa (DFC)',
+ tabela2(document.querySelector('#rep-fc table'),'Fluxo de caixa (DFC)',
         'Visão resumida · % sobre o total de saídas do mês');
  BLOCOS_DFC.forEach(function(B,bi){
   if('§=+*%'.indexOf(B[0].charAt(0))>=0)return;
@@ -2053,7 +2077,7 @@ function pdocBuild(){
   B[1].forEach(function(g){ABERTO['caixa|b'+bi+'|g'+g]=1});
  });
  if(_fc)_fc.innerHTML=matriz('caixa');
- tabela(document.querySelector('#rep-fc table'),'Fluxo de caixa por categoria',
+ tabela2(document.querySelector('#rep-fc table'),'Fluxo de caixa por categoria',
         'Todas as saídas abertas conta a conta · % sobre o total de saídas do mês');
  ABERTO=_ab; if(_fc)_fc.innerHTML=matriz('caixa');
  bloco('Composição das saídas','Todas as saídas do período, agrupadas',[cl('.pz-grid')]);
