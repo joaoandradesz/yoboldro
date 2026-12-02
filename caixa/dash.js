@@ -11,6 +11,7 @@ function setPre(p){PRE=p;
   else if(p==='30'){INI=HOJE;FIM=addD(HOJE,30);}
   else if(p==='60'){INI=HOJE;FIM=addD(HOJE,60);}
   else if(p==='mes'){const d=dia(HOJE);INI=HOJE;FIM=new Date(d.getFullYear(),d.getMonth()+1,0).toISOString().slice(0,10);}
+  else if(p==='tudo'){INI=HOJE;FIM=LIM;}
   else if(p==='prox'){const d=dia(HOJE);INI=new Date(d.getFullYear(),d.getMonth()+1,1).toISOString().slice(0,10);
                       FIM=new Date(d.getFullYear(),d.getMonth()+2,0).toISOString().slice(0,10);}
   if(FIM>LIM)FIM=LIM; if(INI<HOJE)INI=HOJE; if(INI>FIM)INI=FIM;
@@ -24,7 +25,7 @@ const nDias=()=>Math.round((dia(FIM)-dia(INI))/86400000)+1;
 function periodoBar(){
   const bt=(p,r)=>`<button class="${PRE===p?'on':''}" onclick="setPre('${p}')">${r}</button>`;
   return `<div class="per">
-    <div class="pres">${bt('15','15 dias')}${bt('30','30 dias')}${bt('60','60 dias')}${bt('mes','até o fim do mês')}${bt('prox','mês que vem')}</div>
+    <div class="pres">${bt('15','15 dias')}${bt('30','30 dias')}${bt('60','60 dias')}${bt('mes','até o fim do mês')}${bt('prox','mês que vem')}${bt('tudo','365 dias')}</div>
     <div class="pdt"><label>de</label><input type="date" value="${INI}" min="${HOJE}" max="${LIM}" onchange="setData('ini',this.value)">
     <label>até</label><input type="date" value="${FIM}" min="${HOJE}" max="${LIM}" onchange="setData('fim',this.value)">
     <span class="pn">${nDias()} dias</span></div></div>`;}
@@ -221,7 +222,7 @@ function render(){
     <table><thead><tr><th>Conta</th><th class="n">Âncora</th><th class="n">Movimento</th><th class="n">Apurado</th><th class="n">Últ. mov.</th><th class="n">Não conciliados</th></tr></thead>
     <tbody>${contas}<tr class="tot"><td>Total</td><td class="n">${f(x.contas.reduce((a,b)=>a+b.ini,0))}</td><td class="n">${sg(x.contas.reduce((a,b)=>a+b.mov,0))}</td><td class="n">${f(x.saldo_hoje)}</td><td class="n">${x.ultimo_mov?x.ultimo_mov.slice(0,5):'—'}</td><td class="n">${x.naoconc||'—'}</td></tr></tbody></table>
     <div class="nota"><b>Vencido e não pago:</b> ${f(x.atrasados.pagar)} a pagar e ${f(x.atrasados.receber)} a receber, em ${x.atrasados.n} títulos vencidos antes de hoje, fora do período selecionado.
-    <b>Horizonte carregado:</b> ${D.meta.horizonte} dias de títulos em aberto, de ${D.meta.hoje} a ${D.meta.fim} — o seletor de período trabalha dentro disso.
+    <b>Horizonte carregado:</b> 365 dias — títulos em aberto de ${D.meta.hoje} até o último vencimento lançado dentro do ano, ${D.meta.fim} (${D.meta.horizonte} dias). O botão “365 dias” mostra o período inteiro. A estimativa (tracejada) fica nos 90 dias, até ${D.meta.fim_est||D.meta.fim}.
     <br><br>${D.meta.nota_cobertura||'Este painel mostra <b>posição e compromissos</b>, não previsão: enxerga só o que já está lançado no Omie.'}</div></div>`;
   document.querySelectorAll('.hot').forEach(h=>h.addEventListener('click',()=>abrirDia(h.dataset.d)));}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')fechar();});

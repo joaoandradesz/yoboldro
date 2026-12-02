@@ -101,7 +101,13 @@ EMP = {
 IGNORA = ('BOL-BRUTO-GN-', 'BOL-TAXA-GN-', 'BOLDRO-REND-')
 # Contrapartes de intercompany, para marcar e poder ocultar no consolidado.
 INTER = ('BOLDRO PRAIA', 'YO NORONHA', 'POUSADA TOPAZIO', 'AMANA EMPREENDIMENTOS')
-HORIZONTE = 90
+# 02/12/2026: caixa futuro de 365 dias (era 90; o Tiago pediu 100%, o Joao
+# limitou a um ano). Entram os titulos em aberto com vencimento ate HOJE+HORIZONTE;
+# o fim do periodo e o maior vencimento dentro disso (nunca menos que HORIZONTE_MIN).
+# A camada de estimativa (estimativa.py) continua nos 90 dias: projetar despesa
+# recorrente um ano a frente seria inventar, nao ler.
+HORIZONTE = 365
+HORIZONTE_MIN = 90
 
 
 def nomes(emp):
@@ -163,19 +169,56 @@ def sem_titulo(agenda, itens):
 
 
 def coleta(HOJE):
-    FIM = HOJE + datetime.timedelta(days=HORIZONTE)
+    FIM_EST = HOJE + datetime.timedelta(days=HORIZONTE_MIN)
     # CORTE_SALDO=dd/mm/aaaa: o saldo para no ultimo dia com a varredura c/c x
     # aplicacao lancada (26/11/2026: novembro sem as pernas da varredura).
     # Os titulos continuam a partir de HOJE.
     _c = os.environ.get('CORTE_SALDO')
     CORTE = min(HOJE, datetime.datetime.strptime(_c, '%d/%m/%Y').date()) if _c else HOJE
     out = {'corte': CORTE.strftime('%d/%m/%Y') if CORTE < HOJE else None,
-           'hoje': HOJE.strftime('%d/%m/%Y'), 'fim': FIM.strftime('%d/%m/%Y'),
-           'horizonte': HORIZONTE, 'ancora': ANCORA_DATA.strftime('%d/%m/%Y'),
+           'hoje': HOJE.strftime('%d/%m/%Y'), 'fim_est': FIM_EST.strftime('%d/%m/%Y'),
+           'ancora': ANCORA_DATA.strftime('%d/%m/%Y'),
            'gerado': datetime.datetime.now().strftime('%d/%m/%Y às %H:%M'),
            'ents': {}}
+    FIM_GERAL = FIM_EST
     for emp, cfg in EMP.items():
         NM, CT = nomes(emp), cats(emp)
+        itens, atr = [], []
+        for lado, ep, cn, raiz in (
+                ('receber', 'financas/contareceber', 'ListarContasReceber',
+                 'conta_receber_cadastro'),
+                ('pagar', 'financas/contapagar', 'ListarContasPagar',
+                 'conta_pagar_cadastro')):
+            for t in paginas(emp, ep, cn, raiz, rpp=500):
+                cint = t.get('codigo_lancamento_integracao') or ''
+                if any(cint.startswith(p) for p in IGNORA):
+                    continue
+                st = (t.get('status_titulo') or '').upper()
+                if st in ('PAGO', 'RECEBIDO', 'CANCELADO'):
+                    continue
+                v = t.get('data_vencimento') or ''
+                if len(v) != 10:
+                    continue
+                try:
+                    d = dt(v)
+                except Exception:
+                    continue
+                reg = {'lado': lado, 'd': v,
+                       'nome': NM.get(t.get('codigo_cliente_fornecedor'), '—'),
+                       'cat': (CT.get(t.get('codigo_categoria'))
+                               or ('rateio' if not t.get('codigo_categoria')
+                                   else t.get('codigo_categoria'))),
+                       'v': R2(t.get('valor_documento')),
+                       'doc': (t.get('numero_documento') or '').strip(),
+                       'st': st.title(), 'fonte': 'titulo'}
+                if HOJE <= d <= HOJE + datetime.timedelta(days=HORIZONTE):
+                    itens.append(reg)
+                elif d < HOJE:
+                    atr.append(reg)
+
+        # o periodo vai ate o ultimo vencimento em aberto dentro dos 365 dias
+        FIM = max([FIM_EST] + [dt(i['d']) for i in itens])
+        FIM_GERAL = max(FIM_GERAL, FIM)
         contas, agenda = [], []
         ultimo = None
         for cc, nome in cfg['contas']:
@@ -216,42 +259,10 @@ def coleta(HOJE):
                            'naoconc': nnc, 'vnaoconc': R2(naoconc),
                            'ultimo': ult_cc.strftime('%d/%m/%Y') if ult_cc else None})
 
-        itens, atr = [], []
-        for lado, ep, cn, raiz in (
-                ('receber', 'financas/contareceber', 'ListarContasReceber',
-                 'conta_receber_cadastro'),
-                ('pagar', 'financas/contapagar', 'ListarContasPagar',
-                 'conta_pagar_cadastro')):
-            for t in paginas(emp, ep, cn, raiz, rpp=500):
-                cint = t.get('codigo_lancamento_integracao') or ''
-                if any(cint.startswith(p) for p in IGNORA):
-                    continue
-                st = (t.get('status_titulo') or '').upper()
-                if st in ('PAGO', 'RECEBIDO', 'CANCELADO'):
-                    continue
-                v = t.get('data_vencimento') or ''
-                if len(v) != 10:
-                    continue
-                try:
-                    d = dt(v)
-                except Exception:
-                    continue
-                reg = {'lado': lado, 'd': v,
-                       'nome': NM.get(t.get('codigo_cliente_fornecedor'), '—'),
-                       'cat': (CT.get(t.get('codigo_categoria'))
-                               or ('rateio' if not t.get('codigo_categoria')
-                                   else t.get('codigo_categoria'))),
-                       'v': R2(t.get('valor_documento')),
-                       'doc': (t.get('numero_documento') or '').strip(),
-                       'st': st.title(), 'fonte': 'titulo'}
-                if HOJE <= d <= FIM:
-                    itens.append(reg)
-                elif d < HOJE:
-                    atr.append(reg)
-
         gn = {'n': 0, 'bruto': 0.0, 'taxa': 0.0}
         if cfg['getnet']:
-            pv = [x for x in extrato(emp, cfg['getnet'], HOJE, FIM)
+            # mes a mes: em periodo longo o extrato trunca
+            pv = [x for a, b in meses(HOJE, FIM) for x in extrato(emp, cfg['getnet'], a, b)
                   if x.get('cSituacao') == 'Previsto']
             gn = {'n': len(pv),
                   'bruto': R2(sum(x['nValorDocumento'] for x in pv
@@ -287,6 +298,8 @@ def coleta(HOJE):
         print('  %-7s contas %d | titulos %3d | agenda %3d | atrasados %3d | ultimo mov %s'
               % (emp, len(contas), len(itens), len(agenda), len(atr),
                  ultimo.strftime('%d/%m') if ultimo else '—'))
+    out['fim'] = FIM_GERAL.strftime('%d/%m/%Y')
+    out['horizonte'] = (FIM_GERAL - HOJE).days
     return out
 
 

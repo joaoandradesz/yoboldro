@@ -90,6 +90,7 @@ body{font-family:'Inter',sans-serif;background:var(--offwhite);color:var(--ink);
 .mespills button.on{background:var(--orange);color:var(--navy);border-color:var(--orange)}
 .mespills button.parc i{font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-left:5px}
 .mespills button.parc{border-style:dashed}
+.aviso-parc{background:#FEF2F2;border:1px solid #FCA5A5;color:#991B1B;border-radius:8px;padding:8px 12px;font-size:12.5px;margin:0 0 10px}
 .regsw{display:flex;align-items:center;gap:7px;margin-bottom:8px}
 .reglab{font-size:12px;color:#8A91A6}
 .regnota{font-size:11.5px;color:#8A91A6;margin-left:12px;line-height:1.45;max-width:420px}
@@ -514,6 +515,38 @@ td.av{color:var(--g500);font-size:12px}
  line-height:1.5!important;color:var(--g500)!important;margin:3mm 0 0!important}
 .pdoc .pg-b button,.pdoc .pg-b .rep-switch{display:none!important}
 .pdoc .pg-b .mixrow{font-size:9px}
+/* DRE e DFC no PDF (02/12/2026, Tiago: "ficou desconfigurado"). As regras da
+   tela (.xtbl.mat td.n2, tr.lvl2 td, td.avtot...) sao mais especificas que as
+   do .pdoc e voltavam com 11-12px: o % saia maior que o valor e o recuo por
+   nivel sumia. E o Chrome headless monta o PDF numa janela de 800px, entao as
+   regras de celular (tabela display:block, 1a coluna 112-140px) entravam na
+   medicao da paginacao. Aqui tudo e fixo: uma fonte, uma altura de linha
+   (valor + % embaixo, rotulo em ate 2 linhas), colunas de largura fixa. */
+.pdoc .pg-b table.xtbl.mat{display:table!important;table-layout:fixed!important;
+ width:100%!important;max-width:none!important;overflow:visible!important;box-shadow:none!important;
+ border-radius:0!important;font-size:7.4px!important;font-variant-numeric:tabular-nums;
+ font-feature-settings:'tnum' 1}
+.pdoc .pg-b .xtbl.mat th{font-size:6.6px!important;letter-spacing:.04em!important;
+ padding:3px 4px!important;height:24px;line-height:1.15!important;vertical-align:middle;
+ white-space:nowrap!important;text-align:right}
+.pdoc .pg-b .xtbl.mat th:first-child{width:30%!important;min-width:0!important;max-width:none!important;text-align:left}
+.pdoc .pg-b .xtbl.mat th:last-child{width:44px!important;letter-spacing:0!important;padding-left:2px!important}
+.pdoc .pg-b .xtbl.mat.dfc th:first-child{width:28%!important}
+.pdoc .pg-b .xtbl.mat th small{display:block;font-size:4.6px;letter-spacing:0;opacity:.8;white-space:normal;line-height:1.1}
+.pdoc .pg-b .xtbl.mat td{font-size:7.4px!important;line-height:1.2!important;height:22px;
+ padding:1.5px 4px!important;vertical-align:middle;text-align:right;white-space:nowrap!important}
+.pdoc .pg-b .xtbl.mat td.l,.pdoc .pg-b .xtbl.mat td:first-child{width:auto;min-width:0!important;
+ max-width:none!important;text-align:left;white-space:normal!important;overflow:hidden;
+ text-overflow:clip;line-height:1.15!important}
+.pdoc .pg-b .xtbl.mat td.n0{padding-left:4px!important}
+.pdoc .pg-b .xtbl.mat td.n1{padding-left:11px!important}
+.pdoc .pg-b .xtbl.mat td.n2{padding-left:18px!important}
+.pdoc .pg-b .xtbl.mat td.n3{padding-left:25px!important}
+.pdoc .pg-b .xtbl.mat i.avin{font-size:6.2px!important;line-height:1.1;margin-top:1px;
+ color:var(--g400);font-weight:500}
+.pdoc .pg-b .xtbl.mat td.avtot{font-size:6.6px!important;font-weight:600!important;color:var(--g500)}
+.pdoc .pg-b .xtbl.mat.dfc tr.res td.avtot,.pdoc .pg-b .xtbl.mat tr.r0 td.avtot{color:rgba(255,255,255,.7)}
+.pdoc .pg-b .xtbl.mat tr.sep td{font-size:6.6px!important;padding:6px 4px 2px!important;height:auto}
 
 @media print{
  @page{size:A4 landscape;margin:0}
@@ -569,6 +602,14 @@ function E(){return ENT==='consol'?{nome:'Consolidado Yó + Boldró',cnpj:'45.27
 /* mes parcial nao pode parecer fechado: ainda esta em carga, e os
    indicadores que dependem de documento que nao temos ficam em branco */
 function parcial(m){return (D.parciais||[]).indexOf(m||MES)>=0}
+/* 02/12/2026, Tiago: o DFC do mes em andamento entra no painel e no PDF com
+   aviso explicito. Um texto so, usado na tela, no pill e no PDF. */
+function avisoParcial(){var ps=(D.parciais||[]).filter(function(m){return D.meses.indexOf(m)>=0});
+ if(!ps.length)return '';
+ var lp=D.leitura_parcial||{}, nm=ps.map(function(m){var n=D.meses_nome[m]||m;
+  return ({'nov':'Novembro','dez':'Dezembro','out':'Outubro'}[n.slice(0,3)]||n)+n.slice(3)}).join(', ');
+ return nm+' incompleto e não auditado — classificações podem mudar.'+
+  (lp.quando?' Lido do Omie em '+lp.quando+(lp.ate?', movimentos até '+lp.ate:'')+'.':'')}
 /* mes sem DRE: a despesa dele ainda esta entrando, entao nao existe linha de
    resultado honesta para o mes — ele sai da tabela de competencia inteira e
    fica so no fluxo de caixa. A venda medida continua no cruzamento de
@@ -1485,12 +1526,14 @@ function pintaRelatorios(){
  ['fc','dre'].forEach(function(t){
   var h=document.getElementById(t+'head'); if(!h)return;
   var th='<th class="l">'+(t==='fc'?'Fluxo de caixa':'Categoria')+'</th>';
-  mesesDe(t==='fc'?'caixa':'comp').forEach(function(m){th+='<th>'+D.meses_nome[m]+(parcial(m)?'<br><small>em andamento</small>':'')+'</th>'});
+  mesesDe(t==='fc'?'caixa':'comp').forEach(function(m){th+='<th>'+D.meses_nome[m]+(parcial(m)?'<br><small>incompleto · não auditado</small>':'')+'</th>'});
   var semAv=(t==='dre')&&!mesesDe('comp').some(function(m){return soma(ENT,'comp',m,['FAT'])});
   h.innerHTML=th+'<th>Total</th><th class="av">'+
     (t==='fc'?'% saídas':(semAv?'—':'AV %'))+'</th>';
  });
  var fc=document.getElementById('fcbody'); if(fc)fc.innerHTML=matriz('caixa');
+ var fa=document.getElementById('fc-aviso'), av=avisoParcial();
+ if(fa)fa.innerHTML=av?'<div class="aviso-parc"><b>Atenção:</b> '+av+'</div>':'';
  var dr=document.getElementById('drebody'); if(dr)dr.innerHTML=matriz('comp');
  /* a nota do teto de CMV: o numero exibido na linha nao e a compra do mes, e
     quem le a DRE tem que ver isso na mesma tela, nao so no rodape da pagina. */
@@ -1900,6 +1943,8 @@ function pdocBuild(){
      PER=D.meses_nome[MES]||'';
  var TIT=ENT==='consol'?'Grupo <b>Yó + Boldró</b>'
    :(ENT==='boldro'?'Boldró <b>Praia Empreendimentos</b>':'<b>YO Noronha</b>');
+ var AVP=avisoParcial(), AVN=function(){if(!AVP)return null;var d=document.createElement('div');
+  d.className='aviso-parc';d.innerHTML='<b>Atenção:</b> '+AVP;return d};
  doc.innerHTML='';
  /* precisa estar renderizado para medir; fica fora da tela enquanto monta */
  doc.style.cssText='display:block;position:absolute;left:-20000px;top:0;width:297mm';
@@ -1909,6 +1954,7 @@ function pdocBuild(){
   +'<div class="marca">Exact <b>BR</b></div>'
   +'<div class="k">Relatório Gerencial</div><h1>'+TIT+'</h1>'
   +'<div class="per">'+PER+'</div>'
+  +(AVP?'<div class="aviso-parc" style="margin-top:10px"><b>Atenção:</b> '+AVP+'</div>':'')
   +'<div class="meta"><div><b>'+TS+'</b>data e hora da exportação</div>'
   +'<div><b>'+ENTL+'</b>visão</div>'
   +'<div><b>'+(REG==='comp'?'Competência':'Caixa')+'</b>regime na tela</div>'
@@ -1951,7 +1997,7 @@ function pdocBuild(){
  /* DRE e DFC em DUAS colunas por folha (padrao do Joao, 01/12/2026): enche a
     coluna da esquerda, depois a da direita, depois vira a folha */
  if(!document.getElementById('pdoc2css'))document.head.insertAdjacentHTML('beforeend',
-  '<style id="pdoc2css">.pdoc2{display:flex;gap:7mm;align-items:flex-start}.pdoc2>div{flex:1 1 0;min-width:0}.pdoc2 table{width:100%}</style>');
+  '<style id="pdoc2css">.pdoc2{display:flex;gap:6mm;align-items:flex-start}.pdoc2>div{flex:1 1 0;min-width:0}.pdoc2 table{width:100%}</style>');
  function tabela2(src,tit,sub){
   if(!src)return;
   var tbl=src.matches('table')?src:src.querySelector('table');
@@ -1976,7 +2022,7 @@ function pdocBuild(){
  var vz=function(sel){var e=document.querySelector(sel);
   return e&&e.innerHTML.trim()?e.cloneNode(true):null};
 
- bloco('Resumo do período','Os números do período em um olhar',[cl('#kpis')]);
+ bloco('Resumo do período','Os números do período em um olhar',[AVN(),cl('#kpis')]);
  /* a DRE sai em UMA folha, com a nota do CMV no pe — e a pagina 3 do padrao.
     Nao quebra: encaixa() no fim reduz a folha inteira ate caber. */
  tabela2(document.querySelector('#rep-dre table'),'DRE por categoria',
@@ -1991,7 +2037,7 @@ function pdocBuild(){
  ABERTO={};
  if(_fc)_fc.innerHTML=matriz('caixa');
  tabela2(document.querySelector('#rep-fc table'),'Fluxo de caixa (DFC)',
-        'Visão resumida · % sobre o total de saídas do mês');
+        'Visão resumida · % sobre o total de saídas do mês'+(AVP?' · ATENÇÃO: '+AVP:''));
  BLOCOS_DFC.forEach(function(B,bi){
   if('§=+*%'.indexOf(B[0].charAt(0))>=0)return;
   ABERTO['caixa|b'+bi]=1;
@@ -1999,8 +2045,9 @@ function pdocBuild(){
  });
  if(_fc)_fc.innerHTML=matriz('caixa');
  tabela2(document.querySelector('#rep-fc table'),'Fluxo de caixa por categoria',
-        'Todas as saídas abertas conta a conta · % sobre o total de saídas do mês');
+        'Todas as saídas abertas conta a conta · % sobre o total de saídas do mês'+(AVP?' · ATENÇÃO: '+AVP:''));
  ABERTO=_ab; if(_fc)_fc.innerHTML=matriz('caixa');
+ bloco('Faturamento × recebimento de out/26','Nota de outubro · cada degrau com a fonte',[vz('#ponte-out')]);
  bloco('Composição das saídas','Todas as saídas do período, agrupadas',[cl('.pz-grid')]);
  bloco('Onde vai cada real vendido','Insumo, equipe, casa e atrações',
        [vz('#op-kpis'),vz('#op-mix')]);
@@ -2078,7 +2125,7 @@ function render(){
 }
 document.getElementById('mespills').innerHTML=D.meses.map(function(m){
  return '<button data-m="'+m+'" class="'+(m===MES?'on':'')+(parcial(m)?' parc':'')+
-  '" onclick="setMes(\''+m+'\')" title="'+(parcial(m)?'mês em andamento: só o fluxo de caixa, ainda em carga':'')+'">'+
+  '" onclick="setMes(\''+m+'\')" title="'+(parcial(m)?avisoParcial():'')+'">'+
   D.meses_nome[m]+(parcial(m)?' <i>em andamento</i>':'')+'</button>'}).join('');
 window.addEventListener('scroll',function(){
  var y=scrollY+90,at='geral';
@@ -2278,6 +2325,9 @@ def ressalva():
             it = ((D['ents'][emp]['caixa'].get(m) or {}).get('itens') or [])
             dias = len({i[1] for i in it if len(i) > 1 and i[1]})
             q.append('%d lan&ccedil;amentos em %d dias na %s' % (len(it), dias, nome))
+        if m in (D.get('parciais') or []):
+            bloco_out += ('<b>%s incompleto e n&atilde;o auditado &mdash; classifica&ccedil;&otilde;es podem mudar.</b> '
+                          % {'2026-11': 'Novembro/26'}.get(m, D['meses_nome'][m]))
         bloco_out += ('<b>%s entra apenas no fluxo de caixa</b>: %s. O resultado por '
                       'compet&ecirc;ncia do m&ecirc;s entra quando a carga e a concilia&ccedil;&atilde;o fecharem. '
                       % (D['meses_nome'][m], ' e '.join(q)))
@@ -2387,6 +2437,33 @@ def data_projecao():
         return 'data de atualização não encontrada'
 
 
+def ponte_out():
+    """Ponte faturamento x recebimento de out/26 (Tiago, 02/12/2026). Os numeros
+    saem de conferencia/ponte_out26.json, gerado por conferencia/ponte_out26.py,
+    que aborta se a ponte nao fechar ou se o OFX nao bater com o DFC. Aqui so se
+    desenha: nenhum numero proprio."""
+    arq = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'conferencia', 'ponte_out26.json')
+    if not os.path.exists(arq):
+        return ''
+    P = json.load(open(arq, encoding='utf-8'))
+    if P['mes'] not in D['meses']:
+        return ''
+    esc = lambda t: t.replace('&', '&amp;').replace('<', '&lt;')
+    tr = ''
+    for rot, v, fonte, t in P['linhas']:
+        st = ' style="font-weight:700"' if t in ('base', 'res') else (
+            ' style="color:#991B1B"' if t == 'pend' else '')
+        tr += ('<tr%s><td class="l">%s<br><small style="color:var(--g500);font-weight:400">%s</small></td>'
+               '<td class="num" style="white-space:nowrap;vertical-align:top">%s</td></tr>'
+               % (st, esc(rot), esc(fonte), brlpt(v)))
+    return ('<div id="ponte-out" style="margin-top:22px"><h3 class="rep-t">Nota de outubro: faturamento &times; recebimento</h3>'
+            '<p class="repnote" style="margin:0 0 10px"><b>Por que out/26 faturou %s e recebeu %s no banco (diferen&ccedil;a de %s).</b> '
+            'S&oacute; Boldr&oacute;: a Y&oacute; n&atilde;o tem receita operacional. Cada degrau com a fonte; o que n&atilde;o tem documento '
+            'aparece em vermelho como pendente. A antecipa&ccedil;&atilde;o do cart&atilde;o pelo Santander &eacute; o que tira o cr&eacute;dito do D+30.</p>'
+            '<table class="xtbl"><tbody>%s</tbody></table></div>'
+            % (brlpt(P['fat']), brlpt(P['recebido']), brlpt(P['dif']), tr))
+
+
 SEC_REL = """<section id="relatorios"><div class="wrap">
 <div class="sec-head"><div class="k">Relatório detalhado</div>
 <h2>Tabelas por categoria <span class="light">— grupo e conta</span></h2>
@@ -2399,7 +2476,7 @@ SEC_REL = """<section id="relatorios"><div class="wrap">
 
 
 <h3 class="rep-t">Fluxo de caixa (DFC)</h3>
-<div id="rep-fc" class="repwrap on"><table class="xtbl mat dfc"><thead><tr id="fchead"></tr></thead><tbody id="fcbody"></tbody></table>
+<div id="rep-fc" class="repwrap on"><div id="fc-aviso"></div><table class="xtbl mat dfc"><thead><tr id="fchead"></tr></thead><tbody id="fcbody"></tbody></table>
 <p class="repnote">Demonstração do fluxo de caixa pelo método direto, a partir da movimentação das contas no Omie. Clique na linha com seta para abrir o nível de baixo, e <b>clique em qualquer número para abrir a caixa com os lançamentos</b> daquela conta naquele mês. O saldo abre por empresa e por conta bancária.</p></div>
 </div>
 </div></section>
@@ -2554,7 +2631,7 @@ def pagina(socios=False):
         ENTSW_SOC if socios else ENTSW,
         'Visão dos sócios · 2026' if socios else 'Fluxo de Caixa &amp; DRE Gerencial · 2026',
         data_projecao(),
-        SEC_REL,
+        SEC_REL.replace('<div id="dre-ajustes"></div>', '<div id="dre-ajustes"></div>' + ponte_out()),
         SEC_TX + SEC_DIA + SEC_MIX,
         SEC_AUD + SEC_ANO,
         '',

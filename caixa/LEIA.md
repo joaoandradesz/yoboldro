@@ -32,6 +32,22 @@ mês fechado. Enquanto for assim, o que está à frente de hoje na tela é só o
 alguém digitou. O conserto não é técnico: é lançar os fornecedores recorrentes
 como previsto antes do dia 25.
 
+## Horizonte: 365 dias
+
+Desde 02/12/2026 a coleta traz os títulos em aberto, a receber e a pagar, com
+vencimento até **365 dias** à frente (`HORIZONTE = 365` em `coleta_dash.py`; era 90 —
+o Tiago pediu 100%, o João limitou a um ano). O fim do período é o maior vencimento
+dentro desse ano (`fim` e `horizonte` no `dados_caixa.json`), nunca menos de 90 dias.
+Na tela, o botão "365 dias" mostra o período inteiro. A agenda (movimento "Previsto"
+do extrato) é lida mês a mês até esse fim.
+
+A **estimativa** (`estimativa.py`) continua nos 90 dias (`fim_est`): projetar
+despesa recorrente um ano à frente seria inventar, não ler.
+
+Rodar a coleta com o mesmo corte de saldo da última publicação:
+`CORTE_SALDO=31/10/2026 python3 caixa/coleta_dash.py` (novembro ainda sem as
+pernas da varredura).
+
 ## Três coisas que são diferentes da Amana
 
 1. **O saldo é âncora + movimento realizado**, não + movimento *conciliado*. A

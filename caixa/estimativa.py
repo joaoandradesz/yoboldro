@@ -350,7 +350,8 @@ def receita_amana(x, H, F):
 
 def roda():
     D = json.load(open(os.path.join(AQUI, 'dados_caixa.json'), encoding='utf-8'))
-    H, F = dt(D['hoje']), dt(D['fim'])
+    # a estimativa fica nos 90 dias (fim_est); os titulos vao ate o ultimo vencimento
+    H, F = dt(D['hoje']), dt(D.get('fim_est') or D['fim'])
     out = {'gerado': datetime.datetime.now().strftime('%d/%m/%Y às %H:%M'), 'ents': {}}
     for emp in C.EMP:
         x = D['ents'][emp]
