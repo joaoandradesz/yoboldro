@@ -2022,7 +2022,11 @@ function pdocBuild(){
  var vz=function(sel){var e=document.querySelector(sel);
   return e&&e.innerHTML.trim()?e.cloneNode(true):null};
 
- bloco('Resumo do período','Os números do período em um olhar',[AVN(),cl('#kpis')]);
+ /* Resumo: o aviso de mes parcial so fica se os cartoes couberem junto; senao sai daqui
+    (continua na capa e no DFC) -- antes empurrava os cartoes e deixava a folha so com o aviso */
+ (function(){var a=AVN(),k=cl('#kpis');if(!k){bloco('Resumo do período','Os números do período em um olhar',[a]);return}
+  var b=page('Resumo do período','Os números do período em um olhar');if(a)b.appendChild(a);b.appendChild(k);
+  if(a&&!cabe(b))b.removeChild(a);})();
  /* a DRE sai em UMA folha, com a nota do CMV no pe — e a pagina 3 do padrao.
     Nao quebra: encaixa() no fim reduz a folha inteira ate caber. */
  tabela2(document.querySelector('#rep-dre table'),'DRE por categoria',
