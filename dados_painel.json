@@ -47758,12 +47758,13 @@
       "5": -7574.0,
       "11": -17177.38,
       "CC": 100000.0,
-      "1": 165122.28,
+      "1": 169261.65,
       "8": -1876.3799999999999,
       "14": -2385.0,
       "9": -2000.0,
       "10": 4.07,
-      "IR": -0.03
+      "IR": -0.03,
+      "3": -4139.37
      },
      "contas": {
       "NEUTRO|Ajustes e estornos - entrada": 9.17,
@@ -47775,7 +47776,7 @@
       "6|Diarista (OIA)": -8933.14,
       "CC|Conta corrente YO Noronha - entrada": 100000.0,
       "NEUTRO|Transferência entre contas - saída": -226417.07000000007,
-      "1|Receita operacional (salão)": 165122.28,
+      "1|Receita operacional (salão)": 169261.65,
       "8|Tarifas bancárias": -282.18000000000006,
       "8|Sistemas": -1594.1999999999998,
       "14|Artistas e couvert": -2385.0,
@@ -47789,7 +47790,8 @@
       "4|Frios, laticínios e congelados": -1140.0,
       "10|Rendimentos de aplicações": 4.45,
       "10|IOF": -0.38,
-      "IR|IRPJ": -0.03
+      "IR|IRPJ": -0.03,
+      "3|Taxa de cartão crédito": -4139.37
      },
      "lanc": {
       "NEUTRO|Ajustes e estornos - entrada": 4,
@@ -47801,7 +47803,7 @@
       "6|Diarista (OIA)": 27,
       "CC|Conta corrente YO Noronha - entrada": 1,
       "NEUTRO|Transferência entre contas - saída": 8,
-      "1|Receita operacional (salão)": 50,
+      "1|Receita operacional (salão)": 51,
       "8|Tarifas bancárias": 10,
       "8|Sistemas": 3,
       "14|Artistas e couvert": 2,
@@ -47815,7 +47817,8 @@
       "4|Frios, laticínios e congelados": 1,
       "10|Rendimentos de aplicações": 1,
       "10|IOF": 1,
-      "IR|IRPJ": 1
+      "IR|IRPJ": 1,
+      "3|Taxa de cartão crédito": 1
      },
      "familias": {
       "cozinha": -13393.68,
@@ -49450,12 +49453,34 @@
        "",
        "",
        ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "31/08/2026",
+       4139.37,
+       "Taxa retida pela GetNet no crédito",
+       "retif. 04/12",
+       "Santander",
+       "bruto = líquido creditado + taxa retida (MDR 2.010,00 + antecipação 2.129,37)",
+       "",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "31/08/2026",
+       -4139.37,
+       "GetNet: taxa retida no crédito",
+       "retif. 04/12",
+       "Santander",
+       "MDR 2.010,00 + antecipação 2.129,37",
+       "",
+       ""
       ]
      ]
     },
     "2026-09": {
      "grupos": {
-      "1": 1059150.87,
+      "1": 1081961.23,
       "4": -357256.19000000006,
       "6": -137574.35999999993,
       "11": -50532.649999999994,
@@ -49465,14 +49490,14 @@
       "NEUTRO": 11128.229999999363,
       "14": -23215.83,
       "CC": -3466.67,
-      "3": -12116.620000000003,
+      "3": -34926.98,
       "2": -5856.05,
       "7": -825.42,
       "10": 28.54,
       "IR": -1.5
      },
      "contas": {
-      "1|Receita operacional (salão)": 1059150.87,
+      "1|Receita operacional (salão)": 1081961.23,
       "4|Hortifrúti": -23048.390000000003,
       "6|Alimentação de colaboradores": -24874.32,
       "4|Secos e mercearia": -79035.87999999999,
@@ -49520,10 +49545,11 @@
       "6|Rescisões": -3106.0299999999997,
       "10|Rendimentos de aplicações": 34.94,
       "10|IOF": -6.4,
-      "IR|IRPJ": -1.5
+      "IR|IRPJ": -1.5,
+      "3|Taxa de cartão crédito": -22810.36
      },
      "lanc": {
-      "1|Receita operacional (salão)": 323,
+      "1|Receita operacional (salão)": 324,
       "4|Hortifrúti": 14,
       "6|Alimentação de colaboradores": 13,
       "4|Secos e mercearia": 34,
@@ -49571,7 +49597,8 @@
       "6|Rescisões": 2,
       "10|Rendimentos de aplicações": 1,
       "10|IOF": 1,
-      "IR|IRPJ": 1
+      "IR|IRPJ": 1,
+      "3|Taxa de cartão crédito": 1
      },
      "familias": {
       "cozinha": -243008.02000000002,
@@ -61414,12 +61441,34 @@
        "",
        "",
        ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "30/09/2026",
+       22810.36,
+       "Taxa retida pela GetNet no crédito",
+       "retif. 04/12",
+       "Santander",
+       "bruto = líquido creditado + taxa retida (MDR 10.451,57 + antecipação 12.358,79)",
+       "",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "30/09/2026",
+       -22810.36,
+       "GetNet: taxa retida no crédito",
+       "retif. 04/12",
+       "Santander",
+       "MDR 10.451,57 + antecipação 12.358,79",
+       "",
+       ""
       ]
      ]
     },
     "2026-10": {
      "grupos": {
-      "1": 1049132.56,
+      "1": 1074911.85,
       "6": -140386.5,
       "NEUTRO": 8000.0,
       "4": -426276.3899999999,
@@ -61429,7 +61478,7 @@
       "11": -61679.509999999995,
       "9": -8000.0,
       "14": -42840.0,
-      "3": -96320.23000000001,
+      "3": -122099.52,
       "CC": -100000.0,
       "2": -36686.11,
       "13": -340.0,
@@ -61437,7 +61486,7 @@
       "IR": -8.99
      },
      "contas": {
-      "1|Receita operacional (salão)": 1049132.56,
+      "1|Receita operacional (salão)": 1074911.85,
       "6|ISS | Permanência": -4972.6900000000005,
       "NEUTRO|Transferência entre contas - saída": -1449221.54,
       "4|Proteínas (carnes e frutos do mar)": -78294.06999999999,
@@ -61496,10 +61545,11 @@
       "5|Reposição de utensílios": -890.4,
       "10|IOF": -15.25,
       "IR|IRPJ": -8.99,
-      "10|Rendimentos de aplicações": 55.12
+      "10|Rendimentos de aplicações": 55.12,
+      "3|Taxa de cartão crédito": -25779.29
      },
      "lanc": {
-      "1|Receita operacional (salão)": 337,
+      "1|Receita operacional (salão)": 338,
       "6|ISS | Permanência": 17,
       "NEUTRO|Transferência entre contas - saída": 21,
       "4|Proteínas (carnes e frutos do mar)": 35,
@@ -61558,7 +61608,8 @@
       "5|Reposição de utensílios": 1,
       "10|IOF": 1,
       "IR|IRPJ": 1,
-      "10|Rendimentos de aplicações": 1
+      "10|Rendimentos de aplicações": 1,
+      "3|Taxa de cartão crédito": 1
      },
      "familias": {
       "cozinha": -162364.34000000005,
@@ -70605,6 +70656,28 @@
        "CONTAMAX",
        "Santander - ContaMax",
        "",
+       "",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "31/10/2026",
+       25779.29,
+       "Taxa retida pela GetNet no crédito",
+       "retif. 04/12",
+       "Santander",
+       "bruto = líquido creditado + taxa retida (MDR 11.668,22 + antecipação 12.752,27 + aluguel da máquina 1.358,80)",
+       "",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "31/10/2026",
+       -25779.29,
+       "GetNet: taxa retida no crédito",
+       "retif. 04/12",
+       "Santander",
+       "MDR 11.668,22 + antecipação 12.752,27 + aluguel da máquina 1.358,80",
        "",
        ""
       ]
@@ -87449,8 +87522,8 @@
     "2026-08": {
      "ini": 0.0,
      "fim": 191997.19,
-     "entradas": 265135.9,
-     "saidas": -73138.71000000008,
+     "entradas": 269275.27,
+     "saidas": -77278.08,
      "contas": {
       "Santander": 0,
       "Santander - ContaMax": 191997.19
@@ -87459,8 +87532,8 @@
     "2026-09": {
      "ini": 191997.19,
      "fim": 599870.43,
-     "entradas": 1070314.04,
-     "saidas": -662440.7999999999,
+     "entradas": 1093124.4,
+     "saidas": -685251.16,
      "contas": {
       "Santander": 0,
       "Santander - ContaMax": 599870.43
@@ -87469,8 +87542,8 @@
     "2026-10": {
      "ini": 599870.43,
      "fim": 592999.13,
-     "entradas": 1075082.54,
-     "saidas": -1081953.8399999999,
+     "entradas": 1100861.83,
+     "saidas": -1107733.13,
      "contas": {
       "Santander": 0,
       "Santander - ContaMax": 592999.13
@@ -112095,5 +112168,13 @@
   "mes": "2026-11",
   "quando": "04/12/2026",
   "ate": "30/11/2026"
+ },
+ "retif_bruto": {
+  "quando": "04/12/2026",
+  "meses": {
+   "2026-08": 4139.37,
+   "2026-09": 22810.36,
+   "2026-10": 25779.29
+  }
  }
 }

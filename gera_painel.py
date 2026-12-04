@@ -2466,6 +2466,12 @@ def ressalva():
         'acompanha os 33%% da receita e o IR do trimestre &eacute; rateado de novo pela receita. '
         'O EBITDA consolidado de agosto saiu de R$ -182.005,58 para %s e o de setembro de '
         'R$ 88.857,26 para %s; o lucro l&iacute;quido de setembro saiu de R$ 63.895,78 para %s. '
+        '<b>Em 04/12/2026 o fluxo de caixa de agosto, setembro e outubro foi retificado para o valor bruto</b>: '
+        'nesses meses a venda de cart&atilde;o entrou no banco pelo valor creditado, j&aacute; sem a taxa. O recebimento '
+        'passou a mostrar o bruto e a taxa retida (MDR, antecipa&ccedil;&atilde;o e, em outubro, o aluguel da m&aacute;quina) '
+        'aparece como sa&iacute;da em Taxa de cart&atilde;o: R$ 4.139,37 em agosto, R$ 22.810,36 em setembro e '
+        'R$ 25.779,29 em outubro. Gera&ccedil;&atilde;o de caixa, saldo e DRE n&atilde;o mudaram. Desde novembro o CSC lan&ccedil;a '
+        'a venda bruta na conta GetNet e a transfer&ecirc;ncia para o banco como transfer&ecirc;ncia entre contas. '
         '%s%s'
         'Dados lidos da API do Omie em %s.'
         % (rec, dias_ago, bloco_cmv, bloco_ir, bloco_out,
