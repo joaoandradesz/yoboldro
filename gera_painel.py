@@ -664,8 +664,15 @@ function soGrupo(ent,reg,mes,gs){var b=bloco(ent,reg,mes),o={};
  Object.keys(b.contas).forEach(function(k){var g=k.split('|')[0];
   if(gs.indexOf(g)>=0)o[k.split('|')[1]]=(o[k.split('|')[1]]||0)+b.contas[k]});return o}
 
+/* 04/12/2026: a YO entra desde jan/26; a Boldro so existe a partir de ago/26 (a casa
+   abriu em 18/08). Com a Boldro selecionada, jan-jul somem do seletor. */
+var INICIO={boldro:'2026-08'}, ABERTURA='2026-08';
+function ajustaMeses(){var ini=INICIO[ENT]||'';
+ if(MES<ini){MES=D.meses.filter(function(m){return m>=ini&&!parcial(m)}).slice(-1)[0]||MES}
+ document.querySelectorAll('.mespills button').forEach(function(b){
+  b.style.display=b.dataset.m<ini?'none':'';b.classList.toggle('on',b.dataset.m===MES)})}
 function setEntity(e){ENT=e;document.querySelectorAll('.entsw button').forEach(function(b){
- b.classList.toggle('on',b.dataset.ent===e)});render()}
+ b.classList.toggle('on',b.dataset.ent===e)});ajustaMeses();render()}
 function setMes(m){MES=m;document.querySelectorAll('.mespills button').forEach(function(b){
  b.classList.toggle('on',b.dataset.m===m)});render()}
 function setRegime(r){REG=r;document.querySelectorAll('.regsw button,.rep-switch button').forEach(function(b){
@@ -1130,6 +1137,7 @@ function kpis(){
          :['Vendas brutas',brl(bruta),'o que a casa vendeu em '+D.meses_nome[MES],
            'antes dos tributos · líquida: '+brl(k.venda)],
   semVenda?['Venda por dia',emC('depende da venda do mês'),'','']
+         :MES<ABERTURA?['Venda por dia','—','a casa abriu em 18/08/2026','antes disso a YO estava em obra']
          :['Venda por dia',brl(bruta/dias),dias+' dias de operação','é o número que o salão sente'],
   tkCard(),
   (semVenda||custoEmCarga)
@@ -1140,7 +1148,7 @@ function kpis(){
    'investimento e aporte ficam fora · caixa do mês: '+brl(s.fim-s.ini)],
   pgtoCard(), contasCard(),
   ['Dinheiro em caixa',brl(s.fim),'no banco ao fim do mês',
-   fixo?('dá para '+(s.fim/fixo).toFixed(1).replace('.',',')+' mês de casa aberta'):''],
+   (fixo&&MES>=ABERTURA)?('dá para '+(s.fim/fixo).toFixed(1).replace('.',',')+' mês de casa aberta'):''],
   turnoCard(), diaForteCard()
  ].map(card).join('')+notaEbitdaCmv();
 }
@@ -1756,7 +1764,8 @@ function operacao(){
      :'a abertura por cozinha e bar entra quando o insumo deixar de vir num balde só'],
   ['Equipe',pc(k.pessoal,base),brl(k.pessoal)+' entre fixos, diaristas e PJ — o alojamento fica em custos de operação',
    'referência: 25% a 32%'],
-  ['Custo de casa aberta',brl(fixo/dias),'por dia de operação',
+  MES<ABERTURA?['Custo de casa aberta','—','a casa abriu em 18/08/2026','']
+  :['Custo de casa aberta',brl(fixo/dias),'por dia de operação',
    'sem vender nada, a casa custa isso por dia'],
   (ENT==='boldro'&&k.ocupacao<1000)
     ?['Ocupação',emC('a Boldró não paga arrendamento: o ponto é arrendado pela YO, '+
@@ -2212,6 +2221,7 @@ document.getElementById('mespills').innerHTML=D.meses.map(function(m){
  return '<button data-m="'+m+'" class="'+(m===MES?'on':'')+(parcial(m)?' parc':'')+
   '" onclick="setMes(\''+m+'\')" title="'+(parcial(m)?avisoParcial():'')+'">'+
   D.meses_nome[m]+(parcial(m)?' <i>em andamento</i>':'')+'</button>'}).join('');
+ajustaMeses();
 window.addEventListener('scroll',function(){
  var y=scrollY+90,at='geral';
  document.querySelectorAll('section,header').forEach(function(s){if(s.offsetTop<=y)at=s.id});
