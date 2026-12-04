@@ -2127,16 +2127,19 @@ function pdocBuild(){
    [].slice.call(tbl.querySelectorAll('colgroup')).forEach(function(c){t.appendChild(c.cloneNode(true))});
    t.appendChild(document.createElement('tbody')); return t; };
   var b,cols,ci,cont=false;
+  /* 04/12/2026: com jan-out a tabela mes a mes tem 12 colunas e em meia folha os
+     numeros saiam cortados ("314..."). Passou de 7 colunas, ocupa a folha inteira. */
+  var hr=tbl.tHead&&tbl.tHead.rows[0], largo=!!hr&&hr.cells.length>7;
   var nova=function(){ b=page(tit,sub+(cont?' (continuação)':''));
    if(pre&&!cont)b.appendChild(pre); cont=true;
    var w=document.createElement('div'); w.className='pdoc2'; b.appendChild(w);
-   cols=[0,1].map(function(){var c=document.createElement('div');w.appendChild(c);var t=molde();c.appendChild(t);return t}); ci=0; };
+   cols=(largo?[0]:[0,1]).map(function(){var c=document.createElement('div');w.appendChild(c);var t=molde();c.appendChild(t);return t}); ci=0; };
   nova(); var n=0;
   rows.forEach(function(r){ cols[ci].tBodies[0].appendChild(r.cloneNode(true)); n++;
    if(!cabe(b)&&n>1){ cols[ci].tBodies[0].removeChild(cols[ci].tBodies[0].lastChild);
-    if(ci===0)ci=1; else nova();
+    if(ci===0&&!largo)ci=1; else nova();
     cols[ci].tBodies[0].appendChild(r.cloneNode(true)); n=1; } });
-  if(!cols[1].tBodies[0].rows.length)cols[1].parentElement.style.visibility='hidden';
+  if(cols[1]&&!cols[1].tBodies[0].rows.length)cols[1].parentElement.style.visibility='hidden';
  }
  var cl=function(sel){var e=document.querySelector(sel);return e?e.cloneNode(true):null};
  var vz=function(sel){var e=document.querySelector(sel);
