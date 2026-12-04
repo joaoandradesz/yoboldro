@@ -2073,6 +2073,8 @@ function pdocBuild(){
        'Cada número de venda do mês, o que ele mede e a conta que o liga à receita bruta',
        [vz('#rec-seis')]);
  ABERTO=_as; seisNumeros();
+ /* orcado x realizado por ultimo, como na Amana (Tiago, 27/11) */
+ bloco('Orçado × realizado','Orçamento da diretoria (projeção de caixa, consolidado) contra o caixa realizado',[vz('#rep-orc')]);
 
  /* trava: folha que passar da pagina REDUZ ate caber, nunca corta.
     O piso era .52 e o piso cortava — a folha "Quando a casa vende" passava
@@ -2104,8 +2106,59 @@ addEventListener('beforeprint',function(){
 addEventListener('afterprint',function(){
  var d=document.getElementById('pdoc'); if(d)d.innerHTML=''; });
 
+
+/* ---------- orcado x realizado (03/12/2026) ----------
+   O orcamento da diretoria e PROJECAO DE CAIXA e consolidado (a planilha nao separa
+   Yo de Boldro): o realizado e o caixa do grupo, grupo a grupo, so nos meses que as
+   duas series cobrem. Fonte: versao corrigida do Tiago, aba Projecao Caixa Acompanhamento. */
+var ORXRE=[
+ ['(+) Entradas da operação','entradas',['1','OR'],1],
+ ['(+) Entradas não operacionais (aporte, patrocínio)','entradas_nao_op',['12'],1],
+ ['(–) Custos variáveis (impostos, cartão, taxa de serviço)','variaveis',['2','3'],-1],
+ ['(–) Insumos e frete','insumos',['4'],-1],
+ ['(–) Pessoal','pessoal',['6'],-1],
+ ['(–) Despesas operacionais e administrativas','administrativas',['5','7','8','9','14'],-1],
+ ['(±) Resultado financeiro e provisão de IR','',['10','IR'],1],   /* entram na geracao operacional do painel; o orcamento nao tem a linha */
+ ['(±) Ajuste do realizado (planilha do orçamento)','ajuste_op',[],1],
+ ['= Geração de caixa operacional','ger_operacional',GRUPOS_OP,1],   /* a mesma definicao do cartao do topo */
+ ['(–) Obra e investimentos','investimento',['11'],-1],
+ ['= Geração de caixa final','ger_final',null,1],
+ ['Saldo no fim do mês','saldo_fim',null,1]];
+function orcCx(m,gs){var t=0;['boldro','yo'].forEach(function(e){var g=((((D.ents[e]||{}).caixa||{})[m])||{}).grupos||{};gs.forEach(function(k){t+=g[k]||0})});return t}
+function orcSaldo(m,k){var t=0;['boldro','yo'].forEach(function(e){t+=((((D.ents[e]||{}).saldos||{})[m])||{})[k]||0});return t}
+function renderOrc(){
+ var el=document.getElementById('rep-orc'); if(!el)return;
+ var O=D.orcamento, L=(O||{}).linhas||{};
+ if(!O){el.innerHTML='';return}
+ if(ENT!=='consol'){el.innerHTML='<p class="repnote">O orçamento da diretoria é consolidado — a planilha não separa Yó de Boldró. Veja na visão <b>Consolidado</b>.</p>';return}
+ var ms=D.meses.filter(function(m){return (L.entradas||{})[m]!==undefined});
+ if(!ms.length){el.innerHTML='';return}
+ var h='<div style="overflow-x:auto"><table class="xtbl ort" style="min-width:980px"><thead><tr><th class="l" style="min-width:230px">Linha</th>';
+ ms.forEach(function(m){h+='<th colspan="3">'+D.meses_nome[m]+(parcial(m)?' <small>em andamento</small>':'')+'</th>'});
+ h+='</tr><tr><th></th>'; ms.forEach(function(){h+='<th>orçado</th><th>realizado</th><th>variação</th>'}); h+='</tr></thead><tbody>';
+ ORXRE.forEach(function(r){
+  var tot=r[0].charAt(0)==='='||r[0].indexOf('Saldo')===0;
+  h+='<tr'+(tot?' class="tt"':'')+'><td class="l">'+r[0]+'</td>';
+  ms.forEach(function(m){
+   var o=(L[r[1]]||{})[m];
+   if(o===undefined||o===null||(!o&&r[2]&&r[2].length===0)){var rr=(r[2]&&r[2].length)?orcCx(m,r[2]):null;h+='<td>—</td><td>'+(rr===null?'—':brl(rr))+'</td><td>—</td>';return}
+   var oc=r[3]<0?-Math.abs(o):o;
+   if(r[2]&&!r[2].length){h+='<td>'+brl(oc)+'</td><td>—</td><td>—</td>';return}
+   var re=r[1]==='saldo_fim'?orcSaldo(m,'fim'):(r[1]==='ger_final'?orcSaldo(m,'fim')-orcSaldo(m,'ini'):orcCx(m,r[2]));
+   var d=re-oc;
+   h+='<td>'+brl(oc)+'</td><td>'+brl(re)+'</td><td class="'+(d<0?'neg':'')+'">'+(d>0?'+':'')+brl(d)+'</td>';
+  });
+  h+='</tr>';
+ });
+ h+='</tbody></table></div><p class="repnote">O orçamento é <b>projeção de caixa</b> e consolidado, então o realizado aqui é o caixa do grupo, não a competência. '+
+  'Variação positiva é melhor que o orçado em entrada e pior em saída: compare o sinal com a linha. '+
+  'O "ajuste do realizado" é a correção que a própria planilha do orçamento faz nos meses já fechados; não tem lançamento correspondente no caixa. '+
+  (ms.some(parcial)?'O mês em andamento ainda não tem a carga completa no Omie. ':'')+'Fonte do orçado: '+(O.fonte||'—')+'.</p>';
+ el.innerHTML=h;
+}
 function render(){
  var e=E();
+ renderOrc();
  document.getElementById('heroTitle').innerHTML=temDado(ENT)
   ? (SOCIOS?'Visão dos <b>sócios</b>':(fase(ENT)==='pre_operacao'
      ?'Implantação em <b>'+D.meses_nome[MES]+'</b>':'A casa em <b>'+D.meses_nome[MES]+'</b>'))
@@ -2482,6 +2535,9 @@ SEC_REL = """<section id="relatorios"><div class="wrap">
 <h3 class="rep-t">Fluxo de caixa (DFC)</h3>
 <div id="rep-fc" class="repwrap on"><div id="fc-aviso"></div><table class="xtbl mat dfc"><thead><tr id="fchead"></tr></thead><tbody id="fcbody"></tbody></table>
 <p class="repnote">Demonstração do fluxo de caixa pelo método direto, a partir da movimentação das contas no Omie. Clique na linha com seta para abrir o nível de baixo, e <b>clique em qualquer número para abrir a caixa com os lançamentos</b> daquela conta naquele mês. O saldo abre por empresa e por conta bancária.</p></div>
+
+<h3 class="rep-t">Orçado × realizado</h3>
+<div id="rep-orc" class="repwrap on"></div>
 </div>
 </div></section>
 """

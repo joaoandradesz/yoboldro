@@ -27,17 +27,19 @@ GRUPOS_CX = GRUPOS + ['1', '11', '12', '13', 'CC', 'OR', 'NEUTRO']
 # mes). E consolidado: nao separa YO de Boldro, e por isso so aparece na visao
 # consolidada. Os valores sao os da planilha, nao recalculados.
 ORC = {
-    'fat': 990000.0,
+    'fat': 1400000.0,
     'linhas': [
-        ['IMP', 'Impostos sobre a venda', -118800.0, 1],
-        ['CAR', 'Cartão de crédito', -19800.0, 1],
-        ['TXS', 'Distribuição da taxa de serviço', -118800.0, 1],
-        ['CMV', 'CMV (insumos e frete)', -297000.0, 1],
-        ['PES', 'Custo de pessoal total', -279800.0, 0],
-        ['ADM', 'Despesas operacionais e administrativas', -155775.0, 0],
+        # versao corrigida do Tiago (03/12/2026), aba "Simulacao DRE"
+        ['IMP', 'Impostos sobre a venda', -168000.0, 1],
+        ['CAR', 'Cartão de crédito', -28000.0, 1],
+        ['TXS', 'Distribuição da taxa de serviço', -168000.0, 1],
+        ['CMV', 'CMV (insumos e frete)', -420000.0, 1],
+        ['PES', 'Custo de pessoal total', -306750.0, 0],
+        ['ADM', 'Despesas operacionais e administrativas', -158075.0, 0],
     ],
     'meses': ["set/26", "out/26", "nov/26", "dez/26", "jan/27", "fev/27", "mar/27", "abr/27", "mai/27", "jun/27", "jul/27", "ago/27", "set/27", "out/27", "nov/27", "dez/27"],
-    'fat_mes': [1050000.0, 1000000.0, 850000.0, 700000.0, 1800000.0, 1200000.0, 800000.0, 700000.0, 450000.0, 700000.0, 1300000.0, 1350000.0, 1500000.0, 1500000.0, 1500000.0, 1500000.0],
+    # "Entrada Projetada" da aba Projecao Caixa Acompanhamento (03/12/2026)
+    'fat_mes': [1050000.0, 1000000.0, 840000.0, 700000.0, 1800000.0, 1200000.0, 800000.0, 700000.0, 450000.0, 700000.0, 1300000.0, 1650000.0, 1500000.0, 1500000.0, 1350000.0, 1200000.0],
 }
 BASE = {
     'meses': D['meses'],
@@ -403,6 +405,7 @@ var ORXRE = [
  ['(–) Pessoal',                  'pessoal',         ['6'],          -1],
  ['(–) Variáveis',               'variaveis',       ['2','3'],      -1],
  ['(–) Administrativas',          'administrativas', ['5','7','8','9','14'], -1],
+ ['(±) Ajuste do realizado',      'ajuste_op',       [],              1],   /* da planilha do Tiago: sem par no caixa */
  ['= Geração operacional',        'ger_operacional', ['1','OR','3','4','5','6','7','8','9','14'], 1],
  ['(–) Investimento',             'investimento',    ['11'],         -1],
  ['= Geração final',              'ger_final',       null,            1],
@@ -436,6 +439,7 @@ function orcReal(){
           : r[1]==='ger_final' ? realCx(m,['1','OR','3','4','5','6','7','8','9','14','11','12','13','CC','NEUTRO','2','10'])
           : realCx(m,r[2]);
    if(o===undefined||o===null){h+='<td class="n">—</td><td class="n">'+brl(re)+'</td><td class="n">—</td>';return}
+   if(r[2]&&!r[2].length){h+='<td class="n">'+brl(o)+'</td><td class="n">—</td><td class="n">—</td>';return}
    // o orcamento guarda saida como positivo; o realizado vem com sinal
    var oc = r[3]<0 ? -Math.abs(o) : o;
    var d = re-oc;
