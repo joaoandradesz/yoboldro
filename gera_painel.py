@@ -547,6 +547,21 @@ td.av{color:var(--g500);font-size:12px}
 .pdoc .pg-b .xtbl.mat td.avtot{font-size:6.6px!important;font-weight:600!important;color:var(--g500)}
 .pdoc .pg-b .xtbl.mat.dfc tr.res td.avtot,.pdoc .pg-b .xtbl.mat tr.r0 td.avtot{color:rgba(255,255,255,.7)}
 .pdoc .pg-b .xtbl.mat tr.sep td{font-size:6.6px!important;padding:6px 4px 2px!important;height:auto}
+/* 04/12/2026 (Joao: "numeros desproporcionais, partes sobressaindo"). As tabelas
+   clonadas da tela traziam 10,5-12px fixos em algumas celulas (obs, av, %, tags) ao lado
+   de 8,4px nas outras. No PDF toda celula herda a fonte da tabela; so o que e secundario
+   (%, seta, etiqueta) desce para .85em. :where() deixa a regra com especificidade baixa,
+   entao as regras proprias da DRE/DFC (.xtbl.mat) continuam valendo. */
+.pdoc .pg-b td,.pdoc .pg-b th{font-size:inherit!important}
+.pdoc .pg-b thead th{font-size:7.4px!important}
+.pdoc .pg-b td :where(*:not(.pc,.pq,.tend,.tag,small,.avin,.sub2,.mg)),
+.pdoc .pg-b th :where(*:not(small)){font-size:inherit!important;line-height:inherit!important}
+.pdoc .pg-b td.av,.pdoc .pg-b td .pc,.pdoc .pg-b td .pq,.pdoc .pg-b td .tend,
+.pdoc .pg-b td .tag,.pdoc .pg-b td small{font-size:.85em!important}
+.pdoc .pg-b td.av :where(*){font-size:inherit!important}
+.pdoc .pg-b .xtbl.mat th small{font-size:5.4px!important}
+/* sombra de tabela vira retangulo cinza no PDF (atras das duas colunas) */
+.pdoc .pg-b table{box-shadow:none!important}
 
 @media print{
  @page{size:A4 landscape;margin:0}
@@ -1972,11 +1987,24 @@ function pdocBuild(){
   doc.appendChild(sec); return sec.querySelector('.pg-b');
  }
  var cabe=function(b){return b.scrollHeight<=b.clientHeight};
+ /* 04/12/2026: bloco com tabela longa que nao cabe na folha nao encolhe mais
+    (a trava chegava a 46% e o dia a dia saia com letra de 4px, ao lado de folhas
+    a 100%). O que vem antes da tabela fica no alto e a tabela segue em duas
+    colunas, como DRE e DFC. */
  function bloco(tit,sub,nodes){
   var ns=nodes.filter(Boolean); if(!ns.length)return;
   var b=page(tit,sub);
-  ns.forEach(function(n){ b.appendChild(n);
-   if(!cabe(b)&&b.children.length>1){ b.removeChild(n); b=page(tit,sub+' (continuação)'); b.appendChild(n); } });
+  ns.forEach(function(n){ if(!b)b=page(tit,sub+' (continuação)'); b.appendChild(n);
+   if(cabe(b))return;
+   var ts=[].slice.call(n.querySelectorAll('table')).filter(function(t){return t.tBodies[0]&&t.tBodies[0].rows.length>6});
+   if(ts.length===1){ b.removeChild(n);
+    if(!b.children.length){b.parentNode.remove(); b=null}
+    var big=ts[0], pre=n.cloneNode(true), k=[].slice.call(n.querySelectorAll('table')).indexOf(big);
+    var tp=pre.querySelectorAll('table')[k], cx=tp;
+    while(cx.parentNode!==pre&&cx.parentNode.children.length===1)cx=cx.parentNode;
+    cx.remove();
+    tabela2(big,b?tit:tit,(b?sub+' (continuação)':sub),pre); b=null; return; }
+   if(b.children.length>1){ b.removeChild(n); b=page(tit,sub+' (continuação)'); b.appendChild(n); } });
  }
  /* tabela longa: quebra linha a linha, repetindo o cabecalho */
  function tabela(src,tit,sub){
@@ -1998,7 +2026,7 @@ function pdocBuild(){
     coluna da esquerda, depois a da direita, depois vira a folha */
  if(!document.getElementById('pdoc2css'))document.head.insertAdjacentHTML('beforeend',
   '<style id="pdoc2css">.pdoc2{display:flex;gap:6mm;align-items:flex-start}.pdoc2>div{flex:1 1 0;min-width:0}.pdoc2 table{width:100%}</style>');
- function tabela2(src,tit,sub){
+ function tabela2(src,tit,sub,pre){
   if(!src)return;
   var tbl=src.matches('table')?src:src.querySelector('table');
   if(!tbl||!tbl.tBodies[0])return;
@@ -2008,7 +2036,8 @@ function pdocBuild(){
    [].slice.call(tbl.querySelectorAll('colgroup')).forEach(function(c){t.appendChild(c.cloneNode(true))});
    t.appendChild(document.createElement('tbody')); return t; };
   var b,cols,ci,cont=false;
-  var nova=function(){ b=page(tit,sub+(cont?' (continuação)':'')); cont=true;
+  var nova=function(){ b=page(tit,sub+(cont?' (continuação)':''));
+   if(pre&&!cont)b.appendChild(pre); cont=true;
    var w=document.createElement('div'); w.className='pdoc2'; b.appendChild(w);
    cols=[0,1].map(function(){var c=document.createElement('div');w.appendChild(c);var t=molde();c.appendChild(t);return t}); ci=0; };
   nova(); var n=0;
