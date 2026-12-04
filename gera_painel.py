@@ -2080,7 +2080,6 @@ function pdocBuild(){
  tabela2(document.querySelector('#rep-fc table'),'Fluxo de caixa por categoria',
         'Todas as saídas abertas conta a conta · % sobre o total de saídas do mês'+(AVP?' · ATENÇÃO: '+AVP:''));
  ABERTO=_ab; if(_fc)_fc.innerHTML=matriz('caixa');
- bloco('Faturamento × recebimento de out/26','Nota de outubro · cada degrau com a fonte',[vz('#ponte-out')]);
  bloco('Composição das saídas','Todas as saídas do período, agrupadas',[cl('.pz-grid')]);
  bloco('Onde vai cada real vendido','Insumo, equipe, casa e atrações',
        [vz('#op-kpis'),vz('#op-mix')]);
@@ -2529,33 +2528,6 @@ def data_projecao():
         return 'data de atualização não encontrada'
 
 
-def ponte_out():
-    """Ponte faturamento x recebimento de out/26 (Tiago, 02/12/2026). Os numeros
-    saem de conferencia/ponte_out26.json, gerado por conferencia/ponte_out26.py,
-    que aborta se a ponte nao fechar ou se o OFX nao bater com o DFC. Aqui so se
-    desenha: nenhum numero proprio."""
-    arq = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'conferencia', 'ponte_out26.json')
-    if not os.path.exists(arq):
-        return ''
-    P = json.load(open(arq, encoding='utf-8'))
-    if P['mes'] not in D['meses']:
-        return ''
-    esc = lambda t: t.replace('&', '&amp;').replace('<', '&lt;')
-    tr = ''
-    for rot, v, fonte, t in P['linhas']:
-        st = ' style="font-weight:700"' if t in ('base', 'res') else (
-            ' style="color:#991B1B"' if t == 'pend' else '')
-        tr += ('<tr%s><td class="l">%s<br><small style="color:var(--g500);font-weight:400">%s</small></td>'
-               '<td class="num" style="white-space:nowrap;vertical-align:top">%s</td></tr>'
-               % (st, esc(rot), esc(fonte), brlpt(v)))
-    return ('<div id="ponte-out" style="margin-top:22px"><h3 class="rep-t">Nota de outubro: faturamento &times; recebimento</h3>'
-            '<p class="repnote" style="margin:0 0 10px"><b>Por que out/26 faturou %s e recebeu %s no banco (diferen&ccedil;a de %s).</b> '
-            'S&oacute; Boldr&oacute;: a Y&oacute; n&atilde;o tem receita operacional. Cada degrau com a fonte; o que n&atilde;o tem documento '
-            'aparece em vermelho como pendente. A antecipa&ccedil;&atilde;o do cart&atilde;o pelo Santander &eacute; o que tira o cr&eacute;dito do D+30.</p>'
-            '<table class="xtbl"><tbody>%s</tbody></table></div>'
-            % (brlpt(P['fat']), brlpt(P['recebido']), brlpt(P['dif']), tr))
-
-
 SEC_REL = """<section id="relatorios"><div class="wrap">
 <div class="sec-head"><div class="k">Relatório detalhado</div>
 <h2>Tabelas por categoria <span class="light">— grupo e conta</span></h2>
@@ -2726,7 +2698,7 @@ def pagina(socios=False):
         ENTSW_SOC if socios else ENTSW,
         'Visão dos sócios · 2026' if socios else 'Fluxo de Caixa &amp; DRE Gerencial · 2026',
         data_projecao(),
-        SEC_REL.replace('<div id="dre-ajustes"></div>', '<div id="dre-ajustes"></div>' + ponte_out()),
+        SEC_REL,
         SEC_TX + SEC_DIA + SEC_MIX,
         SEC_AUD + SEC_ANO,
         '',
