@@ -1,5 +1,5 @@
 {
- "gerado": "04/12/2026 às 19:37",
+ "gerado": "04/12/2026 às 20:14",
  "meses": [
   "2026-01",
   "2026-02",
@@ -389,8 +389,8 @@
   },
   "cmv_yo": {
    "2026-08": 90306.9,
-   "2026-09": 72503.47,
-   "2026-10": 15388.53
+   "2026-09": 79190.48,
+   "2026-10": 15789.1
   },
   "ir": {
    "2026-10": {
@@ -87806,12 +87806,11 @@
    "comp": {
     "2026-07": {
      "grupos": {
-      "11": -1105264.5399999998,
+      "11": -1104658.54,
       "12": 703926.9099999999,
       "NEUTRO": 0.0,
       "CC": 9475.09,
-      "OR": 3400.0,
-      "6": -53765.62,
+      "6": -50971.62,
       "10": -508.69,
       "8": -9537.12,
       "5": -15770.310000000003,
@@ -87819,14 +87818,13 @@
       "2": -1379.96
      },
      "contas": {
-      "11|Devoluções de Compra de Ativo": 16402.030000000002,
+      "11|Devoluções de Compra de Ativo": 19802.030000000002,
       "12|Aportes de sócios": 1115926.91,
       "NEUTRO|Transferência entre contas próprias - entrada": 178.0,
       "CC|Adiantamento a reembolsar - entrada": 15738.27,
-      "OR|Outras receitas operacionais": 3400.0,
       "CC|Adiantamento a reembolsar - saída": -6263.18,
       "11|Obras e reformas": -578061.07,
-      "11|Pré-operação": -302743.84,
+      "11|Pré-operação": -305537.84,
       "6|ISS | Permanência": -9790.139999999998,
       "11|Frete de equipamentos e obra": -58862.42,
       "11|Equipamentos e mobiliário": -93864.15999999999,
@@ -87846,7 +87844,6 @@
       "8|Sistemas": -490.8,
       "8|Tarifas bancárias": -40.66,
       "8|Outras despesas administrativas": -1925.37,
-      "6|Salários da operação": -2794.0,
       "5|Limpeza e descartáveis": -10736.630000000001,
       "5|Energia elétrica": -2961.24,
       "4|Hortifrúti": -9113.9,
@@ -87863,14 +87860,13 @@
       "2|ISS retido na fonte de prestadores": -1028.15
      },
      "lanc": {
-      "11|Devoluções de Compra de Ativo": 11,
+      "11|Devoluções de Compra de Ativo": 12,
       "12|Aportes de sócios": 12,
       "NEUTRO|Transferência entre contas próprias - entrada": 1,
       "CC|Adiantamento a reembolsar - entrada": 1,
-      "OR|Outras receitas operacionais": 1,
       "CC|Adiantamento a reembolsar - saída": 10,
       "11|Obras e reformas": 168,
-      "11|Pré-operação": 112,
+      "11|Pré-operação": 113,
       "6|ISS | Permanência": 34,
       "11|Frete de equipamentos e obra": 13,
       "11|Equipamentos e mobiliário": 18,
@@ -87890,7 +87886,6 @@
       "8|Sistemas": 1,
       "8|Tarifas bancárias": 2,
       "8|Outras despesas administrativas": 1,
-      "6|Salários da operação": 1,
       "5|Limpeza e descartáveis": 4,
       "5|Energia elétrica": 2,
       "4|Hortifrúti": 3,
@@ -88144,7 +88139,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "04/07/2026",
        3400,
        "J S F DA SILVA",
@@ -92016,7 +92011,7 @@
        "001/001"
       ],
       [
-       "6|Salários da operação",
+       "11|Pré-operação",
        "31/07/2026",
        -2794,
        "MAXIMILLIAN MARINHO DE LIMA",
@@ -93011,8 +93006,8 @@
      "grupos": {
       "CC": -101105.63,
       "12": 1155386.76,
-      "OR": 32550.210000000003,
-      "11": -695978.34,
+      "11": -670862.6900000001,
+      "OR": 7434.56,
       "7": -34986.92,
       "5": -85379.47,
       "6": -57909.590000000004,
@@ -93024,7 +93019,8 @@
      "contas": {
       "CC|Adiantamento a reembolsar - entrada": 6991.11,
       "12|Aportes de sócios": 1155386.76,
-      "OR|Outras receitas operacionais": 32550.210000000003,
+      "11|Devoluções de Compra de Ativo": 25115.65,
+      "OR|Outras receitas operacionais": 7434.56,
       "11|Pré-operação": -15552.84,
       "7|Outros aluguéis": -9384.0,
       "5|Transporte, veículo e combustível": -8072.04,
@@ -93071,7 +93067,8 @@
      "lanc": {
       "CC|Adiantamento a reembolsar - entrada": 1,
       "12|Aportes de sócios": 8,
-      "OR|Outras receitas operacionais": 13,
+      "11|Devoluções de Compra de Ativo": 11,
+      "OR|Outras receitas operacionais": 2,
       "11|Pré-operação": 6,
       "7|Outros aluguéis": 4,
       "5|Transporte, veículo e combustível": 4,
@@ -93177,7 +93174,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "05/08/2026",
        6045,
        "MARCIO DOMINGUES RAFFAI COMERCIO DE ARTEFATOS ",
@@ -93221,7 +93218,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "05/08/2026",
        2794,
        "POUSADA TOPAZIO LTDA",
@@ -93232,7 +93229,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "11/08/2026",
        690.26,
        "MERCADO LIVRE BRASIL LTDA",
@@ -93243,7 +93240,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "11/08/2026",
        9000,
        "DANIELA MARIA DE OLIVEIRA LTDA",
@@ -93265,7 +93262,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "03/08/2026",
        86.02,
        "EDMILSON DE LIMA JUNIOR",
@@ -93276,7 +93273,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "06/08/2026",
        1615,
        "NATANAEL JOSE DA SILVA",
@@ -93287,7 +93284,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "13/08/2026",
        36.18,
        "EDMILSON DE LIMA JUNIOR",
@@ -93298,7 +93295,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "20/08/2026",
        1134.34,
        "EDMILSON DE LIMA JUNIOR",
@@ -93320,7 +93317,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "24/08/2026",
        229.48,
        "MERCADO LIVRE BRASIL LTDA",
@@ -93331,7 +93328,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "24/08/2026",
        285.37,
        "MERCADO LIVRE BRASIL LTDA",
@@ -93353,7 +93350,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "26/08/2026",
        3200,
        "Cliente Consumidor / Sem Tomador",
@@ -97723,12 +97720,11 @@
     },
     "2026-09": {
      "grupos": {
-      "OR": 5998.04,
+      "11": -395873.09,
       "NEUTRO": -2.2737367544323206e-13,
-      "4": -1.4551915228366852e-11,
       "5": -59673.39000000001,
       "8": -9113.23,
-      "11": -401871.13,
+      "4": -1.4551915228366852e-11,
       "7": -35000.0,
       "CC": -3345.85,
       "9": -1500.0,
@@ -97737,9 +97733,8 @@
       "6": -20917.93
      },
      "contas": {
-      "OR|Outras receitas operacionais": 5998.04,
+      "11|Devoluções de Compra de Ativo": 12685.050000000001,
       "NEUTRO|Transferência entre contas próprias - entrada": 5206.080000000001,
-      "4|Devoluções de Compra de Material de Consumo": 6687.009999999999,
       "5|Transporte, veículo e combustível": -8415.91,
       "8|Gestor administrativo PJ": -4000.0,
       "5|Alojamento e ajuda de custo para moradia": -35847.32,
@@ -97774,13 +97769,12 @@
       "5|Energia elétrica": -8300.62,
       "6|FGTS e contribuições": -2418.26,
       "6|Variável": -15993.0,
-      "4|Insumo de pré-operação fora do CMV (ver nota)": 72503.47,
-      "11|Insumo de pré-operação (vindo do CMV)": -72503.47
+      "4|Insumo de pré-operação fora do CMV (ver nota)": 79190.48,
+      "11|Insumo de pré-operação (vindo do CMV)": -79190.48
      },
      "lanc": {
-      "OR|Outras receitas operacionais": 1,
+      "11|Devoluções de Compra de Ativo": 17,
       "NEUTRO|Transferência entre contas próprias - entrada": 12,
-      "4|Devoluções de Compra de Material de Consumo": 16,
       "5|Transporte, veículo e combustível": 4,
       "8|Gestor administrativo PJ": 1,
       "5|Alojamento e ajuda de custo para moradia": 7,
@@ -97824,7 +97818,7 @@
      },
      "itens": [
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "10/09/2026",
        5998.04,
        "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA",
@@ -97967,7 +97961,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "01/09/2026",
        78.97,
        "Cliente Consumidor / Sem Tomador",
@@ -97978,7 +97972,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "15/09/2026",
        1253.7,
        "Cliente Consumidor / Sem Tomador",
@@ -97989,7 +97983,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        156.1,
        "Cliente Consumidor / Sem Tomador",
@@ -98000,7 +97994,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        153.23,
        "Cliente Consumidor / Sem Tomador",
@@ -98011,7 +98005,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        153.23,
        "Cliente Consumidor / Sem Tomador",
@@ -98022,7 +98016,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        28.12,
        "Cliente Consumidor / Sem Tomador",
@@ -98033,7 +98027,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        186.39,
        "Cliente Consumidor / Sem Tomador",
@@ -98044,7 +98038,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        421.69,
        "Cliente Consumidor / Sem Tomador",
@@ -98055,7 +98049,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        275.35,
        "Cliente Consumidor / Sem Tomador",
@@ -98066,7 +98060,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        1707.45,
        "Cliente Consumidor / Sem Tomador",
@@ -98077,7 +98071,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        1606.44,
        "Cliente Consumidor / Sem Tomador",
@@ -98088,7 +98082,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        55.8,
        "Cliente Consumidor / Sem Tomador",
@@ -98099,7 +98093,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        78.99,
        "Cliente Consumidor / Sem Tomador",
@@ -98110,7 +98104,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        112.86,
        "Cliente Consumidor / Sem Tomador",
@@ -98121,7 +98115,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "17/09/2026",
        41.79,
        "Cliente Consumidor / Sem Tomador",
@@ -98132,7 +98126,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "18/09/2026",
        376.9,
        "Cliente Consumidor / Sem Tomador",
@@ -100037,22 +100031,22 @@
       [
        "4|Insumo de pré-operação fora do CMV (ver nota)",
        "30/09/2026",
-       72503.47,
+       79190.48,
        "Diretoria",
        "AJUSTE",
        "",
-       "insumo comprado pela YO antes de a casa abrir: R$ 72.503,47. Sai do CMV porque a YO nao tem receita para dividir e o consolidado mostra o CMV a 33% da receita da Boldro, por decisao da diretoria em 09/11/2026. O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
+       "insumo comprado pela YO antes de a casa abrir: R$ 79.190,48. Sai do CMV porque a YO nao tem receita para dividir e o consolidado mostra o CMV a 33% da receita da Boldro, por decisao da diretoria em 09/11/2026. O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
        "",
        ""
       ],
       [
        "11|Insumo de pré-operação (vindo do CMV)",
        "30/09/2026",
-       -72503.47,
+       -79190.48,
        "Diretoria",
        "AJUSTE",
        "",
-       "insumo comprado pela YO antes de a casa abrir: R$ 72.503,47. Sai do CMV porque a YO nao tem receita para dividir e o consolidado mostra o CMV a 33% da receita da Boldro, por decisao da diretoria em 09/11/2026. O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
+       "insumo comprado pela YO antes de a casa abrir: R$ 79.190,48. Sai do CMV porque a YO nao tem receita para dividir e o consolidado mostra o CMV a 33% da receita da Boldro, por decisao da diretoria em 09/11/2026. O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
        "",
        ""
       ]
@@ -110161,12 +110155,12 @@
      "grupos": {
       "CC": 94199.0,
       "12": 200000.0,
-      "4": 0.0,
+      "11": -270206.54,
       "8": -20785.5,
       "5": -35613.369999999995,
-      "11": -270206.54,
       "6": -56698.53,
       "7": -25000.0,
+      "4": 0.0,
       "9": -2500.0,
       "3": -38.66,
       "13": -188.17
@@ -110174,7 +110168,7 @@
      "contas": {
       "CC|Conta corrente Boldró - entrada": 100000.0,
       "12|Aportes de sócios": 200000.0,
-      "4|Devoluções de Compra de Material de Consumo": 400.57000000000005,
+      "11|Devoluções de Compra de Ativo": 400.57000000000005,
       "8|Sistemas": -3454.0,
       "5|Alojamento e ajuda de custo para moradia": -10274.0,
       "8|Gestor administrativo PJ": -13500.0,
@@ -110210,13 +110204,13 @@
       "6|FGTS e contribuições": -2645.16,
       "5|Reposição de utensílios": -4761.28,
       "5|Energia elétrica": -7704.06,
-      "4|Insumo de pré-operação fora do CMV (ver nota)": 15388.53,
-      "11|Insumo de pré-operação (vindo do CMV)": -15388.53
+      "4|Insumo de pré-operação fora do CMV (ver nota)": 15789.1,
+      "11|Insumo de pré-operação (vindo do CMV)": -15789.1
      },
      "lanc": {
       "CC|Conta corrente Boldró - entrada": 1,
       "12|Aportes de sócios": 1,
-      "4|Devoluções de Compra de Material de Consumo": 3,
+      "11|Devoluções de Compra de Ativo": 3,
       "8|Sistemas": 4,
       "5|Alojamento e ajuda de custo para moradia": 4,
       "8|Gestor administrativo PJ": 2,
@@ -110283,7 +110277,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "29/10/2026",
        157.86,
        "MERCADO LIVRE BRASIL LTDA",
@@ -110294,7 +110288,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/10/2026",
        84.73,
        "MERCADO LIVRE BRASIL LTDA",
@@ -110305,7 +110299,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/10/2026",
        157.98,
        "MERCADO LIVRE BRASIL LTDA",
@@ -111759,22 +111753,22 @@
       [
        "4|Insumo de pré-operação fora do CMV (ver nota)",
        "31/10/2026",
-       15388.53,
+       15789.1,
        "Diretoria",
        "AJUSTE",
        "",
-       "insumo comprado pela YO em 2026-10: R$ 15.388,53. Sai do CMV porque a YO nao tem receita para dividir (decisao do Joao em 27/11/2026, como em ago e set). O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
+       "insumo comprado pela YO em 2026-10: R$ 15.789,10. Sai do CMV porque a YO nao tem receita para dividir (decisao do Joao em 27/11/2026, como em ago e set). O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
        "",
        ""
       ],
       [
        "11|Insumo de pré-operação (vindo do CMV)",
        "31/10/2026",
-       -15388.53,
+       -15789.1,
        "Diretoria",
        "AJUSTE",
        "",
-       "insumo comprado pela YO em 2026-10: R$ 15.388,53. Sai do CMV porque a YO nao tem receita para dividir (decisao do Joao em 27/11/2026, como em ago e set). O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
+       "insumo comprado pela YO em 2026-10: R$ 15.789,10. Sai do CMV porque a YO nao tem receita para dividir (decisao do Joao em 27/11/2026, como em ago e set). O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
        "",
        ""
       ]
@@ -152839,24 +152833,24 @@
     "2026-08": {
      "grupos": {
       "CC": -100902.64,
-      "11": -611943.5000000001,
+      "11": -586221.8500000003,
       "7": -34986.92,
       "5": -87030.06,
       "8": -29558.420000000002,
-      "6": -94921.59,
+      "6": -92127.59,
       "4": -126197.50000000001,
-      "OR": 35950.21,
       "NEUTRO": 5.646150214033696e-11,
       "12": 1155386.76,
       "10": -330.94,
       "2": -351.81,
+      "OR": 7434.56,
       "IR": -35.46
      },
      "contas": {
       "CC|Adiantamento a reembolsar - entrada": 6991.11,
       "11|Equipamentos e mobiliário": -138273.02,
       "7|Outros aluguéis": -9384.0,
-      "11|Pré-operação": -25093.85,
+      "11|Pré-operação": -27887.85,
       "5|Transporte, veículo e combustível": -8561.699999999999,
       "8|Viagens administrativas": -5274.0,
       "11|Obras e reformas": -272084.65,
@@ -152864,7 +152858,7 @@
       "11|Frete de materiais de operação": -23877.690000000002,
       "11|Prestadores de servicos gerais": -1000.0,
       "6|Diarista (OIA)": -36726.53,
-      "6|Salários da operação": -3194.0,
+      "6|Salários da operação": -400.0,
       "4|Frios, laticínios e congelados": -11608.43,
       "4|Proteínas (carnes e frutos do mar)": -31756.370000000003,
       "4|Secos e mercearia": -49296.509999999995,
@@ -152878,7 +152872,7 @@
       "8|Telefonia e internet": -5780.38,
       "6|Passagens aéreas da equipe": -15036.68,
       "8|Outras despesas administrativas": -1925.37,
-      "OR|Outras receitas operacionais": 35950.21,
+      "11|Devoluções de Compra de Ativo": 28515.649999999998,
       "NEUTRO|Transferência entre contas - entrada": 1928411.4799999997,
       "12|Aportes de sócios": 1155386.76,
       "7|Arrendamento e aluguel do ponto": -25000.0,
@@ -152902,6 +152896,7 @@
       "4|Frete de insumos de alimentos e bebidas": -1581.46,
       "6|FGTS e contribuições": -3719.53,
       "CC|Conta corrente Boldró - saída": -100000.0,
+      "OR|Outras receitas operacionais": 7434.56,
       "4|Bebidas não alcoólicas": -311.52,
       "10|Rendimentos de aplicações": 239.54,
       "10|IOF": -20.95,
@@ -152911,7 +152906,7 @@
       "CC|Adiantamento a reembolsar - entrada": 1,
       "11|Equipamentos e mobiliário": 47,
       "7|Outros aluguéis": 4,
-      "11|Pré-operação": 7,
+      "11|Pré-operação": 8,
       "5|Transporte, veículo e combustível": 5,
       "8|Viagens administrativas": 1,
       "11|Obras e reformas": 63,
@@ -152919,7 +152914,7 @@
       "11|Frete de materiais de operação": 2,
       "11|Prestadores de servicos gerais": 1,
       "6|Diarista (OIA)": 27,
-      "6|Salários da operação": 2,
+      "6|Salários da operação": 1,
       "4|Frios, laticínios e congelados": 6,
       "4|Proteínas (carnes e frutos do mar)": 15,
       "4|Secos e mercearia": 21,
@@ -152933,7 +152928,7 @@
       "8|Telefonia e internet": 4,
       "6|Passagens aéreas da equipe": 1,
       "8|Outras despesas administrativas": 1,
-      "OR|Outras receitas operacionais": 14,
+      "11|Devoluções de Compra de Ativo": 12,
       "NEUTRO|Transferência entre contas - entrada": 47,
       "12|Aportes de sócios": 8,
       "7|Arrendamento e aluguel do ponto": 1,
@@ -152957,6 +152952,7 @@
       "4|Frete de insumos de alimentos e bebidas": 1,
       "6|FGTS e contribuições": 2,
       "CC|Conta corrente Boldró - saída": 1,
+      "OR|Outras receitas operacionais": 2,
       "4|Bebidas não alcoólicas": 1,
       "10|Rendimentos de aplicações": 1,
       "10|IOF": 1,
@@ -153497,7 +153493,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "03/08/2026",
        86.02,
        "EDMILSON DE LIMA JUNIOR",
@@ -153684,7 +153680,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "05/08/2026",
        6045,
        "RAFFAI COUROS",
@@ -153728,7 +153724,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "05/08/2026",
        2794,
        "POUSADA TOPAZIO",
@@ -153849,7 +153845,7 @@
        ""
       ],
       [
-       "6|Salários da operação",
+       "11|Pré-operação",
        "05/08/2026",
        -2794,
        "MAXIMILLIAN MARINHO DE LIMA",
@@ -154234,7 +154230,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "06/08/2026",
        1615,
        "NATANAEL JOSE DA SILVA",
@@ -154520,7 +154516,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "11/08/2026",
        9000,
        "PERTINAZ",
@@ -155114,7 +155110,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "11/08/2026",
        3400,
        "J S F DA SILVA",
@@ -155235,7 +155231,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "11/08/2026",
        690.26,
        "MERCADO LIVRE BRASIL LTDA",
@@ -155345,7 +155341,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "13/08/2026",
        36.18,
        "EDMILSON DE LIMA JUNIOR",
@@ -156643,7 +156639,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "20/08/2026",
        1134.34,
        "EDMILSON DE LIMA JUNIOR",
@@ -157237,7 +157233,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "24/08/2026",
        229.48,
        "MERCADO LIVRE BRASIL LTDA",
@@ -157248,7 +157244,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "24/08/2026",
        285.37,
        "MERCADO LIVRE BRASIL LTDA",
@@ -157688,7 +157684,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "26/08/2026",
        3200,
        "Cliente Consumidor / Sem Tomador",
@@ -158659,16 +158655,15 @@
     },
     "2026-09": {
      "grupos": {
-      "11": -431120.3400000001,
+      "11": -418435.2900000002,
       "5": -56383.33,
-      "4": -126469.23999999992,
+      "4": -133156.24999999997,
       "8": -13486.21,
       "NEUTRO": 1.3244516594568267e-10,
       "7": -35000.0,
       "CC": -6300.84,
       "6": -9707.83,
       "9": -1500.0,
-      "OR": 5998.04,
       "10": -855.3499999999999,
       "2": -48.339999999999996,
       "13": -10000.0,
@@ -158707,7 +158702,7 @@
       "6|Alimentação de colaboradores": -478.5,
       "8|Sistemas": -1843.62,
       "4|Gás de cozinha": -5119.92,
-      "OR|Outras receitas operacionais": 5998.04,
+      "11|Devoluções de Compra de Ativo": 12685.050000000001,
       "6|FGTS e contribuições": -3289.94,
       "10|Juros e multas": -938.02,
       "2|Simples Nacional (DAS)": -48.339999999999996,
@@ -158718,8 +158713,7 @@
       "NEUTRO|Transferência entre contas - saída": -691651.12,
       "10|Rendimentos de aplicações": 84.09,
       "10|IOF": -1.42,
-      "IR|IRPJ": -39.86,
-      "4|Devoluções de Compra de Material de Consumo": 6687.009999999999
+      "IR|IRPJ": -39.86
      },
      "lanc": {
       "11|Investimentos diversos": 13,
@@ -158754,7 +158748,7 @@
       "6|Alimentação de colaboradores": 1,
       "8|Sistemas": 5,
       "4|Gás de cozinha": 4,
-      "OR|Outras receitas operacionais": 1,
+      "11|Devoluções de Compra de Ativo": 17,
       "6|FGTS e contribuições": 2,
       "10|Juros e multas": 2,
       "2|Simples Nacional (DAS)": 2,
@@ -158765,8 +158759,7 @@
       "NEUTRO|Transferência entre contas - saída": 53,
       "10|Rendimentos de aplicações": 1,
       "10|IOF": 1,
-      "IR|IRPJ": 1,
-      "4|Devoluções de Compra de Material de Consumo": 16
+      "IR|IRPJ": 1
      },
      "familias": {
       "cozinha": -117773.06999999998,
@@ -160523,7 +160516,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/09/2026",
        5998.04,
        "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA",
@@ -162426,7 +162419,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "01/09/2026",
        78.97,
        "Cliente Consumidor / Sem Tomador",
@@ -162448,7 +162441,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "15/09/2026",
        1253.7,
        "Cliente Consumidor / Sem Tomador",
@@ -162459,7 +162452,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        156.1,
        "Cliente Consumidor / Sem Tomador",
@@ -162470,7 +162463,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        153.23,
        "Cliente Consumidor / Sem Tomador",
@@ -162481,7 +162474,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        153.23,
        "Cliente Consumidor / Sem Tomador",
@@ -162492,7 +162485,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        28.12,
        "Cliente Consumidor / Sem Tomador",
@@ -162503,7 +162496,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        186.39,
        "Cliente Consumidor / Sem Tomador",
@@ -162514,7 +162507,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        421.69,
        "Cliente Consumidor / Sem Tomador",
@@ -162525,7 +162518,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        275.35,
        "Cliente Consumidor / Sem Tomador",
@@ -162536,7 +162529,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        1707.45,
        "Cliente Consumidor / Sem Tomador",
@@ -162547,7 +162540,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        1606.44,
        "Cliente Consumidor / Sem Tomador",
@@ -162558,7 +162551,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        55.8,
        "Cliente Consumidor / Sem Tomador",
@@ -162569,7 +162562,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        78.99,
        "Cliente Consumidor / Sem Tomador",
@@ -162580,7 +162573,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/09/2026",
        112.86,
        "Cliente Consumidor / Sem Tomador",
@@ -162712,7 +162705,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "17/09/2026",
        41.79,
        "Cliente Consumidor / Sem Tomador",
@@ -162723,7 +162716,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "18/09/2026",
        376.9,
        "Cliente Consumidor / Sem Tomador",
@@ -162737,11 +162730,11 @@
     },
     "2026-10": {
      "grupos": {
-      "11": -251044.18999999997,
+      "11": -250643.61999999997,
       "6": -10644.5,
       "8": -5129.68,
       "NEUTRO": -2.8958169195902883e-11,
-      "4": -30953.75,
+      "4": -31354.32,
       "CC": 94199.0,
       "7": -25000.0,
       "5": -19421.220000000005,
@@ -162786,7 +162779,7 @@
       "IR|IRPJ": -11.48,
       "5|Limpeza e descartáveis": -187.85000000000002,
       "5|Material de manutenção": -269.87,
-      "4|Devoluções de Compra de Material de Consumo": 400.57
+      "11|Devoluções de Compra de Ativo": 400.57
      },
      "lanc": {
       "11|Investimentos diversos": 6,
@@ -162824,7 +162817,7 @@
       "IR|IRPJ": 1,
       "5|Limpeza e descartáveis": 2,
       "5|Material de manutenção": 1,
-      "4|Devoluções de Compra de Material de Consumo": 3
+      "11|Devoluções de Compra de Ativo": 3
      },
      "familias": {
       "cozinha": -15835.22,
@@ -165021,7 +165014,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/10/2026",
        84.73,
        "MERCADO LIVRE BRASIL LTDA",
@@ -165032,7 +165025,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "16/10/2026",
        157.98,
        "MERCADO LIVRE BRASIL LTDA",
@@ -165043,7 +165036,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "29/10/2026",
        157.86,
        "MERCADO LIVRE BRASIL LTDA",
