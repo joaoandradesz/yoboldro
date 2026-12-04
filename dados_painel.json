@@ -1,5 +1,5 @@
 {
- "gerado": "04/12/2026 às 20:34",
+ "gerado": "04/12/2026 às 20:45",
  "meses": [
   "2026-01",
   "2026-02",
@@ -93015,10 +93015,10 @@
     },
     "2026-08": {
      "grupos": {
-      "CC": -101105.63,
+      "CC": -100671.07,
       "12": 1155386.76,
       "11": -670862.6900000001,
-      "OR": 7434.56,
+      "OR": 7000.0,
       "7": -34986.92,
       "5": -85379.47,
       "6": -57909.590000000004,
@@ -93031,7 +93031,8 @@
       "CC|Adiantamento a reembolsar - entrada": 6991.11,
       "12|Aportes de sócios": 1155386.76,
       "11|Devoluções de Compra de Ativo": 25115.65,
-      "OR|Outras receitas operacionais": 7434.56,
+      "OR|Outras receitas operacionais": 7000.0,
+      "CC|Conta corrente Boldró - entrada": 434.56,
       "11|Pré-operação": -15552.84,
       "7|Outros aluguéis": -9384.0,
       "5|Transporte, veículo e combustível": -8072.04,
@@ -93079,7 +93080,8 @@
       "CC|Adiantamento a reembolsar - entrada": 1,
       "12|Aportes de sócios": 8,
       "11|Devoluções de Compra de Ativo": 11,
-      "OR|Outras receitas operacionais": 2,
+      "OR|Outras receitas operacionais": 1,
+      "CC|Conta corrente Boldró - entrada": 1,
       "11|Pré-operação": 6,
       "7|Outros aluguéis": 4,
       "5|Transporte, veículo e combustível": 4,
@@ -93350,7 +93352,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "CC|Conta corrente Boldró - entrada",
        "24/08/2026",
        434.56,
        "Cliente Consumidor / Sem Tomador",
@@ -152667,7 +152669,7 @@
     },
     "2026-08": {
      "grupos": {
-      "CC": -100902.64,
+      "CC": -100468.08,
       "11": -586221.8500000003,
       "7": -34986.92,
       "5": -87030.06,
@@ -152678,7 +152680,7 @@
       "12": 1155386.76,
       "10": -330.94,
       "2": -351.81,
-      "OR": 7434.56,
+      "OR": 7000.0,
       "IR": -35.46
      },
      "contas": {
@@ -152731,7 +152733,8 @@
       "4|Frete de insumos de alimentos e bebidas": -1581.46,
       "6|FGTS e contribuições": -3719.53,
       "CC|Conta corrente Boldró - saída": -100000.0,
-      "OR|Outras receitas operacionais": 7434.56,
+      "OR|Outras receitas operacionais": 7000.0,
+      "CC|Conta corrente Boldró - entrada": 434.56,
       "4|Bebidas não alcoólicas": -311.52,
       "10|Rendimentos de aplicações": 239.54,
       "10|IOF": -20.95,
@@ -152787,7 +152790,8 @@
       "4|Frete de insumos de alimentos e bebidas": 1,
       "6|FGTS e contribuições": 2,
       "CC|Conta corrente Boldró - saída": 1,
-      "OR|Outras receitas operacionais": 2,
+      "OR|Outras receitas operacionais": 1,
+      "CC|Conta corrente Boldró - entrada": 1,
       "4|Bebidas não alcoólicas": 1,
       "10|Rendimentos de aplicações": 1,
       "10|IOF": 1,
@@ -157013,7 +157017,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "CC|Conta corrente Boldró - entrada",
        "24/08/2026",
        434.56,
        "Cliente Consumidor / Sem Tomador",
