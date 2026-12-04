@@ -1,5 +1,5 @@
 {
- "gerado": "04/12/2026 às 20:14",
+ "gerado": "04/12/2026 às 20:34",
  "meses": [
   "2026-01",
   "2026-02",
@@ -627,36 +627,36 @@
    },
    "2026-01": {
     "n": 187,
-    "valor": 1029378.28
+    "valor": 1030801.41
    },
    "2026-02": {
     "n": 250,
-    "valor": 1148330.87
+    "valor": 1171810.66
    },
    "2026-03": {
-    "n": 301,
-    "valor": 1572883.27
+    "n": 298,
+    "valor": 1565824.46
    },
    "2026-04": {
-    "n": 288,
-    "valor": 1639142.28
+    "n": 291,
+    "valor": 1630916.63
    },
    "2026-05": {
-    "n": 349,
-    "valor": 1585809.35
+    "n": 351,
+    "valor": 1583060.54
    },
    "2026-06": {
-    "n": 281,
-    "valor": 2567829.73
+    "n": 263,
+    "valor": 2534023.9
    },
    "2026-07": {
-    "n": 16,
-    "valor": 95778.79
+    "n": 17,
+    "valor": 96094.64
    }
   },
   "fora": {
-   "n": 1073,
-   "valor": 5296178.59
+   "n": 1088,
+   "valor": 5322798.92
   },
   "receita": {
    "2026-08": 174061.71,
@@ -87809,7 +87809,7 @@
       "11": -1104658.54,
       "12": 703926.9099999999,
       "NEUTRO": 0.0,
-      "CC": 9475.09,
+      "CC": 9159.24,
       "6": -50971.62,
       "10": -508.69,
       "8": -9537.12,
@@ -87822,7 +87822,7 @@
       "12|Aportes de sócios": 1115926.91,
       "NEUTRO|Transferência entre contas próprias - entrada": 178.0,
       "CC|Adiantamento a reembolsar - entrada": 15738.27,
-      "CC|Adiantamento a reembolsar - saída": -6263.18,
+      "CC|Adiantamento a reembolsar - saída": -6579.030000000001,
       "11|Obras e reformas": -578061.07,
       "11|Pré-operação": -305537.84,
       "6|ISS | Permanência": -9790.139999999998,
@@ -87864,7 +87864,7 @@
       "12|Aportes de sócios": 12,
       "NEUTRO|Transferência entre contas próprias - entrada": 1,
       "CC|Adiantamento a reembolsar - entrada": 1,
-      "CC|Adiantamento a reembolsar - saída": 10,
+      "CC|Adiantamento a reembolsar - saída": 11,
       "11|Obras e reformas": 168,
       "11|Pré-operação": 113,
       "6|ISS | Permanência": 34,
@@ -92998,6 +92998,17 @@
        "",
        "",
        "02/07/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "31/07/2026",
+       -315.85,
+       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
+       "SEM NF",
+       "",
+       "",
+       "26/06/2026",
        "001/001"
       ]
      ]
@@ -100054,11 +100065,11 @@
     },
     "2026-02": {
      "grupos": {
-      "11": -653698.4000000003,
+      "11": -664176.5500000003,
       "10": -6.049999999999997,
       "12": 176767.6,
-      "CC": -3203.1699999999996,
       "NEUTRO": 300000.0,
+      "CC": 8221.37,
       "2": -324.2,
       "8": -491.0
      },
@@ -100066,15 +100077,15 @@
       "11|Devoluções de Compra de Ativo": 18962.55,
       "10|Rendimentos de aplicações": 21.44,
       "12|Aportes de sócios": 181500.0,
-      "CC|Adiantamento a reembolsar - entrada": 515.35,
       "NEUTRO|Transferência entre contas próprias - entrada": 308455.09,
-      "11|Pré-operação": -287012.28,
+      "CC|Adiantamento a reembolsar - entrada": 12728.44,
+      "11|Pré-operação": -291637.36000000004,
       "NEUTRO|Transferência entre contas - saída": -8455.09,
       "11|Investimentos diversos": -11541.130000000001,
-      "11|Obras e reformas": -277706.93999999994,
+      "CC|Adiantamento a reembolsar - saída": -4507.07,
+      "11|Obras e reformas": -283560.00999999995,
       "11|Frete de equipamentos e obra": -46400.6,
       "10|Juros e multas": -27.49,
-      "CC|Adiantamento a reembolsar - saída": -3718.52,
       "11|Compra do ponto e luvas": -50000.0,
       "2|ISS retido na fonte de prestadores": -324.2,
       "12|Amortização de empréstimos": -4732.4,
@@ -100084,15 +100095,15 @@
       "11|Devoluções de Compra de Ativo": 5,
       "10|Rendimentos de aplicações": 15,
       "12|Aportes de sócios": 6,
-      "CC|Adiantamento a reembolsar - entrada": 1,
       "NEUTRO|Transferência entre contas próprias - entrada": 2,
-      "11|Pré-operação": 71,
+      "CC|Adiantamento a reembolsar - entrada": 1,
+      "11|Pré-operação": 72,
       "NEUTRO|Transferência entre contas - saída": 1,
       "11|Investimentos diversos": 2,
+      "CC|Adiantamento a reembolsar - saída": 6,
       "11|Obras e reformas": 117,
       "11|Frete de equipamentos e obra": 11,
       "10|Juros e multas": 1,
-      "CC|Adiantamento a reembolsar - saída": 7,
       "11|Compra do ponto e luvas": 1,
       "2|ISS retido na fonte de prestadores": 2,
       "12|Amortização de empréstimos": 1,
@@ -100237,17 +100248,6 @@
        "12/02/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
-       "SEM NF",
-       "",
-       "",
-       "12/02/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - entrada",
-       "12/02/2026",
-       515.35,
-       "Cliente Consumidor / Sem Tomador",
        "SEM NF",
        "",
        "",
@@ -100420,6 +100420,17 @@
        "001/001"
       ],
       [
+       "CC|Adiantamento a reembolsar - entrada",
+       "28/02/2026",
+       12728.44,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "17/04/2026",
+       "001/001"
+      ],
+      [
        "11|Pré-operação",
        "26/02/2026",
        -5036.21,
@@ -100519,6 +100530,28 @@
        "001/001"
       ],
       [
+       "CC|Adiantamento a reembolsar - saída",
+       "28/02/2026",
+       -340,
+       "IFOOD BENEFICIOS E SERVICOS LTDA.",
+       "FALTA NF",
+       "",
+       "",
+       "27/01/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "28/02/2026",
+       -229.14,
+       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
+       "FALTA NF",
+       "",
+       "",
+       "29/01/2026",
+       "001/001"
+      ],
+      [
        "11|Pré-operação",
        "01/02/2026",
        -2000,
@@ -100571,17 +100604,6 @@
        "",
        "",
        "02/02/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "01/02/2026",
-       -2908.92,
-       "BANCO BRADESCO S.A.",
-       "SEM NF",
-       "",
-       "",
-       "01/02/2026",
        "001/001"
       ],
       [
@@ -100717,17 +100739,6 @@
        "001/001"
       ],
       [
-       "11|Obras e reformas",
-       "05/02/2026",
-       -122.85,
-       "COMPANHIA ENERGETICA DE PERNAMBUCO",
-       "SEM NF",
-       "",
-       "",
-       "05/02/2026",
-       "001/001"
-      ],
-      [
        "11|Pré-operação",
        "03/02/2026",
        -2000,
@@ -100774,30 +100785,8 @@
       [
        "11|Pré-operação",
        "05/02/2026",
-       -3500,
-       "JOAO WICTTOR MARCELINO MEDEIROS",
-       "SEM NF",
-       "",
-       "",
-       "05/02/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/02/2026",
        -1100,
        "JOAO WICTTOR MARCELINO MEDEIROS",
-       "SEM NF",
-       "",
-       "",
-       "05/02/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/02/2026",
-       -4000,
-       "Cliente Consumidor / Sem Tomador",
        "SEM NF",
        "",
        "",
@@ -100819,29 +100808,7 @@
        "11|Pré-operação",
        "05/02/2026",
        -750,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "05/02/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/02/2026",
-       -750,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
-       "SEM NF",
-       "",
-       "",
-       "05/02/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "05/02/2026",
-       -1150,
-       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
        "SEM NF",
        "",
        "",
@@ -100853,17 +100820,6 @@
        "05/02/2026",
        -5000,
        "CLAUDIO HENRIQUE BEZERRA XAVIER",
-       "SEM NF",
-       "",
-       "",
-       "05/02/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/02/2026",
-       -500,
-       "EDMILSON DE LIMA JUNIOR",
        "SEM NF",
        "",
        "",
@@ -100901,17 +100857,6 @@
        "",
        "",
        "06/02/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "09/02/2026",
-       -1694.06,
-       "COMPANHIA ENERGETICA DE PERNAMBUCO",
-       "NF 390314056",
-       "",
-       "",
-       "09/02/2026",
        "001/001"
       ],
       [
@@ -101157,17 +101102,6 @@
        "001/001"
       ],
       [
-       "11|Pré-operação",
-       "08/02/2026",
-       -1480.76,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "08/02/2026",
-       "001/001"
-      ],
-      [
        "11|Obras e reformas",
        "05/02/2026",
        -518.8,
@@ -101363,28 +101297,6 @@
        "",
        "",
        "10/02/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "10/02/2026",
-       -858.5,
-       "CONTABILIDADE JCBUARQUE LTDA",
-       "SEM NF",
-       "",
-       "",
-       "10/02/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "11/02/2026",
-       -1244.11,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "11/02/2026",
        "001/001"
       ],
       [
@@ -101839,17 +101751,6 @@
        "001/001"
       ],
       [
-       "11|Obras e reformas",
-       "20/02/2026",
-       -895.68,
-       "MINISTERIO DA FAZENDA",
-       "SEM NF",
-       "",
-       "",
-       "20/02/2026",
-       "001/001"
-      ],
-      [
        "CC|Adiantamento a reembolsar - saída",
        "20/02/2026",
        -1020,
@@ -102126,17 +102027,6 @@
       ],
       [
        "11|Obras e reformas",
-       "20/02/2026",
-       -200,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "20/02/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
        "21/02/2026",
        -4000,
        "27.165.407 LUIZ ANTONIO CAMPOS REIS",
@@ -102232,28 +102122,6 @@
        "",
        "",
        "22/02/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "24/02/2026",
-       -420,
-       "IFOOD BENEFICIOS E SERVICOS LTDA.",
-       "FALTA NF",
-       "",
-       "",
-       "24/02/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "24/02/2026",
-       -321.78,
-       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
-       "FALTA NF",
-       "",
-       "",
-       "24/02/2026",
        "001/001"
       ],
       [
@@ -102488,17 +102356,6 @@
        "001/001"
       ],
       [
-       "CC|Adiantamento a reembolsar - saída",
-       "24/02/2026",
-       -37.81,
-       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
-       "FALTA NF",
-       "",
-       "",
-       "24/02/2026",
-       "001/001"
-      ],
-      [
        "11|Pré-operação",
        "24/02/2026",
        -600,
@@ -102676,17 +102533,6 @@
       ],
       [
        "11|Obras e reformas",
-       "28/02/2026",
-       -737.71,
-       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
-       "NF 2600000000301",
-       "",
-       "",
-       "28/02/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
        "26/02/2026",
        -875.6,
        "EDMILSON DE LIMA JUNIOR",
@@ -102742,6 +102588,50 @@
       ],
       [
        "11|Obras e reformas",
+       "28/02/2026",
+       -9359.58,
+       "BANCO BRADESCO S.A.",
+       "SEM NF",
+       "",
+       "",
+       "02/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "28/02/2026",
+       -2300,
+       "JOAO WICTTOR MARCELINO MEDEIROS",
+       "SEM NF",
+       "",
+       "",
+       "05/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "28/02/2026",
+       -750,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "05/03/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "28/02/2026",
+       -2149,
+       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
+       "SEM NF",
+       "",
+       "",
+       "05/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
        "26/02/2026",
        -2655,
        "JOAO ROMAO DE OLIVEIRA NETO",
@@ -102771,6 +102661,127 @@
        "",
        "",
        "28/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "28/02/2026",
+       -858.5,
+       "CONTABILIDADE JCBUARQUE LTDA",
+       "FALTA NF",
+       "",
+       "",
+       "10/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "28/02/2026",
+       -500,
+       "EDMILSON DE LIMA JUNIOR",
+       "SEM NF",
+       "",
+       "",
+       "05/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "28/02/2026",
+       -8000,
+       "Cliente Consumidor / Sem Tomador",
+       "NF 2600000000001",
+       "",
+       "",
+       "05/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "28/02/2026",
+       -253.09,
+       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+       "SEM NF",
+       "",
+       "",
+       "11/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "28/02/2026",
+       -759.96,
+       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+       "SEM NF",
+       "",
+       "",
+       "08/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "28/02/2026",
+       -2666.67,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "05/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "28/02/2026",
+       -895.68,
+       "MINISTERIO DA FAZENDA",
+       "SEM NF",
+       "",
+       "",
+       "20/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "28/02/2026",
+       -200,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "20/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "28/02/2026",
+       -737.71,
+       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
+       "NFS-E 2600000000466",
+       "",
+       "",
+       "23/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "28/02/2026",
+       -26.29,
+       "COMPANHIA ENERGETICA DE PERNAMBUCO",
+       "SEM NF",
+       "",
+       "",
+       "30/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "28/02/2026",
+       -2063.26,
+       "COMPANHIA ENERGETICA DE PERNAMBUCO",
+       "NF 400487406",
+       "",
+       "",
+       "06/04/2026",
        "001/001"
       ],
       [
@@ -102942,40 +102953,40 @@
     },
     "2026-04": {
      "grupos": {
-      "11": -832826.3299999997,
+      "11": -842611.3699999996,
       "10": 13.3,
-      "CC": 15768.89,
       "NEUTRO": 662045.48,
       "12": 106250.0,
-      "2": -3269.18,
+      "CC": -2809.37,
+      "2": -4058.41,
       "8": -473.75
      },
      "contas": {
       "11|Devoluções de Compra de Ativo": 7560.55,
       "10|Rendimentos de aplicações": 13.3,
-      "CC|Adiantamento a reembolsar - entrada": 18689.09,
       "NEUTRO|Transferência entre contas próprias - entrada": 662045.48,
       "12|Aportes de sócios": 106250.0,
       "11|Frete de equipamentos e obra": -23882.35,
-      "11|Obras e reformas": -418149.36999999994,
+      "11|Pré-operação": -351505.6400000001,
+      "CC|Adiantamento a reembolsar - saída": -2809.37,
+      "11|Obras e reformas": -424783.93,
       "2|ISS retido na fonte de prestadores": -3269.18,
-      "11|Pré-operação": -348355.1600000001,
       "11|Compra do ponto e luvas": -50000.0,
-      "CC|Adiantamento a reembolsar - saída": -2920.2,
+      "2|Simples Nacional (DAS)": -789.23,
       "8|Tarifas bancárias": -473.75
      },
      "lanc": {
       "11|Devoluções de Compra de Ativo": 7,
       "10|Rendimentos de aplicações": 17,
-      "CC|Adiantamento a reembolsar - entrada": 2,
       "NEUTRO|Transferência entre contas próprias - entrada": 2,
       "12|Aportes de sócios": 2,
       "11|Frete de equipamentos e obra": 10,
+      "11|Pré-operação": 94,
+      "CC|Adiantamento a reembolsar - saída": 3,
       "11|Obras e reformas": 128,
       "2|ISS retido na fonte de prestadores": 13,
-      "11|Pré-operação": 90,
       "11|Compra do ponto e luvas": 1,
-      "CC|Adiantamento a reembolsar - saída": 3,
+      "2|Simples Nacional (DAS)": 1,
       "8|Tarifas bancárias": 17
      },
      "familias": {},
@@ -103033,17 +103044,6 @@
        "",
        "",
        "01/04/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - entrada",
-       "02/04/2026",
-       5960.65,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "02/04/2026",
        "001/001"
       ],
       [
@@ -103223,17 +103223,6 @@
        "001/001"
       ],
       [
-       "CC|Adiantamento a reembolsar - entrada",
-       "17/04/2026",
-       12728.44,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "17/04/2026",
-       "001/001"
-      ],
-      [
        "10|Rendimentos de aplicações",
        "24/04/2026",
        0.85,
@@ -103322,6 +103311,28 @@
        "001/001"
       ],
       [
+       "11|Pré-operação",
+       "30/04/2026",
+       -2000,
+       "JOAO WICTTOR MARCELINO MEDEIROS",
+       "SEM NF",
+       "",
+       "",
+       "27/03/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "30/04/2026",
+       -259.37,
+       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
+       "SEM NF",
+       "",
+       "",
+       "27/03/2026",
+       "001/001"
+      ],
+      [
        "11|Obras e reformas",
        "02/04/2026",
        -375,
@@ -103374,17 +103385,6 @@
        "",
        "",
        "03/04/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "01/04/2026",
-       -9191.54,
-       "BANCO BRADESCO S.A.",
-       "SEM NF",
-       "",
-       "",
-       "01/04/2026",
        "001/001"
       ],
       [
@@ -103489,17 +103489,6 @@
       [
        "11|Pré-operação",
        "05/04/2026",
-       -3500,
-       "JOAO WICTTOR MARCELINO MEDEIROS",
-       "SEM NF",
-       "",
-       "",
-       "05/04/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/04/2026",
        -1000,
        "MYRELLA FLOR PEREIRA DA SILVA",
        "SEM NF",
@@ -103520,25 +103509,14 @@
        "001/001"
       ],
       [
-       "11|Obras e reformas",
-       "06/04/2026",
-       -2063.26,
-       "COMPANHIA ENERGETICA DE PERNAMBUCO",
-       "NF 400487406",
-       "",
-       "",
-       "06/04/2026",
-       "001/001"
-      ],
-      [
        "CC|Adiantamento a reembolsar - saída",
-       "05/04/2026",
-       -2149,
-       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
-       "SEM NF",
+       "30/04/2026",
+       -400,
+       "IFOOD BENEFICIOS E SERVICOS LTDA.",
+       "NF 02079630",
        "",
        "",
-       "05/04/2026",
+       "30/03/2026",
        "001/001"
       ],
       [
@@ -103674,17 +103652,6 @@
        "001/001"
       ],
       [
-       "11|Pré-operação",
-       "08/04/2026",
-       -1405.08,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "08/04/2026",
-       "001/001"
-      ],
-      [
        "11|Obras e reformas",
        "07/04/2026",
        -1080,
@@ -103770,17 +103737,6 @@
        "",
        "",
        "13/04/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "11/04/2026",
-       -278.2,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "11/04/2026",
        "001/001"
       ],
       [
@@ -104049,17 +104005,6 @@
       ],
       [
        "11|Pré-operação",
-       "05/04/2026",
-       -500,
-       "EDMILSON DE LIMA JUNIOR",
-       "SEM NF",
-       "",
-       "",
-       "05/04/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
        "14/04/2026",
        -1243.22,
        "DIA DISTRIBUICAO E IMPORTACAO AFOGADOS LTDA",
@@ -104100,17 +104045,6 @@
        "",
        "",
        "14/04/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "06/04/2026",
-       -80.87,
-       "COMPANHIA ENERGETICA DE PERNAMBUCO",
-       "NF 403439238",
-       "",
-       "",
-       "06/04/2026",
        "001/001"
       ],
       [
@@ -104236,17 +104170,6 @@
       ],
       [
        "11|Obras e reformas",
-       "20/04/2026",
-       -200,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "20/04/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
        "14/04/2026",
        -358,
        "EDMILSON DE LIMA JUNIOR",
@@ -104353,17 +104276,6 @@
        "",
        "",
        "15/04/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "10/04/2026",
-       -858.5,
-       "CONTABILIDADE JCBUARQUE LTDA",
-       "NF 154",
-       "",
-       "",
-       "10/04/2026",
        "001/001"
       ],
       [
@@ -104518,17 +104430,6 @@
        "",
        "",
        "17/04/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "20/04/2026",
-       -895.68,
-       "MINISTERIO DA FAZENDA",
-       "SEM NF",
-       "",
-       "",
-       "20/04/2026",
        "001/001"
       ],
       [
@@ -105731,17 +105632,6 @@
        "001/001"
       ],
       [
-       "CC|Adiantamento a reembolsar - saída",
-       "24/04/2026",
-       -400,
-       "IFOOD BENEFICIOS E SERVICOS LTDA.",
-       "FALTA NF",
-       "",
-       "",
-       "24/04/2026",
-       "001/001"
-      ],
-      [
        "11|Pré-operação",
        "30/04/2026",
        -2088.02,
@@ -105750,17 +105640,6 @@
        "",
        "",
        "30/04/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "24/04/2026",
-       -371.2,
-       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
-       "SEM NF",
-       "",
-       "",
-       "24/04/2026",
        "001/001"
       ],
       [
@@ -105863,6 +105742,17 @@
        "001/001"
       ],
       [
+       "11|Obras e reformas",
+       "30/04/2026",
+       -14582.82,
+       "BANCO BRADESCO S.A.",
+       "SEM NF",
+       "",
+       "",
+       "04/05/2026",
+       "001/001"
+      ],
+      [
        "11|Pré-operação",
        "30/04/2026",
        -1192.5,
@@ -105908,13 +105798,46 @@
       ],
       [
        "11|Pré-operação",
-       "23/04/2026",
-       -737.71,
-       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
-       "NF 2600000000682",
+       "30/04/2026",
+       -3500,
+       "JOAO WICTTOR MARCELINO MEDEIROS",
+       "SEM NF",
        "",
        "",
-       "23/04/2026",
+       "05/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "30/04/2026",
+       -500,
+       "EDMILSON DE LIMA JUNIOR",
+       "SEM NF",
+       "",
+       "",
+       "05/05/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "30/04/2026",
+       -2150,
+       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
+       "SEM NF",
+       "",
+       "",
+       "05/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "30/04/2026",
+       -1045,
+       "WILSON JOSE DA SILVA",
+       "SEM NF",
+       "",
+       "",
+       "05/05/2026",
        "001/001"
       ],
       [
@@ -105937,6 +105860,17 @@
        "",
        "",
        "30/04/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "30/04/2026",
+       -350,
+       "LUIS FELLIPE COSTA BARROSO",
+       "SEM NF",
+       "",
+       "",
+       "05/05/2026",
        "001/001"
       ],
       [
@@ -106003,6 +105937,116 @@
        "",
        "",
        "30/04/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "30/04/2026",
+       -1275.83,
+       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+       "SEM NF",
+       "",
+       "",
+       "11/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "30/04/2026",
+       -800,
+       "GLEICE KELLY DE OLIVEIRA GOMES DE SOUZA",
+       "SEM NF",
+       "",
+       "",
+       "05/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "30/04/2026",
+       -1228.48,
+       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+       "SEM NF",
+       "",
+       "",
+       "08/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "30/04/2026",
+       -901.5,
+       "CONTABILIDADE JCBUARQUE LTDA",
+       "FALTA NF",
+       "",
+       "",
+       "10/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "30/04/2026",
+       -895.68,
+       "MINISTERIO DA FAZENDA",
+       "SEM NF",
+       "",
+       "",
+       "20/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "30/04/2026",
+       -200,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "20/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "30/04/2026",
+       -737.71,
+       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
+       "NF 2600000000779",
+       "",
+       "",
+       "23/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "30/04/2026",
+       -177.08,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "19/06/2026",
+       "001/001"
+      ],
+      [
+       "2|Simples Nacional (DAS)",
+       "30/04/2026",
+       -789.23,
+       "MINISTERIO DA FAZENDA",
+       "SEM NF",
+       "",
+       "",
+       "19/06/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "30/04/2026",
+       -1301.78,
+       "COMPANHIA ENERGETICA DE PERNAMBUCO",
+       "NF 409227406",
+       "",
+       "",
+       "20/06/2026",
        "001/001"
       ],
       [
@@ -106196,25 +106240,25 @@
     },
     "2026-06": {
      "grupos": {
-      "11": -899910.3799999998,
+      "11": -875377.9899999999,
       "10": 2.8,
       "12": 1748383.73,
-      "CC": 6225.949999999999,
+      "CC": 8954.779999999999,
       "5": -2858.87,
       "6": -7394.82,
       "8": -5231.47,
-      "2": -2698.15
+      "2": -1908.92
      },
      "contas": {
-      "11|Devoluções de Compra de Ativo": 62098.19000000001,
+      "11|Devoluções de Compra de Ativo": 59220.50000000001,
       "10|Rendimentos de aplicações": 8.11,
       "12|Aportes de sócios": 1340930.24,
       "CC|Adiantamento a reembolsar - entrada": 15645.96,
       "12|Empréstimos captados": 407453.49,
       "11|Frete de equipamentos e obra": -81096.91999999998,
-      "CC|Adiantamento a reembolsar - saída": -5445.67,
-      "11|Pré-operação": -244634.31,
-      "11|Obras e reformas": -624722.1099999999,
+      "CC|Adiantamento a reembolsar - saída": -2716.84,
+      "11|Pré-operação": -238851.44,
+      "11|Obras e reformas": -603094.8999999999,
       "5|Transporte, veículo e combustível": -2858.87,
       "6|Passagens aéreas da equipe": -5594.74,
       "6|Uniformes, EPI e exames": -1800.08,
@@ -106226,19 +106270,18 @@
       "11|Frete de materiais de operação": -7358.57,
       "CC|Conta corrente Boldró - saída": -3974.3399999999997,
       "10|IOF": -5.31,
-      "2|ISS retido na fonte de prestadores": -1908.92,
-      "2|Simples Nacional (DAS)": -789.23
+      "2|ISS retido na fonte de prestadores": -1908.92
      },
      "lanc": {
-      "11|Devoluções de Compra de Ativo": 12,
+      "11|Devoluções de Compra de Ativo": 11,
       "10|Rendimentos de aplicações": 18,
       "12|Aportes de sócios": 10,
       "CC|Adiantamento a reembolsar - entrada": 1,
       "12|Empréstimos captados": 5,
       "11|Frete de equipamentos e obra": 12,
-      "CC|Adiantamento a reembolsar - saída": 6,
-      "11|Pré-operação": 87,
-      "11|Obras e reformas": 167,
+      "CC|Adiantamento a reembolsar - saída": 5,
+      "11|Pré-operação": 82,
+      "11|Obras e reformas": 157,
       "5|Transporte, veículo e combustível": 1,
       "6|Passagens aéreas da equipe": 1,
       "6|Uniformes, EPI e exames": 1,
@@ -106250,8 +106293,7 @@
       "11|Frete de materiais de operação": 1,
       "CC|Conta corrente Boldró - saída": 3,
       "10|IOF": 1,
-      "2|ISS retido na fonte de prestadores": 7,
-      "2|Simples Nacional (DAS)": 1
+      "2|ISS retido na fonte de prestadores": 7
      },
      "familias": {},
      "itens": [
@@ -106304,17 +106346,6 @@
        "03/06/2026",
        1.14,
        "BANCO BRADESCO S.A.",
-       "SEM NF",
-       "",
-       "",
-       "03/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Devoluções de Compra de Ativo",
-       "03/06/2026",
-       2877.69,
-       "POUSADA TOPAZIO LTDA",
        "SEM NF",
        "",
        "",
@@ -107565,6 +107596,17 @@
        "001/001"
       ],
       [
+       "CC|Adiantamento a reembolsar - saída",
+       "30/06/2026",
+       -340,
+       "IFOOD BENEFICIOS E SERVICOS LTDA.",
+       "NF 02349255",
+       "",
+       "",
+       "26/05/2026",
+       "001/001"
+      ],
+      [
        "11|Pré-operação",
        "01/06/2026",
        -796,
@@ -107595,6 +107637,17 @@
        "",
        "",
        "01/06/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "30/06/2026",
+       -315.85,
+       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
+       "SEM NF",
+       "",
+       "",
+       "26/05/2026",
        "001/001"
       ],
       [
@@ -107650,17 +107703,6 @@
        "",
        "",
        "02/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "01/06/2026",
-       -8109.59,
-       "BANCO BRADESCO S.A.",
-       "SEM NF",
-       "",
-       "",
-       "01/06/2026",
        "001/001"
       ],
       [
@@ -107746,39 +107788,6 @@
        -1790,
        "PRATICO SERVICOS DE CONSTRUCAO EM GERAL LTDA",
        "ND-022531",
-       "",
-       "",
-       "03/06/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "03/06/2026",
-       -2149,
-       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
-       "SEM NF",
-       "",
-       "",
-       "03/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "03/06/2026",
-       -3500,
-       "LUIS FELLIPE COSTA BARROSO",
-       "SEM NF",
-       "",
-       "",
-       "03/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "03/06/2026",
-       -2331,
-       "MAXIMILLIAN MARINHO DE LIMA",
-       "SEM NF",
        "",
        "",
        "03/06/2026",
@@ -107962,17 +107971,6 @@
       ],
       [
        "11|Obras e reformas",
-       "05/06/2026",
-       -300,
-       "WILSON JOSE DA SILVA",
-       "SEM NF",
-       "",
-       "",
-       "05/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
        "07/06/2026",
        -1844.41,
        "TUPAN CONSTRUCOES LTDA",
@@ -107995,17 +107993,6 @@
       ],
       [
        "11|Pré-operação",
-       "08/06/2026",
-       -868.08,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "08/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
        "01/06/2026",
        -1000,
        "MARCOS ANTONIO DE FARIAS NASCIMENTO",
@@ -108024,17 +108011,6 @@
        "",
        "",
        "25/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "08/06/2026",
-       -1264.82,
-       "COMPANHIA ENERGETICA DE PERNAMBUCO",
-       "NF 411934043",
-       "",
-       "",
-       "08/06/2026",
        "001/001"
       ],
       [
@@ -108093,17 +108069,6 @@
        "001/001"
       ],
       [
-       "11|Obras e reformas",
-       "11/06/2026",
-       -756.98,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "11/06/2026",
-       "001/001"
-      ],
-      [
        "2|ISS retido na fonte de prestadores",
        "10/06/2026",
        -90.77,
@@ -108142,17 +108107,6 @@
        -1500,
        "DOUGLAS MARQUES FERREIRA",
        "FALTA NF",
-       "",
-       "",
-       "03/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "03/06/2026",
-       -1000,
-       "WILSON JOSE DA SILVA",
-       "SEM NF",
        "",
        "",
        "03/06/2026",
@@ -108313,17 +108267,6 @@
        "001/001"
       ],
       [
-       "11|Pré-operação",
-       "05/06/2026",
-       -3500,
-       "JOAO WICTTOR MARCELINO MEDEIROS",
-       "SEM NF",
-       "",
-       "",
-       "05/06/2026",
-       "001/001"
-      ],
-      [
        "11|Obras e reformas",
        "15/06/2026",
        -8000,
@@ -108343,17 +108286,6 @@
        "",
        "",
        "12/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/06/2026",
-       -500,
-       "EDMILSON DE LIMA JUNIOR",
-       "SEM NF",
-       "",
-       "",
-       "05/06/2026",
        "001/001"
       ],
       [
@@ -108607,17 +108539,6 @@
        "",
        "",
        "15/06/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "10/06/2026",
-       -919.83,
-       "CONTABILIDADE JCBUARQUE LTDA",
-       "FALTA NF",
-       "",
-       "",
-       "10/06/2026",
        "001/001"
       ],
       [
@@ -108951,17 +108872,6 @@
        "001/001"
       ],
       [
-       "11|Obras e reformas",
-       "19/06/2026",
-       -560,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "19/06/2026",
-       "001/001"
-      ],
-      [
        "11|Pré-operação",
        "18/06/2026",
        -1179.58,
@@ -108981,17 +108891,6 @@
        "",
        "",
        "15/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "19/06/2026",
-       -177.08,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "19/06/2026",
        "001/001"
       ],
       [
@@ -109524,17 +109423,6 @@
       ],
       [
        "11|Obras e reformas",
-       "19/06/2026",
-       -2503.04,
-       "MINISTERIO DA FAZENDA",
-       "SEM NF",
-       "",
-       "",
-       "19/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
        "23/06/2026",
        -8000,
        "Cliente Consumidor / Sem Tomador",
@@ -109553,17 +109441,6 @@
        "",
        "",
        "23/06/2026",
-       "001/001"
-      ],
-      [
-       "2|Simples Nacional (DAS)",
-       "19/06/2026",
-       -789.23,
-       "MINISTERIO DA FAZENDA",
-       "SEM NF",
-       "",
-       "",
-       "19/06/2026",
        "001/001"
       ],
       [
@@ -109586,17 +109463,6 @@
        "",
        "",
        "25/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "20/06/2026",
-       -1301.78,
-       "COMPANHIA ENERGETICA DE PERNAMBUCO",
-       "NF 409227406",
-       "",
-       "",
-       "20/06/2026",
        "001/001"
       ],
       [
@@ -109751,17 +109617,6 @@
        "",
        "",
        "19/06/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "23/06/2026",
-       -737.71,
-       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
-       "NF 2600000000974",
-       "",
-       "",
-       "23/06/2026",
        "001/001"
       ],
       [
@@ -109960,17 +109815,6 @@
        "",
        "",
        "28/06/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "26/06/2026",
-       -315.85,
-       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
-       "SEM NF",
-       "",
-       "",
-       "26/06/2026",
        "001/001"
       ],
       [
@@ -112933,35 +112777,37 @@
     "2026-01": {
      "grupos": {
       "10": 147.35000000000005,
-      "11": -516847.9599999999,
+      "11": -513729.5799999999,
       "NEUTRO": 500000.0,
+      "CC": 3810.6499999999996,
       "8": -333.31,
-      "2": -2180.5200000000004,
-      "CC": -1569.1399999999999
+      "2": -2180.5200000000004
      },
      "contas": {
       "10|Rendimentos de aplicações": 147.35000000000005,
-      "11|Devoluções de Compra de Ativo": 4150.0,
+      "11|Devoluções de Compra de Ativo": 3150.0,
       "NEUTRO|Transferência entre contas próprias - entrada": 500000.0,
-      "11|Pré-operação": -147052.27,
+      "CC|Adiantamento a reembolsar - entrada": 5960.65,
+      "11|Pré-operação": -145671.28999999998,
       "8|Tarifas bancárias": -333.31,
-      "11|Obras e reformas": -295284.83999999997,
+      "11|Obras e reformas": -292547.43999999994,
       "11|Frete de equipamentos e obra": -28660.85,
       "11|Compra do ponto e luvas": -50000.0,
       "2|ISS retido na fonte de prestadores": -2180.5200000000004,
-      "CC|Adiantamento a reembolsar - saída": -1569.1399999999999
+      "CC|Adiantamento a reembolsar - saída": -2150.0
      },
      "lanc": {
       "10|Rendimentos de aplicações": 18,
-      "11|Devoluções de Compra de Ativo": 4,
+      "11|Devoluções de Compra de Ativo": 3,
       "NEUTRO|Transferência entre contas próprias - entrada": 2,
-      "11|Pré-operação": 58,
+      "CC|Adiantamento a reembolsar - entrada": 1,
+      "11|Pré-operação": 57,
       "8|Tarifas bancárias": 12,
-      "11|Obras e reformas": 74,
+      "11|Obras e reformas": 76,
       "11|Frete de equipamentos e obra": 6,
       "11|Compra do ponto e luvas": 1,
       "2|ISS retido na fonte de prestadores": 9,
-      "CC|Adiantamento a reembolsar - saída": 3
+      "CC|Adiantamento a reembolsar - saída": 2
      },
      "familias": {},
      "itens": [
@@ -112974,17 +112820,6 @@
        "",
        "",
        "02/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Devoluções de Compra de Ativo",
-       "05/01/2026",
-       1000,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "05/01/2026",
        "001/001"
       ],
       [
@@ -113230,6 +113065,17 @@
        "001/001"
       ],
       [
+       "CC|Adiantamento a reembolsar - entrada",
+       "31/01/2026",
+       5960.65,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "02/04/2026",
+       "001/001"
+      ],
+      [
        "11|Pré-operação",
        "01/01/2026",
        -2000,
@@ -113279,17 +113125,6 @@
        -191.19,
        "PRASO PLATAFORMA DE COMERCIO LTDA.",
        "NF 715782",
-       "",
-       "",
-       "02/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "02/01/2026",
-       -8903.6,
-       "BANCO BRADESCO S.A.",
-       "SEM NF",
        "",
        "",
        "02/01/2026",
@@ -113408,17 +113243,6 @@
       [
        "11|Pré-operação",
        "05/01/2026",
-       -2300,
-       "JOAO WICTTOR MARCELINO MEDEIROS",
-       "SEM NF",
-       "",
-       "",
-       "05/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/01/2026",
        -1100,
        "JOAO WICTTOR MARCELINO MEDEIROS",
        "SEM NF",
@@ -113431,28 +113255,6 @@
        "11|Compra do ponto e luvas",
        "05/01/2026",
        -50000,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "05/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/01/2026",
-       -760,
-       "Cliente Consumidor / Sem Tomador",
-       "NF 19",
-       "",
-       "",
-       "05/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/01/2026",
-       -4000,
        "Cliente Consumidor / Sem Tomador",
        "SEM NF",
        "",
@@ -113494,39 +113296,6 @@
        "001/001"
       ],
       [
-       "11|Pré-operação",
-       "06/01/2026",
-       -2147,
-       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
-       "SEM NF",
-       "",
-       "",
-       "06/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "06/01/2026",
-       -750,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "06/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "06/01/2026",
-       -500,
-       "EDMILSON DE LIMA JUNIOR",
-       "SEM NF",
-       "",
-       "",
-       "06/01/2026",
-       "001/001"
-      ],
-      [
        "11|Obras e reformas",
        "06/01/2026",
        -5460,
@@ -113546,17 +113315,6 @@
        "",
        "",
        "06/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "08/01/2026",
-       -2013.24,
-       "MICHAEL DOUGLAS LIMA DE OLIVEIRA",
-       "SEM NF",
-       "",
-       "",
-       "08/01/2026",
        "001/001"
       ],
       [
@@ -113667,17 +113425,6 @@
        "",
        "",
        "10/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "11/01/2026",
-       -152.65,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "11/01/2026",
        "001/001"
       ],
       [
@@ -114070,28 +113817,6 @@
        "20/01/2026",
        -1311.88,
        "COMPANHIA ENERGETICA DE PERNAMBUCO",
-       "SEM NF",
-       "",
-       "",
-       "20/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "20/01/2026",
-       -283.33,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "20/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "20/01/2026",
-       -897.23,
-       "MINISTERIO DA FAZENDA",
        "SEM NF",
        "",
        "",
@@ -114497,17 +114222,6 @@
       [
        "11|Obras e reformas",
        "26/01/2026",
-       -703.87,
-       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
-       "NFS-E 2600000000145",
-       "",
-       "",
-       "26/01/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "26/01/2026",
        -500,
        "Cliente Consumidor / Sem Tomador",
        "SEM NF",
@@ -114525,17 +114239,6 @@
        "",
        "",
        "26/01/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "27/01/2026",
-       -340,
-       "IFOOD BENEFICIOS E SERVICOS LTDA.",
-       "FALTA NF",
-       "",
-       "",
-       "27/01/2026",
        "001/001"
       ],
       [
@@ -114687,17 +114390,6 @@
        -316.91,
        "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA",
        "DACTE 073596, 073597",
-       "",
-       "",
-       "29/01/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "29/01/2026",
-       -229.14,
-       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
-       "FALTA NF",
        "",
        "",
        "29/01/2026",
@@ -114891,6 +114583,17 @@
        "001/001"
       ],
       [
+       "11|Obras e reformas",
+       "31/01/2026",
+       -2908.92,
+       "BANCO BRADESCO S.A.",
+       "SEM NF",
+       "",
+       "",
+       "01/02/2026",
+       "001/001"
+      ],
+      [
        "11|Frete de equipamentos e obra",
        "27/01/2026",
        -12049.66,
@@ -114899,6 +114602,149 @@
        "",
        "",
        "27/01/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/01/2026",
+       -122.85,
+       "COMPANHIA ENERGETICA DE PERNAMBUCO",
+       "SEM NF",
+       "",
+       "",
+       "05/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/01/2026",
+       -3500,
+       "JOAO WICTTOR MARCELINO MEDEIROS",
+       "SEM NF",
+       "",
+       "",
+       "05/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/01/2026",
+       -4000,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "05/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/01/2026",
+       -750,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "05/02/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "31/01/2026",
+       -1150,
+       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
+       "SEM NF",
+       "",
+       "",
+       "05/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/01/2026",
+       -500,
+       "EDMILSON DE LIMA JUNIOR",
+       "SEM NF",
+       "",
+       "",
+       "05/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/01/2026",
+       -1480.76,
+       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+       "SEM NF",
+       "",
+       "",
+       "08/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/01/2026",
+       -858.5,
+       "CONTABILIDADE JCBUARQUE LTDA",
+       "SEM NF",
+       "",
+       "",
+       "10/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/01/2026",
+       -1244.11,
+       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+       "SEM NF",
+       "",
+       "",
+       "11/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/01/2026",
+       -895.68,
+       "MINISTERIO DA FAZENDA",
+       "SEM NF",
+       "",
+       "",
+       "20/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/01/2026",
+       -200,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "20/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/01/2026",
+       -737.71,
+       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
+       "NF 2600000000301",
+       "",
+       "",
+       "28/02/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/01/2026",
+       -2094.01,
+       "COMPANHIA ENERGETICA DE PERNAMBUCO",
+       "NF 396013311",
+       "",
+       "",
+       "10/03/2026",
        "001/001"
       ],
       [
@@ -115028,9 +114874,9 @@
      "grupos": {
       "12": 118500.0,
       "10": 25.790000000000003,
-      "11": -806972.6100000001,
+      "11": -793218.6999999998,
       "NEUTRO": 600000.0,
-      "CC": -6393.7699999999995,
+      "CC": 60.88999999999987,
       "2": -1369.16,
       "8": -530.0
      },
@@ -115039,11 +114885,12 @@
       "10|Rendimentos de aplicações": 25.790000000000003,
       "11|Devoluções de Compra de Ativo": 19545.97,
       "NEUTRO|Transferência entre contas próprias - entrada": 600000.0,
-      "11|Pré-operação": -322120.35000000003,
-      "11|Obras e reformas": -398168.0900000001,
+      "CC|Adiantamento a reembolsar - entrada": 6574.88,
+      "11|Pré-operação": -310548.80000000005,
+      "CC|Adiantamento a reembolsar - saída": -6513.99,
+      "11|Obras e reformas": -395985.7300000001,
       "11|Frete de equipamentos e obra": -56135.14000000001,
       "11|Compra do ponto e luvas": -50000.0,
-      "CC|Adiantamento a reembolsar - saída": -6393.7699999999995,
       "2|ISS retido na fonte de prestadores": -1017.3499999999999,
       "2|Simples Nacional (DAS)": -351.81,
       "11|Equipamentos e mobiliário": -95.0,
@@ -115054,11 +114901,12 @@
       "10|Rendimentos de aplicações": 22,
       "11|Devoluções de Compra de Ativo": 5,
       "NEUTRO|Transferência entre contas próprias - entrada": 3,
-      "11|Pré-operação": 88,
-      "11|Obras e reformas": 140,
+      "CC|Adiantamento a reembolsar - entrada": 1,
+      "11|Pré-operação": 84,
+      "CC|Adiantamento a reembolsar - saída": 5,
+      "11|Obras e reformas": 139,
       "11|Frete de equipamentos e obra": 11,
       "11|Compra do ponto e luvas": 1,
-      "CC|Adiantamento a reembolsar - saída": 4,
       "2|ISS retido na fonte de prestadores": 4,
       "2|Simples Nacional (DAS)": 1,
       "11|Equipamentos e mobiliário": 1,
@@ -115441,6 +115289,17 @@
        "001/001"
       ],
       [
+       "CC|Adiantamento a reembolsar - entrada",
+       "31/03/2026",
+       6574.88,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "22/05/2026",
+       "001/001"
+      ],
+      [
        "11|Pré-operação",
        "04/03/2026",
        -396,
@@ -115449,6 +115308,39 @@
        "",
        "",
        "04/03/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "31/03/2026",
+       -420,
+       "IFOOD BENEFICIOS E SERVICOS LTDA.",
+       "FALTA NF",
+       "",
+       "",
+       "24/02/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "31/03/2026",
+       -321.78,
+       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
+       "FALTA NF",
+       "",
+       "",
+       "24/02/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "31/03/2026",
+       -37.81,
+       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
+       "FALTA NF",
+       "",
+       "",
+       "24/02/2026",
        "001/001"
       ],
       [
@@ -115504,17 +115396,6 @@
        "",
        "",
        "03/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "02/03/2026",
-       -9359.58,
-       "BANCO BRADESCO S.A.",
-       "SEM NF",
-       "",
-       "",
-       "02/03/2026",
        "001/001"
       ],
       [
@@ -115595,17 +115476,6 @@
        "001/001"
       ],
       [
-       "11|Pré-operação",
-       "05/03/2026",
-       -2300,
-       "JOAO WICTTOR MARCELINO MEDEIROS",
-       "SEM NF",
-       "",
-       "",
-       "05/03/2026",
-       "001/001"
-      ],
-      [
        "11|Obras e reformas",
        "03/03/2026",
        -189,
@@ -115652,17 +115522,6 @@
       [
        "11|Pré-operação",
        "05/03/2026",
-       -750,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "05/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/03/2026",
        -1000,
        "MYRELLA FLOR PEREIRA DA SILVA",
        "SEM NF",
@@ -115687,17 +115546,6 @@
        "05/03/2026",
        -1790,
        "PRATICO SERVICOS DE CONSTRUCAO EM GERAL LTDA",
-       "SEM NF",
-       "",
-       "",
-       "05/03/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "05/03/2026",
-       -2149,
-       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
        "SEM NF",
        "",
        "",
@@ -115948,17 +115796,6 @@
       ],
       [
        "11|Obras e reformas",
-       "10/03/2026",
-       -858.5,
-       "CONTABILIDADE JCBUARQUE LTDA",
-       "FALTA NF",
-       "",
-       "",
-       "10/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
        "03/03/2026",
        -1200,
        "NPO PESQUISA OCEANICA UNIPESSOAL LTDA",
@@ -116124,17 +115961,6 @@
       ],
       [
        "11|Pré-operação",
-       "05/03/2026",
-       -500,
-       "EDMILSON DE LIMA JUNIOR",
-       "SEM NF",
-       "",
-       "",
-       "05/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
        "10/03/2026",
        -200,
        "Cliente Consumidor / Sem Tomador",
@@ -116189,28 +116015,6 @@
        "001/001"
       ],
       [
-       "11|Pré-operação",
-       "05/03/2026",
-       -8000,
-       "Cliente Consumidor / Sem Tomador",
-       "NF 2600000000001",
-       "",
-       "",
-       "05/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "11/03/2026",
-       -253.09,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "11/03/2026",
-       "001/001"
-      ],
-      [
        "11|Obras e reformas",
        "10/03/2026",
        -762.06,
@@ -116219,17 +116023,6 @@
        "",
        "",
        "10/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "08/03/2026",
-       -759.96,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "08/03/2026",
        "001/001"
       ],
       [
@@ -116398,17 +116191,6 @@
        "001/001"
       ],
       [
-       "11|Pré-operação",
-       "05/03/2026",
-       -2666.67,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "05/03/2026",
-       "001/001"
-      ],
-      [
        "11|Obras e reformas",
        "13/03/2026",
        -1169.4,
@@ -116417,17 +116199,6 @@
        "",
        "",
        "13/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "10/03/2026",
-       -2094.01,
-       "COMPANHIA ENERGETICA DE PERNAMBUCO",
-       "NF 396013311",
-       "",
-       "",
-       "10/03/2026",
        "001/001"
       ],
       [
@@ -116817,17 +116588,6 @@
       ],
       [
        "11|Obras e reformas",
-       "20/03/2026",
-       -895.68,
-       "MINISTERIO DA FAZENDA",
-       "SEM NF",
-       "",
-       "",
-       "20/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
        "11/03/2026",
        -580,
        "MUNDOECO MOBILIA ECOLOGICA LTDA",
@@ -116846,17 +116606,6 @@
        "",
        "",
        "19/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "20/03/2026",
-       -200,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "20/03/2026",
        "001/001"
       ],
       [
@@ -117520,28 +117269,6 @@
        "001/001"
       ],
       [
-       "11|Pré-operação",
-       "27/03/2026",
-       -2000,
-       "JOAO WICTTOR MARCELINO MEDEIROS",
-       "SEM NF",
-       "",
-       "",
-       "27/03/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "27/03/2026",
-       -259.37,
-       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
-       "SEM NF",
-       "",
-       "",
-       "27/03/2026",
-       "001/001"
-      ],
-      [
        "2|ISS retido na fonte de prestadores",
        "20/03/2026",
        -243.15,
@@ -117583,17 +117310,6 @@
        "",
        "",
        "27/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "23/03/2026",
-       -737.71,
-       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
-       "NFS-E 2600000000466",
-       "",
-       "",
-       "23/03/2026",
        "001/001"
       ],
       [
@@ -117682,17 +117398,6 @@
        "",
        "",
        "20/03/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "30/03/2026",
-       -26.29,
-       "COMPANHIA ENERGETICA DE PERNAMBUCO",
-       "SEM NF",
-       "",
-       "",
-       "30/03/2026",
        "001/001"
       ],
       [
@@ -118027,6 +117732,17 @@
       ],
       [
        "11|Obras e reformas",
+       "31/03/2026",
+       -9191.54,
+       "BANCO BRADESCO S.A.",
+       "SEM NF",
+       "",
+       "",
+       "01/04/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
        "26/03/2026",
        -110.68,
        "Cliente Consumidor / Sem Tomador",
@@ -118081,6 +117797,17 @@
        "001/001"
       ],
       [
+       "11|Pré-operação",
+       "31/03/2026",
+       -3500,
+       "JOAO WICTTOR MARCELINO MEDEIROS",
+       "SEM NF",
+       "",
+       "",
+       "05/04/2026",
+       "001/001"
+      ],
+      [
        "11|Frete de equipamentos e obra",
        "29/03/2026",
        -613.98,
@@ -118093,13 +117820,13 @@
       ],
       [
        "CC|Adiantamento a reembolsar - saída",
-       "30/03/2026",
-       -400,
-       "IFOOD BENEFICIOS E SERVICOS LTDA.",
-       "NF 02079630",
+       "31/03/2026",
+       -2149,
+       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
+       "SEM NF",
        "",
        "",
-       "30/03/2026",
+       "05/04/2026",
        "001/001"
       ],
       [
@@ -118169,6 +117896,17 @@
        "001/001"
       ],
       [
+       "11|Pré-operação",
+       "31/03/2026",
+       -1405.08,
+       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+       "SEM NF",
+       "",
+       "",
+       "08/04/2026",
+       "001/001"
+      ],
+      [
        "11|Obras e reformas",
        "31/03/2026",
        -4200,
@@ -118182,12 +117920,89 @@
       [
        "11|Obras e reformas",
        "31/03/2026",
+       -278.2,
+       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+       "SEM NF",
+       "",
+       "",
+       "11/04/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/03/2026",
        -1850,
        "PL CONSTRUCOES, OBRAS E REFORMAS DE ALVENARIA ",
        "SEM NF",
        "",
        "",
        "31/03/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/03/2026",
+       -500,
+       "EDMILSON DE LIMA JUNIOR",
+       "SEM NF",
+       "",
+       "",
+       "05/04/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/03/2026",
+       -80.87,
+       "COMPANHIA ENERGETICA DE PERNAMBUCO",
+       "NF 403439238",
+       "",
+       "",
+       "06/04/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/03/2026",
+       -200,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "20/04/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/03/2026",
+       -858.5,
+       "CONTABILIDADE JCBUARQUE LTDA",
+       "NF 154",
+       "",
+       "",
+       "10/04/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/03/2026",
+       -895.68,
+       "MINISTERIO DA FAZENDA",
+       "SEM NF",
+       "",
+       "",
+       "20/04/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/03/2026",
+       -737.71,
+       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
+       "NF 2600000000682",
+       "",
+       "",
+       "23/04/2026",
        "001/001"
       ],
       [
@@ -118381,47 +118196,45 @@
     },
     "2026-05": {
      "grupos": {
-      "11": -756264.19,
+      "11": -753300.6999999997,
       "12": 815323.12,
       "10": 9.05,
       "NEUTRO": 0.0,
-      "CC": 954.97,
       "6": -1277.97,
+      "CC": -6654.09,
       "2": -1422.6000000000001,
       "8": -542.13
      },
      "contas": {
-      "11|Devoluções de Compra de Ativo": 23177.36,
+      "11|Devoluções de Compra de Ativo": 26055.05,
       "12|Aportes de sócios": 815323.12,
       "10|Rendimentos de aplicações": 9.05,
       "NEUTRO|Transferência entre contas próprias - entrada": 166.41,
-      "CC|Adiantamento a reembolsar - entrada": 6574.88,
-      "11|Obras e reformas": -461895.69,
+      "11|Obras e reformas": -463320.29,
       "6|Alimentação de colaboradores": -1196.0,
       "11|Equipamentos e mobiliário": -865.63,
       "6|Uniformes, EPI e exames": -81.97,
       "NEUTRO|Transferência entre contas - saída": -166.41,
-      "11|Pré-operação": -246941.68999999997,
+      "CC|Adiantamento a reembolsar - saída": -3840.0299999999997,
+      "11|Pré-operação": -245431.28999999995,
       "2|ISS retido na fonte de prestadores": -1422.6000000000001,
-      "CC|Adiantamento a reembolsar - saída": -2805.85,
       "11|Frete de equipamentos e obra": -69738.54,
       "CC|Conta corrente Boldró - saída": -2814.0600000000004,
       "8|Tarifas bancárias": -542.13
      },
      "lanc": {
-      "11|Devoluções de Compra de Ativo": 7,
+      "11|Devoluções de Compra de Ativo": 8,
       "12|Aportes de sócios": 13,
       "10|Rendimentos de aplicações": 15,
       "NEUTRO|Transferência entre contas próprias - entrada": 1,
-      "CC|Adiantamento a reembolsar - entrada": 1,
-      "11|Obras e reformas": 189,
+      "11|Obras e reformas": 192,
       "6|Alimentação de colaboradores": 1,
       "11|Equipamentos e mobiliário": 3,
       "6|Uniformes, EPI e exames": 1,
       "NEUTRO|Transferência entre contas - saída": 1,
-      "11|Pré-operação": 90,
+      "CC|Adiantamento a reembolsar - saída": 4,
+      "11|Pré-operação": 88,
       "2|ISS retido na fonte de prestadores": 5,
-      "CC|Adiantamento a reembolsar - saída": 3,
       "11|Frete de equipamentos e obra": 11,
       "CC|Conta corrente Boldró - saída": 6,
       "8|Tarifas bancárias": 17
@@ -118715,17 +118528,6 @@
        "001/001"
       ],
       [
-       "CC|Adiantamento a reembolsar - entrada",
-       "22/05/2026",
-       6574.88,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "22/05/2026",
-       "001/001"
-      ],
-      [
        "10|Rendimentos de aplicações",
        "22/05/2026",
        0.15,
@@ -118833,6 +118635,17 @@
        "",
        "",
        "29/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Devoluções de Compra de Ativo",
+       "31/05/2026",
+       2877.69,
+       "POUSADA TOPAZIO LTDA",
+       "SEM NF",
+       "",
+       "",
+       "03/06/2026",
        "001/001"
       ],
       [
@@ -119001,6 +118814,28 @@
        "001/001"
       ],
       [
+       "CC|Adiantamento a reembolsar - saída",
+       "31/05/2026",
+       -400,
+       "IFOOD BENEFICIOS E SERVICOS LTDA.",
+       "FALTA NF",
+       "",
+       "",
+       "24/04/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "31/05/2026",
+       -371.2,
+       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
+       "SEM NF",
+       "",
+       "",
+       "24/04/2026",
+       "001/001"
+      ],
+      [
        "11|Obras e reformas",
        "01/05/2026",
        -2100,
@@ -119078,17 +118913,6 @@
        "001/001"
       ],
       [
-       "11|Obras e reformas",
-       "04/05/2026",
-       -14582.82,
-       "BANCO BRADESCO S.A.",
-       "SEM NF",
-       "",
-       "",
-       "04/05/2026",
-       "001/001"
-      ],
-      [
        "11|Pré-operação",
        "04/05/2026",
        -1500,
@@ -119146,41 +118970,8 @@
       [
        "11|Pré-operação",
        "05/05/2026",
-       -3500,
-       "JOAO WICTTOR MARCELINO MEDEIROS",
-       "SEM NF",
-       "",
-       "",
-       "05/05/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/05/2026",
        -25000,
        "GERSON ALVES DE SOUZA",
-       "SEM NF",
-       "",
-       "",
-       "05/05/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/05/2026",
-       -500,
-       "EDMILSON DE LIMA JUNIOR",
-       "SEM NF",
-       "",
-       "",
-       "05/05/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "05/05/2026",
-       -2150,
-       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
        "SEM NF",
        "",
        "",
@@ -119215,28 +119006,6 @@
        -6441.17,
        "Cliente Consumidor / Sem Tomador",
        "NF 131979",
-       "",
-       "",
-       "05/05/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "05/05/2026",
-       -1045,
-       "WILSON JOSE DA SILVA",
-       "SEM NF",
-       "",
-       "",
-       "05/05/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/05/2026",
-       -350,
-       "LUIS FELLIPE COSTA BARROSO",
-       "SEM NF",
        "",
        "",
        "05/05/2026",
@@ -119694,17 +119463,6 @@
        "001/001"
       ],
       [
-       "11|Obras e reformas",
-       "11/05/2026",
-       -1275.83,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "11/05/2026",
-       "001/001"
-      ],
-      [
        "11|Pré-operação",
        "05/05/2026",
        -1000,
@@ -119757,17 +119515,6 @@
        "",
        "",
        "12/05/2026",
-       "001/001"
-      ],
-      [
-       "11|Pré-operação",
-       "05/05/2026",
-       -800,
-       "GLEICE KELLY DE OLIVEIRA GOMES DE SOUZA",
-       "SEM NF",
-       "",
-       "",
-       "05/05/2026",
        "001/001"
       ],
       [
@@ -120200,17 +119947,6 @@
        "001/001"
       ],
       [
-       "11|Pré-operação",
-       "08/05/2026",
-       -1228.48,
-       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
-       "SEM NF",
-       "",
-       "",
-       "08/05/2026",
-       "001/001"
-      ],
-      [
        "11|Obras e reformas",
        "15/05/2026",
        -200,
@@ -120252,17 +119988,6 @@
        "",
        "",
        "15/05/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "10/05/2026",
-       -901.5,
-       "CONTABILIDADE JCBUARQUE LTDA",
-       "FALTA NF",
-       "",
-       "",
-       "10/05/2026",
        "001/001"
       ],
       [
@@ -120839,17 +120564,6 @@
       ],
       [
        "11|Obras e reformas",
-       "20/05/2026",
-       -895.68,
-       "MINISTERIO DA FAZENDA",
-       "SEM NF",
-       "",
-       "",
-       "20/05/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
        "15/05/2026",
        -200,
        "EDMILSON DE LIMA JUNIOR",
@@ -120857,17 +120571,6 @@
        "",
        "",
        "15/05/2026",
-       "001/001"
-      ],
-      [
-       "11|Obras e reformas",
-       "20/05/2026",
-       -200,
-       "Cliente Consumidor / Sem Tomador",
-       "SEM NF",
-       "",
-       "",
-       "20/05/2026",
        "001/001"
       ],
       [
@@ -121113,17 +120816,6 @@
        "001/001"
       ],
       [
-       "11|Pré-operação",
-       "23/05/2026",
-       -737.71,
-       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
-       "NF 2600000000779",
-       "",
-       "",
-       "23/05/2026",
-       "001/001"
-      ],
-      [
        "11|Obras e reformas",
        "22/05/2026",
        -10060.1,
@@ -121165,17 +120857,6 @@
        "",
        "",
        "15/05/2026",
-       "001/001"
-      ],
-      [
-       "CC|Adiantamento a reembolsar - saída",
-       "26/05/2026",
-       -340,
-       "IFOOD BENEFICIOS E SERVICOS LTDA.",
-       "NF 02349255",
-       "",
-       "",
-       "26/05/2026",
        "001/001"
       ],
       [
@@ -121762,17 +121443,6 @@
        "001/001"
       ],
       [
-       "CC|Adiantamento a reembolsar - saída",
-       "26/05/2026",
-       -315.85,
-       "SIND DAS EMP DE TRANSP DE PASSAG DO EST DE PER",
-       "SEM NF",
-       "",
-       "",
-       "26/05/2026",
-       "001/001"
-      ],
-      [
        "11|Obras e reformas",
        "29/05/2026",
        -2250,
@@ -121983,6 +121653,17 @@
       ],
       [
        "11|Obras e reformas",
+       "31/05/2026",
+       -8109.59,
+       "BANCO BRADESCO S.A.",
+       "SEM NF",
+       "",
+       "",
+       "01/06/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
        "29/05/2026",
        -178,
        "ALEM MAR CONSTRUCOES &amp; CIA LTDA",
@@ -122114,6 +121795,17 @@
        "001/001"
       ],
       [
+       "CC|Adiantamento a reembolsar - saída",
+       "31/05/2026",
+       -2149,
+       "FRANCISCO EDUARDO OLIVEIRA DE SOUZA",
+       "SEM NF",
+       "",
+       "",
+       "03/06/2026",
+       "001/001"
+      ],
+      [
        "11|Obras e reformas",
        "29/05/2026",
        -140,
@@ -122122,6 +121814,28 @@
        "",
        "",
        "29/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/05/2026",
+       -3500,
+       "LUIS FELLIPE COSTA BARROSO",
+       "SEM NF",
+       "",
+       "",
+       "03/06/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/05/2026",
+       -2331,
+       "MAXIMILLIAN MARINHO DE LIMA",
+       "SEM NF",
+       "",
+       "",
+       "03/06/2026",
        "001/001"
       ],
       [
@@ -122203,6 +121917,17 @@
       ],
       [
        "11|Obras e reformas",
+       "31/05/2026",
+       -300,
+       "WILSON JOSE DA SILVA",
+       "SEM NF",
+       "",
+       "",
+       "05/06/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
        "29/05/2026",
        -7095,
        "Cliente Consumidor / Sem Tomador",
@@ -122213,6 +121938,28 @@
        "001/001"
       ],
       [
+       "11|Pré-operação",
+       "31/05/2026",
+       -868.08,
+       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+       "SEM NF",
+       "",
+       "",
+       "08/06/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/05/2026",
+       -1264.82,
+       "COMPANHIA ENERGETICA DE PERNAMBUCO",
+       "NF 411934043",
+       "",
+       "",
+       "08/06/2026",
+       "001/001"
+      ],
+      [
        "CC|Conta corrente Boldró - saída",
        "19/05/2026",
        -469.01,
@@ -122232,6 +121979,17 @@
        "",
        "",
        "19/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/05/2026",
+       -756.98,
+       "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+       "SEM NF",
+       "",
+       "",
+       "11/06/2026",
        "001/001"
       ],
       [
@@ -122243,6 +122001,83 @@
        "",
        "",
        "22/05/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/05/2026",
+       -1000,
+       "WILSON JOSE DA SILVA",
+       "SEM NF",
+       "",
+       "",
+       "03/06/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/05/2026",
+       -3500,
+       "JOAO WICTTOR MARCELINO MEDEIROS",
+       "SEM NF",
+       "",
+       "",
+       "05/06/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/05/2026",
+       -500,
+       "EDMILSON DE LIMA JUNIOR",
+       "SEM NF",
+       "",
+       "",
+       "05/06/2026",
+       "001/001"
+      ],
+      [
+       "CC|Adiantamento a reembolsar - saída",
+       "31/05/2026",
+       -919.83,
+       "CONTABILIDADE JCBUARQUE LTDA",
+       "FALTA NF",
+       "",
+       "",
+       "10/06/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/05/2026",
+       -560,
+       "Cliente Consumidor / Sem Tomador",
+       "SEM NF",
+       "",
+       "",
+       "19/06/2026",
+       "001/001"
+      ],
+      [
+       "11|Obras e reformas",
+       "31/05/2026",
+       -2503.04,
+       "MINISTERIO DA FAZENDA",
+       "SEM NF",
+       "",
+       "",
+       "19/06/2026",
+       "001/001"
+      ],
+      [
+       "11|Pré-operação",
+       "31/05/2026",
+       -737.71,
+       "QUEIROZ CAVALCANTI E GADELHA ADVOCACIA",
+       "NF 2600000000974",
+       "",
+       "",
+       "23/06/2026",
        "001/001"
       ],
       [
