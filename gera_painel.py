@@ -532,6 +532,10 @@ td.av{color:var(--g500);font-size:12px}
 .pdoc .pg-b .xtbl.mat th:first-child{width:30%!important;min-width:0!important;max-width:none!important;text-align:left}
 .pdoc .pg-b .xtbl.mat th:last-child{width:44px!important;letter-spacing:0!important;padding-left:2px!important}
 .pdoc .pg-b .xtbl.mat.dfc th:first-child{width:28%!important}
+/* 04/12/2026: com nov parcial o DFC tem 14 colunas e o total saia cortado ("-2.112.509...").
+   Tabela com 14+ colunas encolhe o rotulo (que quebra linha) e da a largura aos numeros. */
+.pdoc .pg-b .xtbl.mat:has(thead th:nth-child(14)) th:first-child{width:16%!important}
+.pdoc .pg-b .xtbl.mat:has(thead th:nth-child(14)) td{font-size:7px!important}
 .pdoc .pg-b .xtbl.mat th small{display:block;font-size:4.6px;letter-spacing:0;opacity:.8;white-space:normal;line-height:1.1}
 .pdoc .pg-b .xtbl.mat td{font-size:7.4px!important;line-height:1.2!important;height:22px;
  padding:1.5px 4px!important;vertical-align:middle;text-align:right;white-space:nowrap!important}
