@@ -71,3 +71,31 @@ usa a filial **0002-53**. No Omie da Boldró há 1 título de jul/26 (R$ 2.081) 
 | Planilha de conciliação detalhada de jan–jun/26 (ou confirmação de que não existe) | YO | Karine / Rosângela |
 | A partir de quando a Rosângela assumiu a conciliação | ambas | Karine — o Drive não diz |
 | Prazo para Josué / JC | ambas | **pergunta ao João** |
+
+## 04/12/2026 — a conciliação da YO cobre jan–jul inteiro
+
+Baixei e abri a `CONCILIÇÃO BANCARIA YÔ 2026.xlsx` (versão de 05/11/2026). A aba **`CONCILIAÇÃO 2026`**
+tem o ano todo, linha a linha, com **data do débito/crédito, banco, categoria, NF, nome e descrição** —
+é o "documento mais fiel" que o João pediu à Karine. A aba `DADOS PARA OMIE C` (a que foi para o Omie)
+é só o recorte de 26/06 a 18/09.
+
+| Mês | Linhas | Créditos | Débitos | Sem categoria | Sem NF / falta NF |
+|---|---:|---:|---:|---:|---:|
+| jan/26 | 261 | 504.297,35 | 519.290,41 | 4 | 23 |
+| fev/26 | 398 | 500.999,34 | 643.016,08 | 0 | 28 |
+| mar/26 | 473 | 738.071,76 | 847.803,88 | 2 | 41 |
+| abr/26 | 423 | 793.191,60 | 838.181,52 | 0 | 28 |
+| mai/26 | 526 | 845.250,82 | 755.741,80 | 5 | 32 |
+| jun/26 | 428 | 1.825.924,40 | 715.798,98 | 5 | 34 |
+| jul/26 | 687 | 1.146.988,55 | 1.626.385,65 | 8 | 64 |
+| **jan–jul** | **3.196** | **6.354.723,82** | **5.946.218,32** | 24 | 250 |
+
+- Saldo de abertura na planilha: c/c Bradesco 314.991,48 e investimento 2.025.080,44 em 31/12/2025.
+- **Banco: só Bradesco** (c/c e Invest Fácil). O Mercado Pago da YO não está na conciliação.
+- **Categoria é grossa:** 88 categorias, e as maiores são TARIFA BANCARIA (1.188 linhas), PRESTADOR DE
+  SERVICOS (539), FORNECEDOR (449) e REEMBOLSO (176). O que identifica o gasto é a descrição, não a
+  categoria — é a dificuldade que o João apontou para importar no Omie.
+- As abas `PG POR RENATO` (113) e `FALTA NF` (131) listam o que saiu sem nota em jan–jul.
+
+**Boldró antes de agosto:** a conciliação da Boldró começa em 01/08/2026 e o faturamento do contador é
+zero em jan–jul. Não há o que mandar da Boldró antes de agosto, só o extrato consolidado de julho.

@@ -811,22 +811,22 @@
    },
    "abc": {
     "Entrada": {
-     "receita": 275901.28,
-     "itens": 19,
+     "receita": 259180.44,
+     "itens": 17,
      "A": {
-      "itens": 9,
-      "valor": 218924.25,
-      "pct": 0.793488
+      "itens": 8,
+      "valor": 206979.98,
+      "pct": 0.798594
      },
      "B": {
-      "itens": 5,
-      "valor": 42492.77,
-      "pct": 0.154014
+      "itens": 4,
+      "valor": 37204.67,
+      "pct": 0.143547
      },
      "C": {
       "itens": 5,
-      "valor": 14484.26,
-      "pct": 0.052498
+      "valor": 14995.79,
+      "pct": 0.057858
      },
      "itens_lista": [
       {
@@ -835,8 +835,8 @@
        "qtd": 202,
        "preco": 186.53,
        "total": 37679.22,
-       "pct": 0.136568,
-       "acum": 0.136568,
+       "pct": 0.145378,
+       "acum": 0.145378,
        "classe": "A"
       },
       {
@@ -845,8 +845,8 @@
        "qtd": 308,
        "preco": 118.95,
        "total": 36635.41,
-       "pct": 0.132784,
-       "acum": 0.269352,
+       "pct": 0.141351,
+       "acum": 0.286729,
        "classe": "A"
       },
       {
@@ -855,8 +855,8 @@
        "qtd": 231,
        "preco": 156.16,
        "total": 36073.57,
-       "pct": 0.130748,
-       "acum": 0.4001,
+       "pct": 0.139183,
+       "acum": 0.425913,
        "classe": "A"
       },
       {
@@ -865,8 +865,8 @@
        "qtd": 110,
        "preco": 248.88,
        "total": 27376.85,
-       "pct": 0.099227,
-       "acum": 0.499327,
+       "pct": 0.105629,
+       "acum": 0.531541,
        "classe": "A"
       },
       {
@@ -875,8 +875,8 @@
        "qtd": 150,
        "preco": 137.61,
        "total": 20641.69,
-       "pct": 0.074815,
-       "acum": 0.574143,
+       "pct": 0.079642,
+       "acum": 0.611183,
        "classe": "A"
       },
       {
@@ -885,8 +885,8 @@
        "qtd": 150,
        "preco": 136.85,
        "total": 20527.32,
-       "pct": 0.074401,
-       "acum": 0.648544,
+       "pct": 0.079201,
+       "acum": 0.690384,
        "classe": "A"
       },
       {
@@ -895,8 +895,8 @@
        "qtd": 41,
        "preco": 382.06,
        "total": 15664.5,
-       "pct": 0.056776,
-       "acum": 0.70532,
+       "pct": 0.060439,
+       "acum": 0.750823,
        "classe": "A"
       },
       {
@@ -905,8 +905,8 @@
        "qtd": 96,
        "preco": 128.97,
        "total": 12381.42,
-       "pct": 0.044876,
-       "acum": 0.750196,
+       "pct": 0.047771,
+       "acum": 0.798594,
        "classe": "A"
       },
       {
@@ -915,107 +915,87 @@
        "qtd": 59,
        "preco": 202.45,
        "total": 11944.27,
-       "pct": 0.043292,
-       "acum": 0.793488,
-       "classe": "A"
-      },
-      {
-       "n": 10,
-       "item": "*Couvert Artistico",
-       "qtd": 385,
-       "preco": 29.82,
-       "total": 11481.01,
-       "pct": 0.041613,
-       "acum": 0.8351,
+       "pct": 0.046085,
+       "acum": 0.844679,
        "classe": "B"
       },
       {
-       "n": 11,
+       "n": 10,
        "item": "Crudo De Atum",
        "qtd": 75,
        "preco": 128.4,
        "total": 9630.15,
-       "pct": 0.034904,
-       "acum": 0.870005,
+       "pct": 0.037156,
+       "acum": 0.881835,
        "classe": "B"
       },
       {
-       "n": 12,
+       "n": 11,
        "item": "Focaccia & Pera",
        "qtd": 98,
        "preco": 83.96,
        "total": 8228.06,
-       "pct": 0.029822,
-       "acum": 0.899827,
+       "pct": 0.031746,
+       "acum": 0.913582,
        "classe": "B"
       },
       {
-       "n": 13,
+       "n": 12,
        "item": "Tabua Yo",
        "qtd": 57,
        "preco": 129.86,
        "total": 7402.19,
-       "pct": 0.026829,
-       "acum": 0.926656,
+       "pct": 0.02856,
+       "acum": 0.942142,
        "classe": "B"
       },
       {
-       "n": 14,
+       "n": 13,
        "item": "Pastel De Polvo",
        "qtd": 44,
        "preco": 130.71,
        "total": 5751.36,
-       "pct": 0.020846,
-       "acum": 0.947502,
-       "classe": "B"
-      },
-      {
-       "n": 15,
-       "item": "Couvert",
-       "qtd": 181,
-       "preco": 28.95,
-       "total": 5239.83,
-       "pct": 0.018992,
-       "acum": 0.966494,
+       "pct": 0.022191,
+       "acum": 0.964332,
        "classe": "C"
       },
       {
-       "n": 16,
+       "n": 14,
        "item": "Croquetes De Berinjela",
        "qtd": 31,
        "preco": 120.31,
        "total": 3729.56,
-       "pct": 0.013518,
-       "acum": 0.980011,
+       "pct": 0.01439,
+       "acum": 0.978722,
        "classe": "C"
       },
       {
-       "n": 17,
+       "n": 15,
        "item": "Pao - Extra",
        "qtd": 131,
        "preco": 28.21,
        "total": 3694.87,
-       "pct": 0.013392,
-       "acum": 0.993403,
+       "pct": 0.014256,
+       "acum": 0.992978,
        "classe": "C"
       },
       {
-       "n": 18,
+       "n": 16,
        "item": "Crudo Tropical",
        "qtd": 8,
        "preco": 168.0,
        "total": 1344.0,
-       "pct": 0.004871,
-       "acum": 0.998275,
+       "pct": 0.005186,
+       "acum": 0.998163,
        "classe": "C"
       },
       {
-       "n": 19,
+       "n": 17,
        "item": "Anos",
        "qtd": 7,
        "preco": 68.0,
        "total": 476.0,
-       "pct": 0.001725,
+       "pct": 0.001837,
        "acum": 1.0,
        "classe": "C"
       }
@@ -2414,6 +2394,47 @@
        "classe": "A"
       }
      ]
+    },
+    "Couvert": {
+     "receita": 16720.84,
+     "itens": 2,
+     "A": {
+      "itens": 1,
+      "valor": 11481.01,
+      "pct": 0.686629
+     },
+     "B": {
+      "itens": 0,
+      "valor": 0.0,
+      "pct": 0.0
+     },
+     "C": {
+      "itens": 1,
+      "valor": 5239.83,
+      "pct": 0.313371
+     },
+     "itens_lista": [
+      {
+       "n": 1,
+       "item": "*Couvert Artistico",
+       "qtd": 385,
+       "preco": 29.82,
+       "total": 11481.01,
+       "pct": 0.686629,
+       "acum": 0.686629,
+       "classe": "A"
+      },
+      {
+       "n": 2,
+       "item": "Couvert",
+       "qtd": 181,
+       "preco": 28.95,
+       "total": 5239.83,
+       "pct": 0.313371,
+       "acum": 1.0,
+       "classe": "C"
+      }
+     ]
     }
    },
    "horario": [
@@ -3145,181 +3166,171 @@
    "ticket": 583.69,
    "abc": {
     "Entrada": {
-     "receita": 305483.8,
-     "itens": 16,
+     "receita": 263016.93,
+     "itens": 15,
      "A": {
-      "itens": 8,
-      "valor": 238695.14,
-      "pct": 0.781368
+      "itens": 7,
+      "valor": 196228.27,
+      "pct": 0.746067
      },
      "B": {
-      "itens": 3,
-      "valor": 44937.84,
-      "pct": 0.147104
+      "itens": 4,
+      "valor": 52829.45,
+      "pct": 0.20086
      },
      "C": {
-      "itens": 5,
-      "valor": 21850.82,
-      "pct": 0.071529
+      "itens": 4,
+      "valor": 13959.21,
+      "pct": 0.053073
      },
      "itens_lista": [
       {
        "n": 1,
-       "item": "Couvert",
-       "qtd": 1497,
-       "preco": 28.37,
-       "total": 42466.87,
-       "pct": 0.139015,
-       "acum": 0.139015,
-       "classe": "A"
-      },
-      {
-       "n": 2,
        "item": "Camaroes A Hungara",
        "qtd": 203,
        "preco": 177.42,
        "total": 36017.17,
-       "pct": 0.117902,
-       "acum": 0.256917,
+       "pct": 0.136939,
+       "acum": 0.136939,
        "classe": "A"
       },
       {
-       "n": 3,
+       "n": 2,
        "item": "Selecao De Frutos Do Mar",
        "qtd": 132,
        "preco": 247.31,
        "total": 32644.91,
-       "pct": 0.106863,
-       "acum": 0.36378,
+       "pct": 0.124117,
+       "acum": 0.261056,
        "classe": "A"
       },
       {
-       "n": 4,
+       "n": 3,
        "item": "Pastel De Lagosta",
        "qtd": 207,
        "preco": 155.73,
        "total": 32236.02,
-       "pct": 0.105524,
-       "acum": 0.469305,
+       "pct": 0.122563,
+       "acum": 0.383618,
        "classe": "A"
       },
       {
-       "n": 5,
+       "n": 4,
        "item": "Ceviche Tropical",
        "qtd": 292,
        "preco": 110.04,
        "total": 32130.59,
-       "pct": 0.105179,
-       "acum": 0.574484,
+       "pct": 0.122162,
+       "acum": 0.50578,
        "classe": "A"
       },
       {
-       "n": 6,
+       "n": 5,
        "item": "Croquetes De Camarao",
        "qtd": 171,
        "preco": 127.62,
        "total": 21822.87,
-       "pct": 0.071437,
-       "acum": 0.645921,
+       "pct": 0.082971,
+       "acum": 0.588751,
        "classe": "A"
       },
       {
-       "n": 7,
+       "n": 6,
        "item": "Carpaccio De Atum",
        "qtd": 102,
        "preco": 202.87,
        "total": 20692.88,
-       "pct": 0.067738,
-       "acum": 0.713659,
+       "pct": 0.078675,
+       "acum": 0.667426,
        "classe": "A"
       },
       {
-       "n": 8,
+       "n": 7,
        "item": "Arrumadinho De Frutos",
        "qtd": 48,
        "preco": 430.91,
        "total": 20683.83,
-       "pct": 0.067708,
-       "acum": 0.781368,
+       "pct": 0.078641,
+       "acum": 0.746067,
        "classe": "A"
       },
       {
-       "n": 9,
+       "n": 8,
        "item": "Atum Ao Maracuja",
        "qtd": 123,
        "preco": 143.21,
        "total": 17615.18,
-       "pct": 0.057663,
-       "acum": 0.839031,
+       "pct": 0.066974,
+       "acum": 0.813041,
        "classe": "B"
       },
       {
-       "n": 10,
+       "n": 9,
        "item": "Burrata Ao Pesto",
        "qtd": 129,
        "preco": 127.06,
        "total": 16390.81,
-       "pct": 0.053655,
-       "acum": 0.892686,
+       "pct": 0.062318,
+       "acum": 0.875359,
        "classe": "B"
       },
       {
-       "n": 11,
+       "n": 10,
        "item": "Crudo De Atum",
        "qtd": 80,
        "preco": 136.65,
        "total": 10931.85,
-       "pct": 0.035785,
-       "acum": 0.928471,
+       "pct": 0.041563,
+       "acum": 0.916922,
        "classe": "B"
       },
       {
-       "n": 12,
+       "n": 11,
        "item": "Focaccia & Pera",
        "qtd": 100,
        "preco": 78.92,
        "total": 7891.61,
-       "pct": 0.025833,
-       "acum": 0.954305,
-       "classe": "C"
+       "pct": 0.030004,
+       "acum": 0.946927,
+       "classe": "B"
       },
       {
-       "n": 13,
+       "n": 12,
        "item": "Tabua Yo",
        "qtd": 79,
        "preco": 95.83,
        "total": 7570.46,
-       "pct": 0.024782,
-       "acum": 0.979086,
+       "pct": 0.028783,
+       "acum": 0.97571,
        "classe": "C"
       },
       {
-       "n": 14,
+       "n": 13,
        "item": "Pao - Extra",
        "qtd": 129,
        "preco": 28.67,
        "total": 3698.71,
-       "pct": 0.012108,
-       "acum": 0.991194,
+       "pct": 0.014063,
+       "acum": 0.989772,
        "classe": "C"
       },
       {
-       "n": 15,
+       "n": 14,
        "item": "Croquetes De Berinjela",
        "qtd": 20,
        "preco": 106.1,
        "total": 2122.04,
-       "pct": 0.006946,
-       "acum": 0.998141,
+       "pct": 0.008068,
+       "acum": 0.99784,
        "classe": "C"
       },
       {
-       "n": 16,
+       "n": 15,
        "item": "Anos",
        "qtd": 10,
        "preco": 56.8,
        "total": 568.0,
-       "pct": 0.001859,
+       "pct": 0.00216,
        "acum": 1.0,
        "classe": "C"
       }
@@ -4864,6 +4875,37 @@
        "qtd": 4,
        "preco": 1325.0,
        "total": 5300.0,
+       "pct": 1.0,
+       "acum": 1.0,
+       "classe": "A"
+      }
+     ]
+    },
+    "Couvert": {
+     "receita": 42466.87,
+     "itens": 1,
+     "A": {
+      "itens": 1,
+      "valor": 42466.87,
+      "pct": 1.0
+     },
+     "B": {
+      "itens": 0,
+      "valor": 0.0,
+      "pct": 0.0
+     },
+     "C": {
+      "itens": 0,
+      "valor": 0.0,
+      "pct": 0.0
+     },
+     "itens_lista": [
+      {
+       "n": 1,
+       "item": "Couvert",
+       "qtd": 1497,
+       "preco": 28.37,
+       "total": 42466.87,
        "pct": 1.0,
        "acum": 1.0,
        "classe": "A"
