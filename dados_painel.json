@@ -1,5 +1,5 @@
 {
- "gerado": "04/12/2026 às 18:43",
+ "gerado": "04/12/2026 às 19:37",
  "meses": [
   "2026-01",
   "2026-02",
@@ -87806,23 +87806,24 @@
    "comp": {
     "2026-07": {
      "grupos": {
-      "OR": 18659.780000000002,
+      "11": -1105264.5399999998,
       "12": 703926.9099999999,
+      "NEUTRO": 0.0,
       "CC": 9475.09,
-      "4": -105347.20999999999,
-      "11": -1121666.5699999998,
+      "OR": 3400.0,
       "6": -53765.62,
       "10": -508.69,
       "8": -9537.12,
       "5": -15770.310000000003,
-      "2": -1379.96,
-      "NEUTRO": -178.0
+      "4": -106667.46000000002,
+      "2": -1379.96
      },
      "contas": {
-      "OR|Outras receitas operacionais": 18659.780000000002,
+      "11|Devoluções de Compra de Ativo": 16402.030000000002,
       "12|Aportes de sócios": 1115926.91,
+      "NEUTRO|Transferência entre contas próprias - entrada": 178.0,
       "CC|Adiantamento a reembolsar - entrada": 15738.27,
-      "4|Devoluções de Compra de Material de Consumo": 1320.25,
+      "OR|Outras receitas operacionais": 3400.0,
       "CC|Adiantamento a reembolsar - saída": -6263.18,
       "11|Obras e reformas": -578061.07,
       "11|Pré-operação": -302743.84,
@@ -87862,10 +87863,11 @@
       "2|ISS retido na fonte de prestadores": -1028.15
      },
      "lanc": {
-      "OR|Outras receitas operacionais": 9,
+      "11|Devoluções de Compra de Ativo": 11,
       "12|Aportes de sócios": 12,
+      "NEUTRO|Transferência entre contas próprias - entrada": 1,
       "CC|Adiantamento a reembolsar - entrada": 1,
-      "4|Devoluções de Compra de Material de Consumo": 4,
+      "OR|Outras receitas operacionais": 1,
       "CC|Adiantamento a reembolsar - saída": 10,
       "11|Obras e reformas": 168,
       "11|Pré-operação": 112,
@@ -87911,7 +87913,7 @@
      },
      "itens": [
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "06/07/2026",
        2291.02,
        "POUSADA TOPAZIO LTDA",
@@ -88043,7 +88045,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "NEUTRO|Transferência entre contas próprias - entrada",
        "28/07/2026",
        178,
        "Cliente Consumidor / Sem Tomador",
@@ -88076,7 +88078,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "14/07/2026",
        241.98,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -88087,7 +88089,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/07/2026",
        639.27,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -88098,7 +88100,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "23/07/2026",
        4428.34,
        "Cliente Consumidor / Sem Tomador",
@@ -88109,7 +88111,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "23/07/2026",
        4428.34,
        "Cliente Consumidor / Sem Tomador",
@@ -88120,7 +88122,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "29/07/2026",
        1838.79,
        "Cliente Consumidor / Sem Tomador",
@@ -88131,7 +88133,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "29/07/2026",
        1214.04,
        "Cliente Consumidor / Sem Tomador",
@@ -88153,7 +88155,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "23/07/2026",
        71.79,
        "Cliente Consumidor / Sem Tomador",
@@ -88164,7 +88166,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "27/07/2026",
        575.78,
        "Cliente Consumidor / Sem Tomador",
@@ -88175,7 +88177,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "27/07/2026",
        178,
        "Cliente Consumidor / Sem Tomador",
@@ -88186,7 +88188,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "28/07/2026",
        494.68,
        "Cliente Consumidor / Sem Tomador",
@@ -100058,8 +100060,7 @@
     },
     "2026-02": {
      "grupos": {
-      "11": -664205.8600000005,
-      "OR": 10507.46,
+      "11": -653698.4000000003,
       "10": -6.049999999999997,
       "12": 176767.6,
       "CC": -3203.1699999999996,
@@ -100068,8 +100069,7 @@
       "8": -491.0
      },
      "contas": {
-      "11|Devoluções de Compra de Ativo": 8455.09,
-      "OR|Outras receitas operacionais": 10507.46,
+      "11|Devoluções de Compra de Ativo": 18962.55,
       "10|Rendimentos de aplicações": 21.44,
       "12|Aportes de sócios": 181500.0,
       "CC|Adiantamento a reembolsar - entrada": 515.35,
@@ -100087,8 +100087,7 @@
       "8|Tarifas bancárias": -491.0
      },
      "lanc": {
-      "11|Devoluções de Compra de Ativo": 1,
-      "OR|Outras receitas operacionais": 4,
+      "11|Devoluções de Compra de Ativo": 5,
       "10|Rendimentos de aplicações": 15,
       "12|Aportes de sócios": 6,
       "CC|Adiantamento a reembolsar - entrada": 1,
@@ -100119,7 +100118,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "02/02/2026",
        262.46,
        "EDMILSON DE LIMA JUNIOR",
@@ -100196,7 +100195,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/02/2026",
        1000,
        "POUSADA TOPAZIO LTDA",
@@ -100240,7 +100239,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "12/02/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -100339,7 +100338,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "24/02/2026",
        8245,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -102949,20 +102948,17 @@
     },
     "2026-04": {
      "grupos": {
-      "4": 1370.05,
+      "11": -832826.3299999997,
       "10": 13.3,
-      "OR": 6190.5,
       "CC": 15768.89,
       "NEUTRO": 662045.48,
       "12": 106250.0,
-      "11": -840386.8799999998,
       "2": -3269.18,
       "8": -473.75
      },
      "contas": {
-      "4|Devoluções de Compra de Material de Consumo": 1370.05,
+      "11|Devoluções de Compra de Ativo": 7560.55,
       "10|Rendimentos de aplicações": 13.3,
-      "OR|Outras receitas operacionais": 6190.5,
       "CC|Adiantamento a reembolsar - entrada": 18689.09,
       "NEUTRO|Transferência entre contas próprias - entrada": 662045.48,
       "12|Aportes de sócios": 106250.0,
@@ -102975,9 +102971,8 @@
       "8|Tarifas bancárias": -473.75
      },
      "lanc": {
-      "4|Devoluções de Compra de Material de Consumo": 3,
+      "11|Devoluções de Compra de Ativo": 7,
       "10|Rendimentos de aplicações": 17,
-      "OR|Outras receitas operacionais": 4,
       "CC|Adiantamento a reembolsar - entrada": 2,
       "NEUTRO|Transferência entre contas próprias - entrada": 2,
       "12|Aportes de sócios": 2,
@@ -102992,7 +102987,7 @@
      "familias": {},
      "itens": [
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "27/04/2026",
        714.58,
        "Cliente Consumidor / Sem Tomador",
@@ -103003,7 +102998,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "27/04/2026",
        166.41,
        "Cliente Consumidor / Sem Tomador",
@@ -103014,7 +103009,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "29/04/2026",
        489.06,
        "Cliente Consumidor / Sem Tomador",
@@ -103036,7 +103031,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "01/04/2026",
        3250,
        "ROBSON BARBOZA DA SILVA",
@@ -103113,7 +103108,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/04/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -103146,7 +103141,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/04/2026",
        1000,
        "POUSADA TOPAZIO LTDA",
@@ -103267,7 +103262,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "29/04/2026",
        940.5,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -106207,20 +106202,17 @@
     },
     "2026-06": {
      "grupos": {
-      "4": 211.58999999999997,
-      "OR": 61886.600000000006,
+      "11": -899910.3799999998,
       "10": 2.8,
       "12": 1748383.73,
       "CC": 6225.949999999999,
-      "11": -962008.5699999998,
       "5": -2858.87,
       "6": -7394.82,
       "8": -5231.47,
       "2": -2698.15
      },
      "contas": {
-      "4|Devoluções de Compra de Material de Consumo": 211.58999999999997,
-      "OR|Outras receitas operacionais": 61886.600000000006,
+      "11|Devoluções de Compra de Ativo": 62098.19000000001,
       "10|Rendimentos de aplicações": 8.11,
       "12|Aportes de sócios": 1340930.24,
       "CC|Adiantamento a reembolsar - entrada": 15645.96,
@@ -106244,8 +106236,7 @@
       "2|Simples Nacional (DAS)": -789.23
      },
      "lanc": {
-      "4|Devoluções de Compra de Material de Consumo": 2,
-      "OR|Outras receitas operacionais": 10,
+      "11|Devoluções de Compra de Ativo": 12,
       "10|Rendimentos de aplicações": 18,
       "12|Aportes de sócios": 10,
       "CC|Adiantamento a reembolsar - entrada": 1,
@@ -106271,7 +106262,7 @@
      "familias": {},
      "itens": [
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "05/06/2026",
        131.6,
        "Cliente Consumidor / Sem Tomador",
@@ -106282,7 +106273,7 @@
        "001/001"
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "05/06/2026",
        79.99,
        "Cliente Consumidor / Sem Tomador",
@@ -106293,7 +106284,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "02/06/2026",
        3318.42,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -106326,7 +106317,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "03/06/2026",
        2877.69,
        "POUSADA TOPAZIO LTDA",
@@ -106337,7 +106328,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "05/06/2026",
        463.36,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -106414,7 +106405,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/06/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -106436,7 +106427,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/06/2026",
        1000,
        "POUSADA TOPAZIO LTDA",
@@ -106458,7 +106449,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "12/06/2026",
        22400,
        "Cliente Consumidor / Sem Tomador",
@@ -106502,7 +106493,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/06/2026",
        830.04,
        "Cliente Consumidor / Sem Tomador",
@@ -106513,7 +106504,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/06/2026",
        22400,
        "Cliente Consumidor / Sem Tomador",
@@ -106557,7 +106548,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "16/06/2026",
        7300.4,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -106711,7 +106702,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "27/06/2026",
        296.69,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -112948,16 +112939,15 @@
     "2026-01": {
      "grupos": {
       "10": 147.35000000000005,
-      "OR": 4150.0,
+      "11": -516847.9599999999,
       "NEUTRO": 500000.0,
-      "11": -520997.9599999999,
       "8": -333.31,
       "2": -2180.5200000000004,
       "CC": -1569.1399999999999
      },
      "contas": {
       "10|Rendimentos de aplicações": 147.35000000000005,
-      "OR|Outras receitas operacionais": 4150.0,
+      "11|Devoluções de Compra de Ativo": 4150.0,
       "NEUTRO|Transferência entre contas próprias - entrada": 500000.0,
       "11|Pré-operação": -147052.27,
       "8|Tarifas bancárias": -333.31,
@@ -112969,7 +112959,7 @@
      },
      "lanc": {
       "10|Rendimentos de aplicações": 18,
-      "OR|Outras receitas operacionais": 4,
+      "11|Devoluções de Compra de Ativo": 4,
       "NEUTRO|Transferência entre contas próprias - entrada": 2,
       "11|Pré-operação": 58,
       "8|Tarifas bancárias": 12,
@@ -112993,7 +112983,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "05/01/2026",
        1000,
        "Cliente Consumidor / Sem Tomador",
@@ -113037,7 +113027,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "08/01/2026",
        1150,
        "Cliente Consumidor / Sem Tomador",
@@ -113081,7 +113071,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/01/2026",
        1000,
        "POUSADA TOPAZIO LTDA",
@@ -113114,7 +113104,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/01/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -115044,9 +115034,8 @@
      "grupos": {
       "12": 118500.0,
       "10": 25.790000000000003,
-      "OR": 19545.97,
+      "11": -806972.6100000001,
       "NEUTRO": 600000.0,
-      "11": -826518.58,
       "CC": -6393.7699999999995,
       "2": -1369.16,
       "8": -530.0
@@ -115054,7 +115043,7 @@
      "contas": {
       "12|Aportes de sócios": 118500.0,
       "10|Rendimentos de aplicações": 25.790000000000003,
-      "OR|Outras receitas operacionais": 19545.97,
+      "11|Devoluções de Compra de Ativo": 19545.97,
       "NEUTRO|Transferência entre contas próprias - entrada": 600000.0,
       "11|Pré-operação": -322120.35000000003,
       "11|Obras e reformas": -398168.0900000001,
@@ -115069,7 +115058,7 @@
      "lanc": {
       "12|Aportes de sócios": 4,
       "10|Rendimentos de aplicações": 22,
-      "OR|Outras receitas operacionais": 5,
+      "11|Devoluções de Compra de Ativo": 5,
       "NEUTRO|Transferência entre contas próprias - entrada": 3,
       "11|Pré-operação": 88,
       "11|Obras e reformas": 140,
@@ -115128,7 +115117,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "04/03/2026",
        1500,
        "Cliente Consumidor / Sem Tomador",
@@ -115249,7 +115238,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "12/03/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -115271,7 +115260,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "17/03/2026",
        14565.83,
        "TUPAN CONSTRUCOES LTDA",
@@ -115293,7 +115282,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "10/03/2026",
        1000,
        "POUSADA TOPAZIO LTDA",
@@ -115381,7 +115370,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "24/03/2026",
        1480.14,
        "Cliente Consumidor / Sem Tomador",
@@ -118398,18 +118387,17 @@
     },
     "2026-05": {
      "grupos": {
-      "OR": 23177.36,
+      "11": -756264.19,
       "12": 815323.12,
       "10": 9.05,
       "NEUTRO": 0.0,
       "CC": 954.97,
-      "11": -779441.5499999999,
       "6": -1277.97,
       "2": -1422.6000000000001,
       "8": -542.13
      },
      "contas": {
-      "OR|Outras receitas operacionais": 23177.36,
+      "11|Devoluções de Compra de Ativo": 23177.36,
       "12|Aportes de sócios": 815323.12,
       "10|Rendimentos de aplicações": 9.05,
       "NEUTRO|Transferência entre contas próprias - entrada": 166.41,
@@ -118427,7 +118415,7 @@
       "8|Tarifas bancárias": -542.13
      },
      "lanc": {
-      "OR|Outras receitas operacionais": 7,
+      "11|Devoluções de Compra de Ativo": 7,
       "12|Aportes de sócios": 13,
       "10|Rendimentos de aplicações": 15,
       "NEUTRO|Transferência entre contas próprias - entrada": 1,
@@ -118447,7 +118435,7 @@
      "familias": {},
      "itens": [
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "04/05/2026",
        450,
        "AUTARQUIA TERRITORIAL DISTRITO ESTADUAL DE FER",
@@ -118458,7 +118446,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "04/05/2026",
        807.14,
        "Cliente Consumidor / Sem Tomador",
@@ -118491,7 +118479,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "05/05/2026",
        18522.43,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -118557,7 +118545,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "04/05/2026",
        930,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -118656,7 +118644,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "12/05/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -118678,7 +118666,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "18/05/2026",
        467.79,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -118711,7 +118699,7 @@
        "001/001"
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/05/2026",
        1000,
        "POUSADA TOPAZIO LTDA",
@@ -122456,11 +122444,10 @@
    "caixa": {
     "2026-01": {
      "grupos": {
-      "11": -515207.43999999994,
+      "11": -511057.43999999994,
       "10": 147.35000000000005,
       "8": -333.31,
       "NEUTRO": 499999.99999999994,
-      "OR": 4150.0,
       "2": -2180.5200000000004,
       "CC": -1569.1399999999999
      },
@@ -122470,7 +122457,7 @@
       "8|Tarifas bancárias": -333.31,
       "NEUTRO|Transferência entre contas - entrada": 656987.74,
       "11|Obras e reformas": -295284.83999999997,
-      "OR|Outras receitas operacionais": 4150.0,
+      "11|Devoluções de Compra de Ativo": 4150.0,
       "11|Frete de equipamentos e obra": -16611.19,
       "11|Compra do ponto e luvas": -50000.0,
       "2|ISS retido na fonte de prestadores": -2180.5200000000004,
@@ -122484,7 +122471,7 @@
       "8|Tarifas bancárias": 12,
       "NEUTRO|Transferência entre contas - entrada": 22,
       "11|Obras e reformas": 74,
-      "OR|Outras receitas operacionais": 4,
+      "11|Devoluções de Compra de Ativo": 4,
       "11|Frete de equipamentos e obra": 5,
       "11|Compra do ponto e luvas": 1,
       "2|ISS retido na fonte de prestadores": 9,
@@ -122583,7 +122570,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "05/01/2026",
        1000,
        "Cliente Consumidor / Sem Tomador",
@@ -123089,7 +123076,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "08/01/2026",
        1150,
        "Cliente Consumidor / Sem Tomador",
@@ -123243,7 +123230,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "13/01/2026",
        1000,
        "POUSADA TOPAZIO",
@@ -123441,7 +123428,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/01/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -125061,9 +125048,8 @@
     },
     "2026-02": {
      "grupos": {
-      "OR": 10507.46,
+      "11": -614759.9200000003,
       "10": -6.049999999999997,
-      "11": -625267.3800000004,
       "8": -491.0,
       "NEUTRO": 300000.0,
       "CC": -3203.1699999999996,
@@ -125071,7 +125057,7 @@
       "12": 176767.6
      },
      "contas": {
-      "OR|Outras receitas operacionais": 10507.46,
+      "11|Devoluções de Compra de Ativo": 18962.55,
       "10|Rendimentos de aplicações": 21.44,
       "11|Pré-operação": -250565.27000000002,
       "11|Obras e reformas": -274706.93999999994,
@@ -125086,11 +125072,10 @@
       "NEUTRO|Transferência entre contas - saída": -857165.7099999998,
       "12|Aportes de sócios": 181500.0,
       "CC|Adiantamento a reembolsar - entrada": 515.35,
-      "12|Amortização de empréstimos": -4732.4,
-      "11|Devoluções de Compra de Ativo": 8455.09
+      "12|Amortização de empréstimos": -4732.4
      },
      "lanc": {
-      "OR|Outras receitas operacionais": 4,
+      "11|Devoluções de Compra de Ativo": 5,
       "10|Rendimentos de aplicações": 15,
       "11|Pré-operação": 67,
       "11|Obras e reformas": 116,
@@ -125105,13 +125090,12 @@
       "NEUTRO|Transferência entre contas - saída": 20,
       "12|Aportes de sócios": 6,
       "CC|Adiantamento a reembolsar - entrada": 1,
-      "12|Amortização de empréstimos": 1,
-      "11|Devoluções de Compra de Ativo": 1
+      "12|Amortização de empréstimos": 1
      },
      "familias": {},
      "itens": [
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "02/02/2026",
        262.46,
        "EDMILSON DE LIMA JUNIOR",
@@ -126101,7 +126085,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "10/02/2026",
        1000,
        "POUSADA TOPAZIO",
@@ -126420,7 +126404,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "12/02/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -127377,7 +127361,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "24/02/2026",
        8245,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -128305,12 +128289,11 @@
     "2026-03": {
      "grupos": {
       "12": 118500.0,
-      "11": -839225.9500000002,
+      "11": -819679.98,
       "10": 25.790000000000003,
       "8": -530.0,
       "NEUTRO": 600000.0,
       "CC": -6393.7699999999995,
-      "OR": 19545.97,
       "2": -1654.16
      },
      "contas": {
@@ -128323,7 +128306,7 @@
       "11|Frete de equipamentos e obra": -56135.14000000001,
       "11|Compra do ponto e luvas": -50000.0,
       "CC|Adiantamento a reembolsar - saída": -6393.7699999999995,
-      "OR|Outras receitas operacionais": 19545.97,
+      "11|Devoluções de Compra de Ativo": 19545.97,
       "2|ISS retido na fonte de prestadores": -1302.35,
       "2|Simples Nacional (DAS)": -351.81,
       "NEUTRO|Transferência entre contas próprias - entrada": 600000.0,
@@ -128340,7 +128323,7 @@
       "11|Frete de equipamentos e obra": 11,
       "11|Compra do ponto e luvas": 1,
       "CC|Adiantamento a reembolsar - saída": 4,
-      "OR|Outras receitas operacionais": 5,
+      "11|Devoluções de Compra de Ativo": 5,
       "2|ISS retido na fonte de prestadores": 5,
       "2|Simples Nacional (DAS)": 1,
       "NEUTRO|Transferência entre contas próprias - entrada": 3,
@@ -128922,7 +128905,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "04/03/2026",
        1500,
        "Cliente Consumidor / Sem Tomador",
@@ -129428,7 +129411,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "10/03/2026",
        1000,
        "POUSADA TOPAZIO",
@@ -129791,7 +129774,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "12/03/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -130077,7 +130060,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "17/03/2026",
        14565.83,
        "TUPAN CONSTRUCOES LTDA",
@@ -131012,7 +130995,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "24/03/2026",
        1480.14,
        "Cliente Consumidor / Sem Tomador",
@@ -132347,19 +132330,17 @@
     "2026-04": {
      "grupos": {
       "10": 13.299999999999999,
-      "11": -831803.3899999998,
-      "OR": 6190.5,
+      "11": -824242.8399999997,
       "8": -473.75,
       "NEUTRO": 662045.48,
       "CC": 15768.89,
       "2": -2984.18,
-      "12": 106250.0,
-      "4": 1370.05
+      "12": 106250.0
      },
      "contas": {
       "10|Rendimentos de aplicações": 13.299999999999999,
       "11|Pré-operação": -348355.1600000001,
-      "OR|Outras receitas operacionais": 6190.5,
+      "11|Devoluções de Compra de Ativo": 7560.55,
       "11|Obras e reformas": -410661.9799999999,
       "11|Frete de equipamentos e obra": -22786.25,
       "8|Tarifas bancárias": -473.75,
@@ -132370,13 +132351,12 @@
       "NEUTRO|Transferência entre contas próprias - entrada": 662045.48,
       "NEUTRO|Transferência entre contas - saída": -1102907.8699999999,
       "2|ISS retido na fonte de prestadores": -2984.18,
-      "12|Aportes de sócios": 106250.0,
-      "4|Devoluções de Compra de Material de Consumo": 1370.05
+      "12|Aportes de sócios": 106250.0
      },
      "lanc": {
       "10|Rendimentos de aplicações": 17,
       "11|Pré-operação": 90,
-      "OR|Outras receitas operacionais": 4,
+      "11|Devoluções de Compra de Ativo": 7,
       "11|Obras e reformas": 123,
       "11|Frete de equipamentos e obra": 9,
       "8|Tarifas bancárias": 17,
@@ -132387,8 +132367,7 @@
       "NEUTRO|Transferência entre contas próprias - entrada": 2,
       "NEUTRO|Transferência entre contas - saída": 22,
       "2|ISS retido na fonte de prestadores": 12,
-      "12|Aportes de sócios": 2,
-      "4|Devoluções de Compra de Material de Consumo": 3
+      "12|Aportes de sócios": 2
      },
      "familias": {},
      "itens": [
@@ -132415,7 +132394,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "01/04/2026",
        3250,
        "ROBSON BARBOZA DA SILVA",
@@ -133647,7 +133626,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "14/04/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -133680,7 +133659,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "14/04/2026",
        1000,
        "POUSADA TOPAZIO",
@@ -135330,7 +135309,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "29/04/2026",
        940.5,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -135979,7 +135958,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "27/04/2026",
        714.58,
        "Cliente Consumidor / Sem Tomador",
@@ -135990,7 +135969,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "27/04/2026",
        166.41,
        "Cliente Consumidor / Sem Tomador",
@@ -136001,7 +135980,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "29/04/2026",
        489.06,
        "Cliente Consumidor / Sem Tomador",
@@ -136015,9 +135994,8 @@
     },
     "2026-05": {
      "grupos": {
-      "OR": 23177.36,
+      "11": -728659.4899999999,
       "12": 815323.12,
-      "11": -751836.8499999999,
       "2": -1422.6000000000001,
       "8": -542.13,
       "NEUTRO": -1.1056044968427159e-11,
@@ -136026,7 +136004,7 @@
       "6": -81.97
      },
      "contas": {
-      "OR|Outras receitas operacionais": 23177.36,
+      "11|Devoluções de Compra de Ativo": 23177.36,
       "12|Aportes de sócios": 815323.12,
       "11|Obras e reformas": -420435.13000000006,
       "11|Pré-operação": -259878.90999999995,
@@ -136043,7 +136021,7 @@
       "6|Uniformes, EPI e exames": -81.97
      },
      "lanc": {
-      "OR|Outras receitas operacionais": 7,
+      "11|Devoluções de Compra de Ativo": 7,
       "12|Aportes de sócios": 13,
       "11|Obras e reformas": 183,
       "11|Pré-operação": 95,
@@ -136062,7 +136040,7 @@
      "familias": {},
      "itens": [
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "04/05/2026",
        450,
        "DISTRITO ESTADUAL DE FERNANDO DE NORONHA",
@@ -136073,7 +136051,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "04/05/2026",
        807.14,
        "Cliente Consumidor / Sem Tomador",
@@ -136249,7 +136227,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "04/05/2026",
        930,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -136359,7 +136337,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "05/05/2026",
        18522.43,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -137558,7 +137536,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "12/05/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -138405,7 +138383,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "18/05/2026",
        467.79,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -138504,7 +138482,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "19/05/2026",
        1000,
        "POUSADA TOPAZIO",
@@ -140564,15 +140542,13 @@
     },
     "2026-06": {
      "grupos": {
-      "11": -699863.5499999996,
+      "11": -637765.3599999999,
       "10": 2.8000000000000003,
       "8": -489.75,
       "NEUTRO": 4.656612873077393e-10,
-      "OR": 61886.600000000006,
       "CC": 3931.889999999998,
       "2": -3726.3,
-      "12": 1748383.73,
-      "4": 211.58999999999997
+      "12": 1748383.73
      },
      "contas": {
       "11|Obras e reformas": -416201.49999999994,
@@ -140580,7 +140556,7 @@
       "11|Pré-operação": -209691.27,
       "8|Tarifas bancárias": -489.75,
       "NEUTRO|Transferência entre contas - entrada": 1933543.1199999999,
-      "OR|Outras receitas operacionais": 61886.600000000006,
+      "11|Devoluções de Compra de Ativo": 62098.19,
       "CC|Conta corrente Boldró - saída": -6788.4000000000015,
       "10|IOF": -5.31,
       "CC|Adiantamento a reembolsar - saída": -4925.67,
@@ -140590,8 +140566,7 @@
       "11|Frete de equipamentos e obra": -73970.78,
       "NEUTRO|Transferência entre contas - saída": -1933543.1199999996,
       "12|Empréstimos captados": 407453.49,
-      "2|Simples Nacional (DAS)": -789.23,
-      "4|Devoluções de Compra de Material de Consumo": 211.58999999999997
+      "2|Simples Nacional (DAS)": -789.23
      },
      "lanc": {
       "11|Obras e reformas": 114,
@@ -140599,7 +140574,7 @@
       "11|Pré-operação": 71,
       "8|Tarifas bancárias": 15,
       "NEUTRO|Transferência entre contas - entrada": 24,
-      "OR|Outras receitas operacionais": 10,
+      "11|Devoluções de Compra de Ativo": 12,
       "CC|Conta corrente Boldró - saída": 9,
       "10|IOF": 1,
       "CC|Adiantamento a reembolsar - saída": 4,
@@ -140609,8 +140584,7 @@
       "11|Frete de equipamentos e obra": 9,
       "NEUTRO|Transferência entre contas - saída": 24,
       "12|Empréstimos captados": 5,
-      "2|Simples Nacional (DAS)": 1,
-      "4|Devoluções de Compra de Material de Consumo": 2
+      "2|Simples Nacional (DAS)": 1
      },
      "familias": {},
      "itens": [
@@ -140681,7 +140655,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "02/06/2026",
        3318.42,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -140868,7 +140842,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "03/06/2026",
        2877.69,
        "POUSADA TOPAZIO",
@@ -141044,7 +141018,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "05/06/2026",
        463.36,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -141539,7 +141513,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "11/06/2026",
        1000,
        "MARE NORONHA COMERCIO DE ALIMENTOS E BEBIDAS L",
@@ -141671,7 +141645,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "12/06/2026",
        1000,
        "POUSADA TOPAZIO",
@@ -141693,7 +141667,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "12/06/2026",
        22400,
        "Cliente Consumidor / Sem Tomador",
@@ -142166,7 +142140,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/06/2026",
        830.04,
        "Cliente Consumidor / Sem Tomador",
@@ -142177,7 +142151,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/06/2026",
        22400,
        "Cliente Consumidor / Sem Tomador",
@@ -142342,7 +142316,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "16/06/2026",
        7300.4,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -143805,7 +143779,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "30/06/2026",
        296.69,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -144223,7 +144197,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "05/06/2026",
        79.99,
        "Cliente Consumidor / Sem Tomador",
@@ -144234,7 +144208,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "05/06/2026",
        131.6,
        "Cliente Consumidor / Sem Tomador",
@@ -144249,16 +144223,15 @@
     "2026-07": {
      "grupos": {
       "CC": 11707.09,
-      "11": -1186605.63,
+      "11": -1170203.5999999999,
       "8": -5472.76,
       "6": -14964.609999999997,
       "5": -3441.6499999999996,
-      "NEUTRO": -177.9999999998181,
+      "NEUTRO": 1.8189894035458565e-10,
       "10": -369.68,
-      "OR": 15259.780000000002,
       "12": 703926.9099999999,
       "IR": -18.45,
-      "4": 414.3799999999999
+      "4": -905.87
      },
      "contas": {
       "CC|Adiantamento a reembolsar - saída": -4031.18,
@@ -144275,16 +144248,16 @@
       "NEUTRO|Transferência entre contas - entrada": 1826395.0700000003,
       "10|IOF": -59.53,
       "6|ISS | Permanência": -7569.789999999999,
-      "OR|Outras receitas operacionais": 15259.780000000002,
+      "11|Devoluções de Compra de Ativo": 16402.030000000002,
       "12|Aportes de sócios": 1115926.91,
       "11|Equipamentos e mobiliário": -13840.0,
       "12|Amortização de empréstimos": -412000.0,
       "NEUTRO|Transferência entre contas - saída": -1826573.0700000003,
       "10|Juros e multas": -508.69,
+      "NEUTRO|Transferência entre contas próprias - entrada": 178.0,
       "CC|Adiantamento a reembolsar - entrada": 15738.27,
       "10|Rendimentos de aplicações": 198.54,
       "IR|IRPJ": -18.45,
-      "4|Devoluções de Compra de Material de Consumo": 1320.25,
       "8|Material de escritório": -71.79,
       "5|Diversos de operação": -582.78,
       "4|Secos e mercearia": -831.89,
@@ -144305,16 +144278,16 @@
       "NEUTRO|Transferência entre contas - entrada": 44,
       "10|IOF": 2,
       "6|ISS | Permanência": 26,
-      "OR|Outras receitas operacionais": 8,
+      "11|Devoluções de Compra de Ativo": 11,
       "12|Aportes de sócios": 12,
       "11|Equipamentos e mobiliário": 3,
       "12|Amortização de empréstimos": 2,
       "NEUTRO|Transferência entre contas - saída": 45,
       "10|Juros e multas": 1,
+      "NEUTRO|Transferência entre contas próprias - entrada": 1,
       "CC|Adiantamento a reembolsar - entrada": 1,
       "10|Rendimentos de aplicações": 1,
       "IR|IRPJ": 1,
-      "4|Devoluções de Compra de Material de Consumo": 4,
       "8|Material de escritório": 1,
       "5|Diversos de operação": 2,
       "4|Secos e mercearia": 3,
@@ -145492,7 +145465,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "06/07/2026",
        2291.02,
        "POUSADA TOPAZIO",
@@ -147274,7 +147247,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "14/07/2026",
        241.98,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -148011,7 +147984,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "15/07/2026",
        639.27,
        "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
@@ -149991,7 +149964,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "23/07/2026",
        4428.34,
        "Cliente Consumidor / Sem Tomador",
@@ -150002,7 +149975,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "23/07/2026",
        4428.34,
        "Cliente Consumidor / Sem Tomador",
@@ -150695,7 +150668,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "NEUTRO|Transferência entre contas próprias - entrada",
        "28/07/2026",
        178,
        "Cliente Consumidor / Sem Tomador",
@@ -151553,7 +151526,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "30/07/2026",
        1838.79,
        "Cliente Consumidor / Sem Tomador",
@@ -151564,7 +151537,7 @@
        ""
       ],
       [
-       "OR|Outras receitas operacionais",
+       "11|Devoluções de Compra de Ativo",
        "30/07/2026",
        1214.04,
        "Cliente Consumidor / Sem Tomador",
@@ -152730,7 +152703,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "23/07/2026",
        71.79,
        "Cliente Consumidor / Sem Tomador",
@@ -152763,7 +152736,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "27/07/2026",
        575.78,
        "Cliente Consumidor / Sem Tomador",
@@ -152774,7 +152747,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "27/07/2026",
        178,
        "Cliente Consumidor / Sem Tomador",
@@ -152785,7 +152758,7 @@
        ""
       ],
       [
-       "4|Devoluções de Compra de Material de Consumo",
+       "11|Devoluções de Compra de Ativo",
        "28/07/2026",
        494.68,
        "Cliente Consumidor / Sem Tomador",
@@ -167430,8 +167403,8 @@
     "2026-07": {
      "ini": 1203366.8199999998,
      "fim": 723624.2,
-     "entradas": 1148443.75,
-     "saidas": -1628186.37,
+     "entradas": 1148265.75,
+     "saidas": -1628008.37,
      "contas": {
       "Bradesco c/c": 1,
       "Bradesco - INVEST FAC": 723573.76,
