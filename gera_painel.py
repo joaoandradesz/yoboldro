@@ -470,6 +470,7 @@ td.av{color:var(--g500);font-size:12px}
 .pdoc .capa .marca{font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;font-weight:800;
  letter-spacing:.06em;text-transform:uppercase;color:#fff;margin-top:18mm;margin-bottom:auto}
 .pdoc .capa .marca b{color:var(--orange)}
+.pdoc .capa img.marca{height:30px;width:auto;align-self:flex-start;flex:none}
 .pdoc .capa .k{font-family:'Plus Jakarta Sans',sans-serif;font-size:10px;font-weight:700;
  letter-spacing:.26em;text-transform:uppercase;color:var(--orange);margin-bottom:10px}
 .pdoc .capa h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:46px;
@@ -577,6 +578,11 @@ td.av{color:var(--g500);font-size:12px}
 }
 
 """
+
+# logo oficial da Exact (mesmo PNG do painel Amana/Topazio), capa do PDF
+import base64 as _b64
+LOGO_W = _b64.b64encode(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                          'caixa', 'logo-branca.png'), 'rb').read()).decode()
 
 JS = r"""
 var ENT=(typeof ENT0!=='undefined'?ENT0:'consol'), MES=(D.meses.filter(function(m){return (D.parciais||[]).indexOf(m)<0}).slice(-1)[0]||D.meses[D.meses.length-1]), REG='caixa';
@@ -1983,7 +1989,7 @@ function pdocBuild(){
 
  doc.insertAdjacentHTML('beforeend',
   '<section class="pg capa"><div class="capa-in">'
-  +'<div class="marca">Exact <b>BR</b></div>'
+  +'<img class="marca" src="data:image/png;base64,'+LOGO_W+'" alt="Exact BR">'
   +'<div class="k">Relatório Gerencial</div><h1>'+TIT+'</h1>'
   +'<div class="per">'+PER+'</div>'
   +(AVP?'<div class="aviso-parc" style="margin-top:10px"><b>Atenção:</b> '+AVP+'</div>':'')
@@ -2734,7 +2740,7 @@ def pagina(socios=False):
 <p class="disc">%s</p>
 </div></footer>
 
-<script>const D=%s;var SOCIOS=%s;%s</script>
+<script>const D=%s;var SOCIOS=%s;var LOGO_W='%s';%s</script>
 </body></html>""" % (
         'Sócios · ' if socios else '',
         CSS,
@@ -2749,6 +2755,7 @@ def pagina(socios=False):
         ressalva(),
         json.dumps(sem_itens(D) if socios else D, ensure_ascii=False),
         'true' if socios else 'false',
+        LOGO_W,
         JS)
 
 
