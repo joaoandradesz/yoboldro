@@ -716,8 +716,12 @@ function avisoParcial(){var ps=(D.parciais||[]).filter(function(m){return D.mese
    fica so no fluxo de caixa. A venda medida continua no cruzamento de
    faturamento, ao lado do que o Omie lancou. */
 function semDre(m){return (D.sem_dre||[]).indexOf(m||MES)>=0}
-function mesesDe(reg){return reg==='comp'
- ?D.meses.filter(function(m){return !semDre(m)}):D.meses}
+/* JANELA: o PDF abre com os meses de operacao e deixa a pre-operacao no fim
+   (Tiago, 04/12/2026). Fora do pdocBuild fica null e nada muda na tela. */
+var JANELA=null;
+function mesesDe(reg){var ms=reg==='comp'
+ ?D.meses.filter(function(m){return !semDre(m)}):D.meses;
+ return JANELA?ms.filter(function(m){return JANELA[reg].indexOf(m)>=0}):ms}
 function fatDe(ent,reg,mes){
  if(reg!=='comp')return null;
  if(ent==='consol'){
@@ -2133,7 +2137,7 @@ function pdocBuild(){
   var b,cols,ci,cont=false;
   /* 04/12/2026: com jan-out a tabela mes a mes tem 12 colunas e em meia folha os
      numeros saiam cortados ("314..."). Passou de 7 colunas, ocupa a folha inteira. */
-  var hr=tbl.tHead&&tbl.tHead.rows[0], largo=!!hr&&hr.cells.length>7;
+  var hr=tbl.tHead&&tbl.tHead.rows[0], largo=!!hr&&(hr.cells.length>7||rows.length<=30); /* tabela curta (DRE/DFC so dos meses de operacao) tambem ocupa a folha */
   var nova=function(){ b=page(tit,sub+(cont?' (continuação)':''));
    if(pre&&!cont)b.appendChild(pre); cont=true;
    var w=document.createElement('div'); w.className='pdoc2'; b.appendChild(w);
@@ -2156,8 +2160,21 @@ function pdocBuild(){
   if(a&&!cabe(b))b.removeChild(a);})();
  /* a DRE sai em UMA folha, com a nota do CMV no pe — e a pagina 3 do padrao.
     Nao quebra: encaixa() no fim reduz a folha inteira ate caber. */
+ /* 04/12/2026 (Tiago): "deixa o DRE e o DFC so os meses de operacao no inicio ...
+    os meses pre-operacionais la embaixo porque poluem". Na frente: DRE dos meses
+    fechados depois da abertura (18/08) e DFC desses meses mais o parcial. A visao
+    desde jan/26 vai para o fim do documento. */
+ var OPS={comp:mesesDe('comp').filter(function(m){return m>ABERTURA&&!parcial(m)}),
+          caixa:mesesDe('caixa').filter(function(m){return m>ABERTURA})};
+ var SPLIT=OPS.comp.length&&OPS.caixa.length<mesesDe('caixa').length;
+ var NOP=function(ms){return ms.map(function(m){return D.meses_nome[m]}).join(', ')};
+ var SUBOP=SPLIT?' · meses de operação ('+NOP(OPS.comp)+'); a pré-operação está no fim':'';
+ /* repinta sem mexer na nota da DRE: quem chama o PDF pode te-la tirado (gera_yo.sh) */
+ var _na=document.getElementById('dre-ajustes'), _nah=_na?_na.innerHTML:'';
+ var pinta=function(){pintaRelatorios(); if(_na)_na.innerHTML=_nah;};
+ if(SPLIT){JANELA=OPS; pinta();}
  tabela2(document.querySelector('#rep-dre table'),'DRE por categoria',
-        'Resultado por competência, pela data de emissão dos documentos');
+        'Resultado por competência, pela data de emissão dos documentos'+SUBOP);
  var _nota=vz('#dre-ajustes');
  if(_nota)bloco('DRE por categoria','Notas da DRE',[_nota]);
  /* o DFC do PDF sai com TODAS as saidas abertas, conta a conta. Reusa o
@@ -2168,7 +2185,7 @@ function pdocBuild(){
  ABERTO={};
  if(_fc)_fc.innerHTML=matriz('caixa');
  tabela2(document.querySelector('#rep-fc table'),'Fluxo de caixa (DFC)',
-        'Visão resumida · % sobre o total de saídas do mês'+(AVP?' · ATENÇÃO: '+AVP:''));
+        'Visão resumida · % sobre o total de saídas do mês'+(SPLIT?' · meses de operação':'')+(AVP?' · ATENÇÃO: '+AVP:''));
  BLOCOS_DFC.forEach(function(B,bi){
   if('§=+*%'.indexOf(B[0].charAt(0))>=0)return;
   ABERTO['caixa|b'+bi]=1;
@@ -2201,6 +2218,16 @@ function pdocBuild(){
  ABERTO=_as; seisNumeros();
  /* orcado x realizado por ultimo, como na Amana (Tiago, 27/11) */
  bloco('Orçado × realizado','Orçamento da diretoria (projeção de caixa, consolidado) contra o caixa realizado',[vz('#rep-orc')]);
+ /* a visao desde a pre-operacao, por ultimo (Tiago, 04/12/2026) */
+ if(SPLIT){
+  JANELA=null; pinta();
+  tabela2(document.querySelector('#rep-dre table'),'DRE desde a pré-operação',
+         'Resultado por competência, de '+D.meses_nome[mesesDe('comp')[0]]+' em diante · a casa abriu em 18/08/2026');
+  var _ab2=ABERTO; ABERTO={}; if(_fc)_fc.innerHTML=matriz('caixa');
+  tabela2(document.querySelector('#rep-fc table'),'Fluxo de caixa desde a pré-operação',
+         'Visão resumida · % sobre o total de saídas do mês'+(AVP?' · ATENÇÃO: '+AVP:''));
+  ABERTO=_ab2; pinta();
+ }
 
  /* trava: folha que passar da pagina REDUZ ate caber, nunca corta.
     O piso era .52 e o piso cortava — a folha "Quando a casa vende" passava
