@@ -22,6 +22,23 @@ for e,x in D["ents"].items():
     s=EST["ents"].get(e) or {}
     x["estimado"]=s.get("itens",[]); x["est_desp"]=s.get("despesa",[])
     x["est_rec"]=s.get("receita"); x["est_base"]=s.get("base")
+# Conta de varredura fecha em zero no banco todo dia. Se no Omie ela nao fecha, o saldo
+# da tela nao casa com documento: publica com ressalva calculada, nunca escrita a mao
+# (Joao 04/12/2026, "pode publicar com a ressalva").
+VARREDURA={"boldro":("Santander c/c","Santander ContaMax")}
+RESSALVA=[]
+for e,(cc,apl) in VARREDURA.items():
+    x=D["ents"].get(e)
+    c=next((c for c in x["contas"] if c["n"]==cc),None) if x else None
+    if c and abs(c["hoje"])>=0.01:
+        t=("<b>Ressalva:</b> a %s é conta de varredura e fecha em zero no banco, mas no Omie está em "
+           "<b>R$ %s</b> em %s. Os resgates da %s lançados não cobrem os pagamentos do período. "
+           "Sem o extrato do banco não dá para dizer se falta resgate lançado ou se algum pagamento saiu "
+           "por outra conta. O saldo acima é o do Omie, com a conta corrente negativa.")%(
+           cc,("{:,.2f}".format(c["hoje"]).replace(",","X").replace(".",",").replace("X",".").replace("-","−")),
+           c.get("ultimo") or "hoje",apl)
+        x["obs"]=(x.get("obs")+"<br><br>" if x.get("obs") else "")+t
+        RESSALVA.append("%s: %s"%(x["nome"],t))
 MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"]
 DOW=["dom","seg","ter","qua","qui","sex","sáb"]
 INTER=("BOLDRO PRAIA","YO NORONHA","POUSADA TOPAZIO","AMANA EMPREENDIMENTOS")
@@ -37,6 +54,7 @@ for e,x in D["ents"].items():
     for i in x.get("estimado") or []: cons["estimado"].append({**i,"emp":x["nome"]})
     for k in ("n","receber","pagar"): cons["atrasados"][k]=R2(cons["atrasados"][k]+x["atrasados"][k])
     for k in ("n","bruto","taxa"): cons["getnet"][k]=R2(cons["getnet"][k]+x["getnet"][k])
+if RESSALVA: cons["obs"]="<br><br>".join(RESSALVA)
 for e,x in ents.items():
     for i in x["itens"]: i["emp"]=x["nome"]
 ents["consol"]=cons
