@@ -1161,7 +1161,7 @@ function kpis(){
   ['Geração de caixa operacional',brl(gco),'entrou menos saiu na operação, pelo extrato',
    'investimento e aporte ficam fora · caixa do mês: '+brl(s.fim-s.ini)],
   pgtoCard(), contasCard(),
-  ['Dinheiro em caixa',brl(s.fim),'no banco ao fim do mês',
+  ['Dinheiro em caixa',brl(s.fim),'no banco e no fundo fixo ao fim do mês',
    (fixo&&MES>=ABERTURA)?('dá para '+(s.fim/fixo).toFixed(1).replace('.',',')+' mês de casa aberta'):''],
   turnoCard(), diaForteCard()
  ].map(card).join('')+notaEbitdaCmv();
