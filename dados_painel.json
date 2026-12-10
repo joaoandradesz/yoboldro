@@ -1,5 +1,5 @@
 {
- "gerado": "04/12/2026 às 20:45",
+ "gerado": "10/12/2026 às 12:57",
  "meses": [
   "2026-01",
   "2026-02",
@@ -481,9 +481,9 @@
     "notas": []
    },
    "2026-11": {
-    "compra": -18349.08,
+    "compra": -19398.02,
     "parcelado": -2479.65,
-    "n": 12,
+    "n": 13,
     "n_parc": 2,
     "caixa": -19115.59,
     "notas": [
@@ -517,7 +517,7 @@
      "pago": -26075.15
     },
     "2026-11": {
-     "compra": -18349.08,
+     "compra": -19398.02,
      "pago": -19115.59
     }
    }
@@ -528,8 +528,8 @@
   "valor": 0.0
  },
  "carga": {
-  "n": 3180,
-  "valor": 15610187.38,
+  "n": 3416,
+  "valor": 16246704.54,
   "dias": {
    "13/11/2026": {
     "n": 144,
@@ -548,16 +548,24 @@
     "valor": 109795.05
    },
    "25/11/2026": {
-    "n": 83,
-    "valor": 179879.5
+    "n": 82,
+    "valor": 179757.09
    },
    "27/11/2026": {
     "n": 146,
     "valor": 881286.64
    },
    "30/11/2026": {
-    "n": 16,
-    "valor": 2389.21
+    "n": 31,
+    "valor": 22277.72
+   },
+   "02/12/2026": {
+    "n": 42,
+    "valor": 288907.08
+   },
+   "03/12/2026": {
+    "n": 85,
+    "valor": 245454.41
    },
    "10/11/2026": {
     "n": 140,
@@ -569,7 +577,7 @@
    },
    "12/11/2026": {
     "n": 478,
-    "valor": 1887533.56
+    "valor": 1889456.53
    },
    "16/11/2026": {
     "n": 53,
@@ -595,31 +603,23 @@
     "n": 122,
     "valor": 801454.79
    },
-   "02/12/2026": {
-    "n": 2,
-    "valor": 24133.73
-   },
-   "03/12/2026": {
-    "n": 5,
-    "valor": 54458.9
+   "01/12/2026": {
+    "n": 84,
+    "valor": 153198.83
    },
    "04/12/2026": {
-    "n": 1662,
-    "valor": 9579364.71
-   },
-   "01/12/2026": {
-    "n": 2,
-    "valor": 12351.6
+    "n": 1682,
+    "valor": 9597576.71
    }
   },
   "fechado": {
    "2026-10": {
-    "n": 390,
-    "valor": 615835.9
+    "n": 393,
+    "valor": 628476.97
    },
    "2026-09": {
     "n": 33,
-    "valor": 42328.38
+    "valor": 42717.76
    },
    "2026-08": {
     "n": 12,
@@ -655,14 +655,14 @@
    }
   },
   "fora": {
-   "n": 1088,
-   "valor": 5322798.92
+   "n": 1321,
+   "valor": 5946285.63
   },
   "receita": {
    "2026-08": 174061.71,
-   "2026-09": 1109143.94,
-   "2026-10": 1228261.11,
-   "2026-11": 903440.39
+   "2026-09": 1109533.32,
+   "2026-10": 1227749.32,
+   "2026-11": 1109568.08
   }
  },
  "carga_corte": "09/11/2026",
@@ -9076,7 +9076,7 @@
        "31/08/2026",
        -3733.33,
        "JOAO WICTTOR MARCELINO MEDEIROS",
-       "",
+       "2",
        "",
        "",
        "04/09/2026",
@@ -11446,7 +11446,7 @@
     },
     "2026-09": {
      "grupos": {
-      "1": 1109143.9400000002,
+      "1": 1109533.3200000003,
       "NEUTRO": 1058.2300000000012,
       "OR": 340.0,
       "8": -53876.46,
@@ -11465,7 +11465,7 @@
       "FAT": 1085249.98
      },
      "contas": {
-      "1|Receita operacional (salão)": 1109143.9400000002,
+      "1|Receita operacional (salão)": 1109533.3200000003,
       "NEUTRO|Ajustes e estornos - entrada": 1058.2300000000012,
       "OR|Devolução de Pagamento Indevido / A maior": 340.0,
       "8|Sistemas": -3943.38,
@@ -19017,7 +19017,7 @@
       [
        "1|Receita operacional (salão)",
        "29/09/2026",
-       195.75,
+       440.12,
        "GETNET",
        "",
        "",
@@ -19028,7 +19028,7 @@
       [
        "1|Receita operacional (salão)",
        "30/09/2026",
-       201.93,
+       346.94,
        "GETNET",
        "",
        "",
@@ -19987,7 +19987,7 @@
        "05/09/2026",
        -3266.67,
        "JOAO WICTTOR MARCELINO MEDEIROS",
-       "SEM NF",
+       "2",
        "",
        "",
        "05/09/2026",
@@ -26238,7 +26238,7 @@
        "",
        "",
        "",
-       "29/10/2026",
+       "29/09/2026",
        ""
       ],
       [
@@ -26249,7 +26249,7 @@
        "",
        "",
        "",
-       "29/10/2026",
+       "29/09/2026",
        ""
       ],
       [
@@ -26260,7 +26260,7 @@
        "",
        "",
        "",
-       "29/10/2026",
+       "29/09/2026",
        ""
       ],
       [
@@ -26293,7 +26293,7 @@
        "",
        "",
        "",
-       "30/10/2026",
+       "29/09/2026",
        ""
       ],
       [
@@ -26304,7 +26304,7 @@
        "",
        "",
        "",
-       "30/10/2026",
+       "30/09/2026",
        ""
       ],
       [
@@ -26315,7 +26315,7 @@
        "",
        "",
        "",
-       "30/10/2026",
+       "30/09/2026",
        ""
       ],
       [
@@ -26326,7 +26326,7 @@
        "",
        "",
        "",
-       "30/10/2026",
+       "30/09/2026",
        ""
       ],
       [
@@ -26359,7 +26359,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "01/10/2026",
        ""
       ],
       [
@@ -26370,7 +26370,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "01/10/2026",
        ""
       ],
       [
@@ -26381,7 +26381,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "01/10/2026",
        ""
       ],
       [
@@ -27732,11 +27732,11 @@
     },
     "2026-10": {
      "grupos": {
-      "1": 1228261.1100000003,
-      "4": -363073.56,
+      "1": 1227749.3199999998,
+      "4": -374304.22,
       "NEUTRO": 1600.0,
       "8": -59276.549999999996,
-      "6": -219595.31,
+      "6": -219395.31,
       "5": -88078.96000000002,
       "7": -11059.8,
       "14": -47895.0,
@@ -27744,16 +27744,16 @@
       "CC": -100015.0,
       "9": -9000.0,
       "2": -51657.98000000001,
-      "3": -89601.95,
+      "3": -91524.15,
       "FAT": 1193067.36,
       "IR": -30863.89
      },
      "contas": {
-      "1|Receita operacional (salão)": 1228261.1100000003,
+      "1|Receita operacional (salão)": 1227749.3199999998,
       "4|Devoluções de Compra de Matéria Prima": 17894.86,
       "NEUTRO|Adiantamento de clientes": 1600.0,
       "8|Sistemas": -3427.9900000000002,
-      "6|Diarista (OIA)": -60803.359999999986,
+      "6|Diarista (OIA)": -60603.359999999986,
       "6|Remuneração PJ": -19366.67,
       "5|Alojamento e ajuda de custo para moradia": -52500.0,
       "6|ISS | Permanência": -4942.6,
@@ -27772,7 +27772,7 @@
       "CC|Conta corrente YO Noronha - saída": -100015.0,
       "4|Secos e mercearia": -19723.8,
       "4|Frios, laticínios e congelados": -31632.909999999996,
-      "4|Bebidas alcoólicas": -116095.95999999998,
+      "4|Bebidas alcoólicas": -127326.61999999998,
       "4|Bebidas não alcoólicas": -10391.34,
       "9|Marketing e divulgação de eventos": -1500.0,
       "4|Outros insumos e diversos": -11465.369999999999,
@@ -27793,7 +27793,7 @@
       "8|Pró-labore": -26000.0,
       "8|Ajuda de custo": -6000.0,
       "2|Cancelamentos e estornos": -1069.92,
-      "3|Taxa de cartão crédito": -11668.220000000003,
+      "3|Taxa de cartão crédito": -13590.420000000004,
       "6|Variável": -10504.0,
       "3|Comissões sobre vendas": -77933.73000000001,
       "2|COFINS": -31312.13,
@@ -27817,11 +27817,11 @@
       "IR|CSLL (provisão)": -11523.7
      },
      "lanc": {
-      "1|Receita operacional (salão)": 411,
+      "1|Receita operacional (salão)": 410,
       "4|Devoluções de Compra de Matéria Prima": 1,
       "NEUTRO|Adiantamento de clientes": 2,
       "8|Sistemas": 3,
-      "6|Diarista (OIA)": 126,
+      "6|Diarista (OIA)": 125,
       "6|Remuneração PJ": 3,
       "5|Alojamento e ajuda de custo para moradia": 14,
       "6|ISS | Permanência": 17,
@@ -27840,7 +27840,7 @@
       "CC|Conta corrente YO Noronha - saída": 2,
       "4|Secos e mercearia": 17,
       "4|Frios, laticínios e congelados": 21,
-      "4|Bebidas alcoólicas": 25,
+      "4|Bebidas alcoólicas": 28,
       "4|Bebidas não alcoólicas": 17,
       "9|Marketing e divulgação de eventos": 3,
       "4|Outros insumos e diversos": 11,
@@ -27861,7 +27861,7 @@
       "8|Pró-labore": 2,
       "8|Ajuda de custo": 3,
       "2|Cancelamentos e estornos": 2,
-      "3|Taxa de cartão crédito": 178,
+      "3|Taxa de cartão crédito": 179,
       "6|Variável": 1,
       "3|Comissões sobre vendas": 75,
       "2|COFINS": 1,
@@ -27887,7 +27887,7 @@
      "familias": {
       "cozinha": -198614.26000000013,
       "comum": -48038.86,
-      "bar": -134315.29999999996
+      "bar": -145545.95999999993
      },
      "itens": [
       [
@@ -32117,7 +32117,7 @@
       [
        "1|Receita operacional (salão)",
        "01/10/2026",
-       196.12,
+       394.67,
        "GETNET",
        "",
        "",
@@ -32128,7 +32128,7 @@
       [
        "1|Receita operacional (salão)",
        "02/10/2026",
-       165.33,
+       414.64,
        "GETNET",
        "",
        "",
@@ -32150,7 +32150,7 @@
       [
        "1|Receita operacional (salão)",
        "05/10/2026",
-       1053.29,
+       1557.38,
        "GETNET",
        "",
        "",
@@ -32403,7 +32403,7 @@
       [
        "1|Receita operacional (salão)",
        "28/10/2026",
-       699.19,
+       687.66,
        "GETNET",
        "",
        "",
@@ -32414,7 +32414,7 @@
       [
        "1|Receita operacional (salão)",
        "29/10/2026",
-       593.85,
+       11.53,
        "GETNET",
        "",
        "",
@@ -32424,24 +32424,13 @@
       ],
       [
        "1|Receita operacional (salão)",
-       "30/10/2026",
-       791.27,
+       "31/10/2026",
+       374.04,
        "GETNET",
        "",
        "",
        "",
        "30/10/2026",
-       "001/001"
-      ],
-      [
-       "1|Receita operacional (salão)",
-       "31/10/2026",
-       452.66,
-       "GETNET",
-       "",
-       "",
-       "",
-       "31/10/2026",
        "001/001"
       ],
       [
@@ -33950,17 +33939,6 @@
        "",
        "05/11/2026",
        "001/002"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "30/10/2026",
-       -200,
-       "MARIO ROBERTO DE OLIVEIRA LOPES",
-       "053.081.318-13",
-       "",
-       "",
-       "05/12/2026",
-       "002/002"
       ],
       [
        "6|Diarista (OIA)",
@@ -35917,7 +35895,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "02/10/2026",
        ""
       ],
       [
@@ -35928,7 +35906,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "02/10/2026",
        ""
       ],
       [
@@ -35939,7 +35917,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "02/10/2026",
        ""
       ],
       [
@@ -35972,7 +35950,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "05/10/2026",
        ""
       ],
       [
@@ -35983,7 +35961,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "05/10/2026",
        ""
       ],
       [
@@ -35994,7 +35972,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "05/10/2026",
        ""
       ],
       [
@@ -36005,7 +35983,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "05/10/2026",
        ""
       ],
       [
@@ -36038,7 +36016,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "05/10/2026",
        ""
       ],
       [
@@ -36049,7 +36027,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "05/10/2026",
        ""
       ],
       [
@@ -36060,7 +36038,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "05/10/2026",
        ""
       ],
       [
@@ -36071,7 +36049,7 @@
        "",
        "",
        "",
-       "03/11/2026",
+       "05/10/2026",
        ""
       ],
       [
@@ -37567,7 +37545,7 @@
        "",
        "",
        "",
-       "30/11/2026",
+       "30/10/2026",
        ""
       ],
       [
@@ -37578,7 +37556,7 @@
        "",
        "",
        "",
-       "30/11/2026",
+       "30/10/2026",
        ""
       ],
       [
@@ -37589,7 +37567,7 @@
        "",
        "",
        "",
-       "30/11/2026",
+       "30/10/2026",
        ""
       ],
       [
@@ -37600,7 +37578,7 @@
        "",
        "",
        "",
-       "30/11/2026",
+       "30/10/2026",
        ""
       ],
       [
@@ -37633,7 +37611,7 @@
        "",
        "",
        "",
-       "30/11/2026",
+       "03/11/2026",
        ""
       ],
       [
@@ -41168,6 +41146,50 @@
        "001/001"
       ],
       [
+       "4|Bebidas alcoólicas",
+       "27/10/2026",
+       -3743.56,
+       "DISTRIBUIDORA E LOGISTICA DE PERNAMBUCO IMPORT",
+       "001279476/1",
+       "",
+       "",
+       "06/12/2026",
+       "001/003"
+      ],
+      [
+       "4|Bebidas alcoólicas",
+       "27/10/2026",
+       -3743.55,
+       "DISTRIBUIDORA E LOGISTICA DE PERNAMBUCO IMPORT",
+       "001279476/2",
+       "",
+       "",
+       "13/12/2026",
+       "002/003"
+      ],
+      [
+       "4|Bebidas alcoólicas",
+       "27/10/2026",
+       -3743.55,
+       "DISTRIBUIDORA E LOGISTICA DE PERNAMBUCO IMPORT",
+       "001279476/3",
+       "",
+       "",
+       "20/12/2026",
+       "003/003"
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "31/10/2026",
+       -1922.2,
+       "GETNET",
+       "",
+       "",
+       "",
+       "03/11/2026",
+       ""
+      ],
+      [
        "FAT|Cartão de crédito à vista",
        "",
        901447.83,
@@ -41451,40 +41473,40 @@
     },
     "2026-11": {
      "grupos": {
-      "1": 903440.3900000001,
+      "1": 1109568.0799999996,
       "OR": 1046.74,
-      "NEUTRO": 42574.340000000004,
+      "NEUTRO": 47974.340000000004,
       "8": -33615.9,
-      "5": -90738.09999999999,
-      "4": -226760.51000000004,
-      "6": -163174.23999999996,
-      "11": -15780.619999999999,
+      "5": -121826.97999999998,
+      "4": -280495.84,
+      "6": -248460.87999999992,
+      "11": -16483.19,
       "14": -52421.600000000006,
       "7": -12846.519999999999,
       "9": -6000.0,
-      "3": -980.98,
-      "2": -28885.36,
+      "3": -25016.309999999998,
+      "2": -29191.23,
       "13": -13300.0
      },
      "contas": {
-      "1|Receita operacional (salão)": 903440.3900000001,
+      "1|Receita operacional (salão)": 1109568.0799999996,
       "OR|Reembolso de Despesas": 1046.74,
-      "NEUTRO|Adiantamento de clientes": 42574.340000000004,
+      "NEUTRO|Adiantamento de clientes": 47974.340000000004,
       "8|Sistemas": -4012.8900000000003,
       "5|Transporte, veículo e combustível": -7414.0,
-      "4|Proteínas (carnes e frutos do mar)": -81676.08999999997,
+      "4|Proteínas (carnes e frutos do mar)": -86138.82999999997,
       "5|Limpeza e descartáveis": -19115.59,
-      "4|Bebidas não alcoólicas": -9257.73,
-      "4|Bebidas alcoólicas": -51694.92,
-      "6|Diarista (OIA)": -60114.359999999986,
+      "4|Bebidas não alcoólicas": -14619.01,
+      "4|Bebidas alcoólicas": -65521.42,
+      "6|Diarista (OIA)": -63599.68999999999,
       "4|Outros insumos e diversos": -5948.3,
       "11|Equipamentos e mobiliário": -11850.0,
       "5|Diversos de operação": -1725.0,
       "8|Contabilidade, jurídico e consultorias": -19603.010000000002,
-      "5|Alojamento e ajuda de custo para moradia": -54200.0,
-      "4|Frete de insumos de alimentos e bebidas": -41846.86999999999,
+      "5|Alojamento e ajuda de custo para moradia": -55400.0,
+      "4|Frete de insumos de alimentos e bebidas": -53352.55999999998,
       "5|Aluguel de máquinas e equipamentos": -531.9,
-      "4|Gelo e gases": -1530.0,
+      "4|Gelo e gases": -3330.0,
       "5|Manutenção de equipamentos": -1300.0,
       "14|Artistas e couvert": -52421.600000000006,
       "6|ISS | Permanência": -9753.77,
@@ -41494,48 +41516,51 @@
       "6|Rescisões": -1740.76,
       "6|FGTS e contribuições": -30213.29,
       "7|Taxas distritais, TPU, TLL e IPTU": -1186.72,
-      "4|Hortifrúti": -20306.63,
-      "3|Taxa de cartão crédito": -980.98,
+      "4|Hortifrúti": -28809.08,
+      "3|Taxa de cartão crédito": -25016.309999999998,
       "4|Água mineral": -4811.5,
       "6|Variável": -10504.0,
       "11|Investimentos diversos": -2780.62,
       "7|Seguros": -1059.8,
       "6|Passagens aéreas da equipe": -1050.0,
-      "6|Alimentação de colaboradores": -8382.0,
+      "6|Alimentação de colaboradores": -10722.910000000002,
       "5|Energia elétrica": -2787.53,
       "2|COFINS": -28885.36,
-      "6|Remuneração PJ": -7000.0,
-      "11|Prestadores de servicos gerais": -1150.0,
-      "5|Água e esgoto": -1408.68,
+      "6|Remuneração PJ": -17883.64,
+      "11|Prestadores de servicos gerais": -1650.0,
+      "5|Água e esgoto": -3102.56,
       "8|Ajuda de custo": -2000.0,
       "8|Gestor administrativo PJ": -8000.0,
-      "5|Reposição de utensílios": -2255.4,
+      "5|Reposição de utensílios": -30450.399999999994,
       "6|Uniformes, EPI e exames": -564.9,
-      "4|Frios, laticínios e congelados": -5183.19,
+      "4|Frios, laticínios e congelados": -10341.779999999999,
       "9|Mídia paga (tráfego)": -1500.0,
-      "4|Secos e mercearia": -4505.280000000001,
+      "4|Secos e mercearia": -7623.360000000001,
       "13|Pagamento indevido / a maior": -13300.0,
-      "6|13º salário": -19651.06
+      "6|13º salário": -19651.06,
+      "11|Frete de materiais de operação": -202.57,
+      "6|Salários da operação": -68576.76000000001,
+      "2|Cancelamentos e estornos": -305.87
      },
      "lanc": {
-      "1|Receita operacional (salão)": 110,
+      "1|Receita operacional (salão)": 139,
       "OR|Reembolso de Despesas": 1,
-      "NEUTRO|Adiantamento de clientes": 53,
+      "NEUTRO|Adiantamento de clientes": 59,
       "8|Sistemas": 4,
       "5|Transporte, veículo e combustível": 6,
-      "4|Proteínas (carnes e frutos do mar)": 30,
+      "4|Proteínas (carnes e frutos do mar)": 33,
       "5|Limpeza e descartáveis": 14,
-      "4|Bebidas não alcoólicas": 13,
-      "4|Bebidas alcoólicas": 16,
-      "6|Diarista (OIA)": 68,
+      "4|Bebidas não alcoólicas": 16,
+      "4|Bebidas alcoólicas": 20,
+      "6|Diarista (OIA)": 71,
       "4|Outros insumos e diversos": 5,
       "11|Equipamentos e mobiliário": 3,
       "5|Diversos de operação": 2,
       "8|Contabilidade, jurídico e consultorias": 7,
-      "5|Alojamento e ajuda de custo para moradia": 14,
-      "4|Frete de insumos de alimentos e bebidas": 27,
+      "5|Alojamento e ajuda de custo para moradia": 15,
+      "4|Frete de insumos de alimentos e bebidas": 36,
       "5|Aluguel de máquinas e equipamentos": 1,
-      "4|Gelo e gases": 4,
+      "4|Gelo e gases": 7,
       "5|Manutenção de equipamentos": 2,
       "14|Artistas e couvert": 41,
       "6|ISS | Permanência": 29,
@@ -41545,33 +41570,36 @@
       "6|Rescisões": 1,
       "6|FGTS e contribuições": 2,
       "7|Taxas distritais, TPU, TLL e IPTU": 1,
-      "4|Hortifrúti": 14,
-      "3|Taxa de cartão crédito": 17,
+      "4|Hortifrúti": 19,
+      "3|Taxa de cartão crédito": 33,
       "4|Água mineral": 3,
       "6|Variável": 1,
       "11|Investimentos diversos": 2,
       "7|Seguros": 1,
       "6|Passagens aéreas da equipe": 1,
-      "6|Alimentação de colaboradores": 4,
+      "6|Alimentação de colaboradores": 7,
       "5|Energia elétrica": 2,
       "2|COFINS": 1,
-      "6|Remuneração PJ": 1,
-      "11|Prestadores de servicos gerais": 2,
+      "6|Remuneração PJ": 2,
+      "11|Prestadores de servicos gerais": 3,
       "5|Água e esgoto": 1,
       "8|Ajuda de custo": 1,
       "8|Gestor administrativo PJ": 1,
-      "5|Reposição de utensílios": 2,
+      "5|Reposição de utensílios": 8,
       "6|Uniformes, EPI e exames": 3,
-      "4|Frios, laticínios e congelados": 7,
+      "4|Frios, laticínios e congelados": 15,
       "9|Mídia paga (tráfego)": 1,
-      "4|Secos e mercearia": 7,
+      "4|Secos e mercearia": 9,
       "13|Pagamento indevido / a maior": 1,
-      "6|13º salário": 33
+      "6|13º salário": 33,
+      "11|Frete de materiais de operação": 1,
+      "6|Salários da operação": 32,
+      "2|Cancelamentos e estornos": 1
      },
      "familias": {
-      "cozinha": -111671.18999999994,
-      "bar": -67294.15000000001,
-      "comum": -47795.169999999984
+      "cozinha": -132913.04999999996,
+      "bar": -88281.93000000001,
+      "comum": -59300.85999999998
      },
      "itens": [
       [
@@ -43232,7 +43260,7 @@
        "",
        "",
        "",
-       "23/11/2026",
+       "24/11/2026",
        ""
       ],
       [
@@ -43276,7 +43304,7 @@
        "",
        "",
        "",
-       "23/11/2026",
+       "24/11/2026",
        ""
       ],
       [
@@ -43376,6 +43404,391 @@
        "",
        "",
        "16/11/2026",
+       "001/001"
+      ],
+      [
+       "NEUTRO|Adiantamento de clientes",
+       "26/11/2026",
+       800,
+       "LUIZA EUNICE BARBOSA GODE DE VASCONCELOS",
+       "",
+       "",
+       "",
+       "26/11/2026",
+       ""
+      ],
+      [
+       "NEUTRO|Adiantamento de clientes",
+       "26/11/2026",
+       800,
+       "LUIZ PAULO RODRIGUES ALVES",
+       "",
+       "",
+       "",
+       "26/11/2026",
+       ""
+      ],
+      [
+       "NEUTRO|Adiantamento de clientes",
+       "26/11/2026",
+       800,
+       "RODRIGO VILLARIM MARQUES DE ALMEIDA",
+       "",
+       "",
+       "",
+       "26/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "26/11/2026",
+       1023.66,
+       "GETNET",
+       "",
+       "",
+       "",
+       "26/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "24/11/2026",
+       819.84,
+       "GETNET",
+       "",
+       "",
+       "",
+       "26/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "25/11/2026",
+       1211.51,
+       "GETNET",
+       "",
+       "",
+       "",
+       "26/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "25/11/2026",
+       19742.82,
+       "GETNET",
+       "",
+       "",
+       "",
+       "26/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "25/11/2026",
+       814.24,
+       "GETNET",
+       "",
+       "",
+       "",
+       "26/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "27/11/2026",
+       1704.64,
+       "GETNET",
+       "",
+       "",
+       "",
+       "27/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "26/11/2026",
+       955.36,
+       "GETNET",
+       "",
+       "",
+       "",
+       "27/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "26/11/2026",
+       1793.08,
+       "GETNET",
+       "",
+       "",
+       "",
+       "27/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "26/11/2026",
+       21417.9,
+       "GETNET",
+       "",
+       "",
+       "",
+       "27/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "25/11/2026",
+       600.32,
+       "GETNET",
+       "",
+       "",
+       "",
+       "27/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "26/11/2026",
+       3566.5,
+       "GETNET",
+       "",
+       "",
+       "",
+       "27/11/2026",
+       ""
+      ],
+      [
+       "NEUTRO|Adiantamento de clientes",
+       "30/11/2026",
+       800,
+       "SERGIO FERRAZ AIELLO JUNIOR",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "NEUTRO|Adiantamento de clientes",
+       "30/11/2026",
+       800,
+       "MAURO TEBERGES DE CASTRO NETO",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "28/11/2026",
+       3647.32,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "29/11/2026",
+       7931.23,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "30/11/2026",
+       4065.02,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "27/11/2026",
+       240.8,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "29/11/2026",
+       528.64,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "27/11/2026",
+       2560.04,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "28/11/2026",
+       5823.08,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "29/11/2026",
+       1720.61,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "27/11/2026",
+       24301.32,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "28/11/2026",
+       33813.82,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "29/11/2026",
+       30997.15,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "27/11/2026",
+       3994.5,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "28/11/2026",
+       4092.42,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "29/11/2026",
+       3965.84,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "30/11/2026",
+       50.4,
+       "GETNET",
+       "",
+       "",
+       "",
+       "01/12/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "30/11/2026",
+       1689.44,
+       "GETNET",
+       "",
+       "",
+       "",
+       "01/12/2026",
+       ""
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "30/11/2026",
+       21812.26,
+       "GETNET",
+       "",
+       "",
+       "",
+       "01/12/2026",
+       ""
+      ],
+      [
+       "NEUTRO|Adiantamento de clientes",
+       "30/11/2026",
+       1400,
+       "ELIFIANI MONTEIRO FERREIRA NOGUEIRA",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       "001/001"
+      ],
+      [
+       "1|Receita operacional (salão)",
+       "02/11/2026",
+       1243.93,
+       "GETNET",
+       "",
+       "",
+       "",
+       "03/11/2026",
        "001/001"
       ],
       [
@@ -43526,7 +43939,7 @@
        "30/11/2026",
        -500,
        "GLAUBER ANTONIO SILVA SANTANA",
-       "81 9936-3789",
+       "112.514.384-31",
        "",
        "",
        "05/12/2026",
@@ -43535,9 +43948,9 @@
       [
        "6|Diarista (OIA)",
        "30/11/2026",
-       -300,
-       "PEDRO FRANZO XAVIER",
-       "84998563280",
+       -200,
+       "MARIO ROBERTO DE OLIVEIRA LOPES",
+       "053.081.318-13",
        "",
        "",
        "05/12/2026",
@@ -44468,50 +44881,6 @@
        ""
       ],
       [
-       "3|Taxa de cartão crédito",
-       "03/11/2026",
-       -15.96,
-       "GETNET",
-       "",
-       "",
-       "",
-       "04/12/2026",
-       ""
-      ],
-      [
-       "3|Taxa de cartão crédito",
-       "03/11/2026",
-       -0.35,
-       "GETNET",
-       "",
-       "",
-       "",
-       "04/12/2026",
-       ""
-      ],
-      [
-       "3|Taxa de cartão crédito",
-       "03/11/2026",
-       -117.99,
-       "GETNET",
-       "",
-       "",
-       "",
-       "04/12/2026",
-       ""
-      ],
-      [
-       "3|Taxa de cartão crédito",
-       "03/11/2026",
-       -151.72,
-       "GETNET",
-       "",
-       "",
-       "",
-       "04/12/2026",
-       ""
-      ],
-      [
        "6|ISS | Permanência",
        "09/11/2026",
        -243.15,
@@ -45339,7 +45708,7 @@
       [
        "6|Remuneração PJ",
        "30/11/2026",
-       -7000,
+       -7229.09,
        "JOAO WICTTOR MARCELINO MEDEIROS",
        "81992233361",
        "",
@@ -45372,7 +45741,7 @@
       [
        "5|Água e esgoto",
        "30/11/2026",
-       -1408.68,
+       -3102.56,
        "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
        "",
        "",
@@ -47655,6 +48024,1172 @@
        "",
        "",
        "02/12/2026",
+       "001/001"
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "04/11/2026",
+       -687.97,
+       "GETNET",
+       "",
+       "",
+       "",
+       "04/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "05/11/2026",
+       -2041.63,
+       "GETNET",
+       "",
+       "",
+       "",
+       "05/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "06/11/2026",
+       -604.28,
+       "GETNET",
+       "",
+       "",
+       "",
+       "06/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "09/11/2026",
+       -2769.66,
+       "GETNET",
+       "",
+       "",
+       "",
+       "09/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "10/11/2026",
+       -459.69,
+       "GETNET",
+       "",
+       "",
+       "",
+       "10/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "11/11/2026",
+       -773.52,
+       "GETNET",
+       "",
+       "",
+       "",
+       "11/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "12/11/2026",
+       -741.28,
+       "GETNET",
+       "",
+       "",
+       "",
+       "12/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "13/11/2026",
+       -1428.88,
+       "GETNET",
+       "",
+       "",
+       "",
+       "13/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "16/11/2026",
+       -3457.79,
+       "GETNET",
+       "",
+       "",
+       "",
+       "16/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "17/11/2026",
+       -588.83,
+       "GETNET",
+       "",
+       "",
+       "",
+       "17/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "18/11/2026",
+       -888.1,
+       "GETNET",
+       "",
+       "",
+       "",
+       "18/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "19/11/2026",
+       -764.13,
+       "GETNET",
+       "",
+       "",
+       "",
+       "19/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "23/11/2026",
+       -3576.55,
+       "GETNET",
+       "",
+       "",
+       "",
+       "23/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "24/11/2026",
+       -522.49,
+       "GETNET",
+       "",
+       "",
+       "",
+       "24/11/2026",
+       ""
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "25/11/2026",
+       -583.71,
+       "GETNET",
+       "",
+       "",
+       "",
+       "25/11/2026",
+       ""
+      ],
+      [
+       "4|Proteínas (carnes e frutos do mar)",
+       "25/11/2026",
+       -2135.74,
+       "EMPRESA DE PESCA BANCO SUESTE LTDA",
+       "26648539000145",
+       "",
+       "",
+       "02/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Hortifrúti",
+       "25/11/2026",
+       -244.73,
+       "68.614.475 EDMILSON DE LIMA JUNIOR",
+       "mardefrutasnoronha@g",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Hortifrúti",
+       "26/11/2026",
+       -174.02,
+       "68.614.475 EDMILSON DE LIMA JUNIOR",
+       "mardefrutasnoronha@g",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Gelo e gases",
+       "26/11/2026",
+       -600,
+       "W GELO INDUSTRIA LTDA",
+       "13804279000108",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "5|Reposição de utensílios",
+       "23/11/2026",
+       -4699.15,
+       "PILOS - CERAMICA ARTESANAL LTDA",
+       "000002281/1",
+       "",
+       "",
+       "30/11/2026",
+       "001/006"
+      ],
+      [
+       "5|Reposição de utensílios",
+       "23/11/2026",
+       -4699.17,
+       "PILOS - CERAMICA ARTESANAL LTDA",
+       "000002281/2",
+       "",
+       "",
+       "25/12/2026",
+       "002/006"
+      ],
+      [
+       "5|Reposição de utensílios",
+       "23/11/2026",
+       -4699.17,
+       "PILOS - CERAMICA ARTESANAL LTDA",
+       "000002281/3",
+       "",
+       "",
+       "25/01/2027",
+       "003/006"
+      ],
+      [
+       "5|Reposição de utensílios",
+       "23/11/2026",
+       -4699.17,
+       "PILOS - CERAMICA ARTESANAL LTDA",
+       "000002281/4",
+       "",
+       "",
+       "25/02/2027",
+       "004/006"
+      ],
+      [
+       "5|Reposição de utensílios",
+       "23/11/2026",
+       -4699.17,
+       "PILOS - CERAMICA ARTESANAL LTDA",
+       "000002281/5",
+       "",
+       "",
+       "25/03/2027",
+       "005/006"
+      ],
+      [
+       "5|Reposição de utensílios",
+       "23/11/2026",
+       -4699.17,
+       "PILOS - CERAMICA ARTESANAL LTDA",
+       "000002281/6",
+       "",
+       "",
+       "26/04/2027",
+       "006/006"
+      ],
+      [
+       "6|Alimentação de colaboradores",
+       "16/11/2026",
+       -1057.44,
+       "PRASO PLATAFORMA DE COMERCIO LTDA.",
+       "001153893/1",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Alimentação de colaboradores",
+       "16/11/2026",
+       -285.6,
+       "PRASO PLATAFORMA DE COMERCIO LTDA.",
+       "001153892/1",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frios, laticínios e congelados",
+       "22/11/2026",
+       -423.57,
+       "PRASO PLATAFORMA DE COMERCIO LTDA.",
+       "001163055/1",
+       "",
+       "",
+       "07/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Alimentação de colaboradores",
+       "22/11/2026",
+       -997.87,
+       "PRASO PLATAFORMA DE COMERCIO LTDA.",
+       "001162530/1",
+       "",
+       "",
+       "07/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frios, laticínios e congelados",
+       "17/11/2026",
+       -948,
+       "J A CALHEIROS DE MELO JUNIOR",
+       "000384437/1",
+       "",
+       "",
+       "02/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frios, laticínios e congelados",
+       "23/11/2026",
+       -474,
+       "J A CALHEIROS DE MELO JUNIOR",
+       "000384802/1",
+       "",
+       "",
+       "08/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frios, laticínios e congelados",
+       "24/11/2026",
+       -921.44,
+       "J A CALHEIROS DE MELO JUNIOR",
+       "000385008/1",
+       "",
+       "",
+       "09/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frios, laticínios e congelados",
+       "24/11/2026",
+       -474,
+       "J A CALHEIROS DE MELO JUNIOR",
+       "000385010/1",
+       "",
+       "",
+       "09/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frios, laticínios e congelados",
+       "19/11/2026",
+       -688.47,
+       "FORMAGGIO DISTRIBUICAO DE ALIMENTOS LTDA",
+       "000977447/1",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Secos e mercearia",
+       "19/11/2026",
+       -1343.04,
+       "ATACAMAX IMPORTADORA DE ALIMENTOS LTDA",
+       "000948564/1",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "5|Alojamento e ajuda de custo para moradia",
+       "27/11/2026",
+       -1200,
+       "FERNANDA RAMPONI",
+       "nandanoronhasurf@gma",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "26/11/2026",
+       -575,
+       "DIEGO NERY SILVA",
+       "diego_dyego@hotmail.",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Prestadores de servicos gerais",
+       "28/11/2026",
+       -500,
+       "54.106.249 JOSE GILMAR SILVA",
+       "54.106.249/0001-05",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Secos e mercearia",
+       "27/11/2026",
+       -1775.04,
+       "SWELL DISTRIBUIDORA ATACADISTA DE PRODUTOS ALI",
+       "000029666/1",
+       "",
+       "",
+       "12/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Bebidas alcoólicas",
+       "27/11/2026",
+       -5489,
+       "PIPA &amp; XAVIER DISTRIBUIDORA DE BEBIDAS LTD",
+       "000075313/1",
+       "",
+       "",
+       "04/12/2026",
+       "001/002"
+      ],
+      [
+       "4|Bebidas alcoólicas",
+       "27/11/2026",
+       -5489,
+       "PIPA &amp; XAVIER DISTRIBUIDORA DE BEBIDAS LTD",
+       "000075313/2",
+       "",
+       "",
+       "11/12/2026",
+       "002/002"
+      ],
+      [
+       "4|Proteínas (carnes e frutos do mar)",
+       "28/11/2026",
+       -1127,
+       "ADMILSA MARIA DA SILVA",
+       "81995160013",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Gelo e gases",
+       "30/11/2026",
+       -900,
+       "W GELO INDUSTRIA LTDA",
+       "13804279000108",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Gelo e gases",
+       "30/11/2026",
+       -300,
+       "W GELO INDUSTRIA LTDA",
+       "13804279000108",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Proteínas (carnes e frutos do mar)",
+       "24/11/2026",
+       -1200,
+       "JOSE WELITON DA SILVA",
+       "06269754410",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Bebidas alcoólicas",
+       "30/11/2026",
+       -1424.25,
+       "PIPA &amp; XAVIER DISTRIBUIDORA DE BEBIDAS LTD",
+       "000075406/1",
+       "",
+       "",
+       "07/12/2026",
+       "001/002"
+      ],
+      [
+       "4|Bebidas não alcoólicas",
+       "30/11/2026",
+       -2375,
+       "PIPA &amp; XAVIER DISTRIBUIDORA DE BEBIDAS LTD",
+       "000075406/1",
+       "",
+       "",
+       "07/12/2026",
+       "001/002"
+      ],
+      [
+       "4|Bebidas alcoólicas",
+       "30/11/2026",
+       -1424.25,
+       "PIPA &amp; XAVIER DISTRIBUIDORA DE BEBIDAS LTD",
+       "000075406/2",
+       "",
+       "",
+       "14/12/2026",
+       "002/002"
+      ],
+      [
+       "4|Bebidas não alcoólicas",
+       "30/11/2026",
+       -2375,
+       "PIPA &amp; XAVIER DISTRIBUIDORA DE BEBIDAS LTD",
+       "000075406/2",
+       "",
+       "",
+       "14/12/2026",
+       "002/002"
+      ],
+      [
+       "4|Hortifrúti",
+       "12/11/2026",
+       -938,
+       "EMPORIO MIX DE HORTALICAS FINAS LIMITADA",
+       "55752564000172",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Hortifrúti",
+       "23/11/2026",
+       -4137.5,
+       "EMPORIO MIX DE HORTALICAS FINAS LIMITADA",
+       "55752564000172",
+       "",
+       "",
+       "08/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Hortifrúti",
+       "23/11/2026",
+       -3008.2,
+       "PCA - POTIGUAR COMERCIO DE ALIMENTOS LTDA",
+       "000003288/1",
+       "",
+       "",
+       "07/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "24/11/2026",
+       -816.63,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000110990/1",
+       "",
+       "",
+       "02/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "24/11/2026",
+       -816.6,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000110991/1",
+       "",
+       "",
+       "02/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "24/11/2026",
+       -816.6,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000110992/1",
+       "",
+       "",
+       "02/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "24/11/2026",
+       -816.6,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000110993/1",
+       "",
+       "",
+       "02/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "26/11/2026",
+       -1088.01,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000111079/1",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "26/11/2026",
+       -2542,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000111084/1",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "27/11/2026",
+       -202.57,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000111089/1",
+       "",
+       "",
+       "04/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "27/11/2026",
+       -1415.53,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000111090/1",
+       "",
+       "",
+       "04/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "29/11/2026",
+       -1596.87,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000111207/1",
+       "",
+       "",
+       "07/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "29/11/2026",
+       -1596.85,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000111208/1",
+       "",
+       "",
+       "07/12/2026",
+       "001/001"
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "26/11/2026",
+       -577.26,
+       "GETNET",
+       "",
+       "",
+       "",
+       "26/11/2026",
+       "001/001"
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "27/11/2026",
+       -673.88,
+       "GETNET",
+       "",
+       "",
+       "",
+       "27/11/2026",
+       "001/001"
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "30/11/2026",
+       -2576.1,
+       "GETNET",
+       "",
+       "",
+       "",
+       "30/11/2026",
+       "001/001"
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "30/11/2026",
+       -602.35,
+       "GETNET",
+       "",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Bebidas não alcoólicas",
+       "05/11/2026",
+       -611.28,
+       "DISTRIBUIDORA E LOGISTICA DE PERNAMBUCO IMPORT",
+       "001281738/1",
+       "",
+       "",
+       "13/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frios, laticínios e congelados",
+       "26/11/2026",
+       -806.82,
+       "PRASO PLATAFORMA DE COMERCIO LTDA.",
+       "001171505/1",
+       "",
+       "",
+       "11/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frios, laticínios e congelados",
+       "19/11/2026",
+       -422.29,
+       "PRASO PLATAFORMA DE COMERCIO LTDA.",
+       "001159201/1",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "3|Taxa de cartão crédito",
+       "01/11/2026",
+       -3.25,
+       "GETNET",
+       "",
+       "",
+       "",
+       "03/11/2026",
+       "001/001"
+      ],
+      [
+       "6|Remuneração PJ",
+       "30/11/2026",
+       -10654.55,
+       "RAFAELA PATRICIA MIRANDA DE ARAUJO",
+       "",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -3821.8,
+       "ALUISIO FREITAS DE MORAIS",
+       "099.920.674-54",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2422.38,
+       "ANTONIO CARLOS CHERU",
+       "21968301197",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2033.8,
+       "ANTONIO JOSE DA SILVA JUNIOR",
+       "051.143.394-86",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -1680.5,
+       "DIEGO CARNEIRO DOS SANTOS",
+       "81981590895",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -1574.55,
+       "DIEGO CLEOVANSOSTENES VITAL DE VASCONCELOS",
+       "057.751.844-59",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2033.8,
+       "EDIVALDO IVAN DOS SANTOS",
+       "10940450470",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -1624.28,
+       "EDMILSON DE LIMA JUNIOR",
+       "06471205422",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2534.81,
+       "ELAINE SANTOS DA SILVA",
+       "111.869.674-39",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -1593.33,
+       "FLAVIA MARIA SILVA TORRES",
+       "81997311777",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -225,
+       "GABRIEL IZAIAS DA SILVA",
+       "81989802593",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2242.52,
+       "GABRIEL JOSE DA SILVA SANTOS",
+       "81995705263",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -1846.92,
+       "GABRIELLA ALVES NOVAES",
+       "81998045951",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2422.38,
+       "GLAUBER ANTONIO SILVA SANTANA",
+       "112.514.384-31",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2488.42,
+       "INACIO ADRIANO DE LIMA",
+       "092.597.824-81",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -3727.19,
+       "JOAO VICTOR OLIVEIRA NERY",
+       "07333182584",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2257.06,
+       "JOSE EDSON FRANCISCO DOS SANTOS",
+       "81 98621-3313",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -1517.63,
+       "JOSE JADSON SILVA GOMES",
+       "Gomesjadson182@gmail",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2062.66,
+       "JOSE MANOEL DOS SANTOS",
+       "711.713.024-52",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -3520.57,
+       "JOSE PAULO FERREIRA",
+       "105.377.944-50",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -2810.33,
+       "MARIO ROBERTO DE OLIVEIRA LOPES",
+       "053.081.318-13",
+       "",
+       "",
+       "05/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2302.47,
+       "MATHEUS MARQUES DOS SANTOS",
+       "82993970725",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -1154.48,
+       "MAXIMILLIAN MARINHO DE LIMA",
+       "81996623498",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2662.18,
+       "PAULO CESAR DA SILVA",
+       "78452414404",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2319.11,
+       "ROBINSON BARBOSA BORGES",
+       "81 99709-7848",
+       "",
+       "",
+       "05/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2257.06,
+       "SEBASTIAO DO CARMO MAIA FARIAS",
+       "81979160464",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2422.38,
+       "SEVERINO ALEXANDRE DA SILVA",
+       "29793993880",
+       "",
+       "",
+       "05/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2091.54,
+       "SWESLLEN SAYONARA SANTOS DE BRITO",
+       "116.618.224-01",
+       "",
+       "",
+       "05/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -3132.72,
+       "THIAGO MACHADO STORCK",
+       "48996383955",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -230.8,
+       "TIAGO DA SILVA BOTELHO",
+       "81982366121",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2182.57,
+       "VIVIANE DE SOUZA SILVA",
+       "118.316.074-76",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -3126.1,
+       "VOLHA DRAZIELI SOARES DE SOUZA",
+       "87988350451",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -2741.75,
+       "YURI COSTA BARRETO",
+       "858.334.245-85",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -200,
+       "SEBASTIAO DO CARMO MAIA FARIAS",
+       "81979160464",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "2|Cancelamentos e estornos",
+       "04/11/2026",
+       -305.87,
+       "GETNET",
+       "",
+       "",
+       "",
+       "04/11/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -324,
+       "TIAGO DA SILVA BOTELHO",
+       "",
+       "",
+       "",
+       "04/12/2026",
        "001/001"
       ],
       [
