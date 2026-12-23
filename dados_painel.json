@@ -56468,7 +56468,7 @@
       "5": -109404.16,
       "11": -21913.850000000002,
       "7": -11659.8,
-      "2": -28885.36,
+      "2": -35143.85,
       "4": -261377.63999999984,
       "CC": -245867.0,
       "9": -13500.0,
@@ -56523,7 +56523,8 @@
       "6|Passagens aéreas da equipe": -4310.68,
       "9|Agência e conteúdo": -3000.0,
       "6|13º salário": -17231.900000000005,
-      "5|Diversos de operação": -1000.0
+      "5|Diversos de operação": -1000.0,
+      "2|PIS": -6258.49
      },
      "lanc": {
       "8|Sistemas": 3,
@@ -56573,7 +56574,8 @@
       "6|Passagens aéreas da equipe": 1,
       "9|Agência e conteúdo": 1,
       "6|13º salário": 37,
-      "5|Diversos de operação": 1
+      "5|Diversos de operação": 1,
+      "2|PIS": 1
      },
      "familias": {
       "bar": -75682.47,
@@ -56728,6 +56730,17 @@
        "2|COFINS",
        "31/12/2026",
        -28885.36,
+       "MINISTERIO DA FAZENDA",
+       "SEM NF",
+       "",
+       "",
+       "23/01/2027",
+       "003/014"
+      ],
+      [
+       "2|PIS",
+       "31/12/2026",
+       -6258.49,
        "MINISTERIO DA FAZENDA",
        "SEM NF",
        "",
