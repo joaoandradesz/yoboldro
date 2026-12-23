@@ -1,7 +1,7 @@
 {
 "cartao_yo": [
 {
-"fatura": "01/10/2026",
+"fatura": "01/10/2026", "oper": {"nomes": ["GOL", "AZUL"], "total": 9769.75, "cat": "6|Passagens aéreas da equipe", "comp": "2026-09", "data": "30/09/2026"},
 "cat": "11|Investimentos diversos",
 "total": 22032.81,
 "em": [

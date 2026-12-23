@@ -63,6 +63,27 @@ for _f in _det['cartao_yo']:
             [_o[0], _o[1], round(-v, 2), '%s · compra de %s' % (n, d), 'Fatura Visa ' + _f['fatura'][:5]] + list(_o[5:])
             for d, n, v in _f['itens']]
         _b['lanc'][_f['cat']] += len(_f['itens']) - 1
+# 23/12/2026 (Karine): as passagens da fatura de 01/10 sao operacao, nao obra. Na DRE
+# vao para o mes da compra, como nas outras faturas; no caixa ficam no mes do pagamento.
+    _p = _f.get('oper')
+    for _reg, _m in _f['em'] if _p else ():
+        _b = D['ents']['yo'][_reg][_m]
+        _mv = [i for i in _b['itens'] if i[0] == _f['cat'] and i[4] == 'Fatura Visa ' + _f['fatura'][:5]
+               and i[3].split()[0] in _p['nomes']]
+        _v = round(sum(i[2] for i in _mv), 2)
+        assert abs(_v + _p['total']) < .005, ('passagens da fatura', _v)
+        _b['itens'] = [i for i in _b['itens'] if not any(i is j for j in _mv)]
+        _d = D['ents']['yo'][_reg][_p['comp']] if _reg == 'comp' else _b
+        for _i in _mv:
+            _i[0] = _p['cat']
+            if _reg == 'comp':
+                _i[1] = _p['data']
+        _d['itens'] += _mv
+        for _x, _k, _s in ((_b, _f['cat'], -1), (_d, _p['cat'], 1)):
+            _x['contas'][_k] = round(_x['contas'].get(_k, 0) + _s * _v, 2)
+            _x['lanc'][_k] = _x['lanc'].get(_k, 0) + _s * len(_mv)
+            _gk = _k.split('|')[0]
+            _x['grupos'][_gk] = round(_x['grupos'].get(_gk, 0) + _s * _v, 2)
 for _m, _dt, _v, _n, _t in _det['oia']:
     for _i in D['ents']['boldro']['comp'][_m]['itens']:
         if _i[0] == '6|Diarista (OIA)' and _i[1] == _dt and abs(_i[2] + _v) < .005 and _i[3] == _n:
@@ -89,6 +110,19 @@ for _e, _m, _v, _n, _de, _pa, _t in _det['reclass']:
             _b['lanc'][_k] = _b['lanc'].get(_k, 0) - _s
             _gk = _k.split('|')[0]
             _b['grupos'][_gk] = round(_b['grupos'].get(_gk, 0) + _s * _v, 2)
+
+# Parcela 3/3 da NF 66662 (Boldro): a nota e de 16/09 e o titulo diz 12/11. O Omie nao
+# deixa trocar a emissao de titulo preso ao recebimento da nota. So age se a base
+# lida do Omie trouxer a parcela em nov; se ja vier em set, nao faz nada.
+_o, _d = (D['ents']['boldro']['comp'][m] for m in ('2026-11', '2026-09'))
+for _i in [i for i in _o['itens'] if i[1] == '12/11/2026' and i[2] == -890.4 and i[8] == '003/003']:
+    _o['itens'].remove(_i)
+    _i[1] = '16/09/2026'
+    _d['itens'].append(_i)
+    for _b, _s in ((_o, -1), (_d, 1)):
+        _b['contas'][_i[0]] = round(_b['contas'].get(_i[0], 0) + _s * _i[2], 2)
+        _b['lanc'][_i[0]] = _b['lanc'].get(_i[0], 0) + _s
+        _b['grupos']['5'] = round(_b['grupos']['5'] + _s * _i[2], 2)
 
 # 23/12/2026 (Tiago): "reposicao de utensilios - lancar como investimento". Na DRE e
 # no caixa, sem tocar no Omie. O Joao mandou conferir compra a compra: de ago a out so
