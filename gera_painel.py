@@ -90,25 +90,40 @@ for _e, _m, _v, _n, _de, _pa, _t in _det['reclass']:
             _gk = _k.split('|')[0]
             _b['grupos'][_gk] = round(_b['grupos'].get(_gk, 0) + _s * _v, 2)
 
-# 23/12/2026 (Tiago): "reposicao de utensilios - lancar como investimento". A conta
-# inteira, na DRE e no caixa, sem tocar no Omie.
-# ponytail: vale de nov/26 em diante; ago a out estao fechados e so entram por ordem
-# do Joao — basta recuar UTENS_DESDE.
-UTENS_DESDE = '2026-11'
+# 23/12/2026 (Tiago): "reposicao de utensilios - lancar como investimento". Na DRE e
+# no caixa, sem tocar no Omie. O Joao mandou conferir compra a compra: de ago a out so
+# vai o que a nota ou a observacao mostra ser louca, cozinha ou mesa.
+# ponytail: excecoes por data e valor; se crescer, virar lista no detalhe_lancamentos.json.
+UTENS_DESDE = '2026-08'
+UTENS_CUSTO = {('28/08/2026', -180), ('11/08/2026', -250), ('24/08/2026', -1460.27),
+               ('26/08/2026', -180)}   # cadeados, sem descricao, sem nota, vasos
+UTENS_PARTE = {'000066934/': -394.5}   # 10 contentores de 60 L: 789,00 em 2 parcelas
+_de, _pa = '5|Reposição de utensílios', '11|Reposição de utensílios'
 for _e in D['ents'].values():
     for _reg in ('comp', 'caixa'):
         for _m, _b in (_e.get(_reg) or {}).items():
-            _de, _pa = '5|Reposição de utensílios', '11|Reposição de utensílios'
             if _m < UTENS_DESDE or _de not in _b['contas']:
                 continue
-            _v = _b['contas'].pop(_de)
-            _b['contas'][_pa] = _v
-            _b['lanc'][_pa] = _b['lanc'].pop(_de)
+            _novos = []
+            for _i in _b['itens']:
+                if _i[0] == _de and (_i[1], _i[2]) not in UTENS_CUSTO:
+                    _fica = next((v for k, v in UTENS_PARTE.items() if _i[4].startswith(k)), 0)
+                    if _fica:
+                        _novos.append(_i[:2] + [_fica] + _i[3:])
+                        _i[2] = round(_i[2] - _fica, 2)
+                    _i[0] = _pa
+                _novos.append(_i)
+            _b['itens'] = _novos
+            _tot = _b['contas'][_de]
+            for _k in (_de, _pa):
+                _v = [i[2] for i in _novos if i[0] == _k]
+                _b['contas'][_k], _b['lanc'][_k] = round(sum(_v), 2), len(_v)
+                if not _v:
+                    del _b['contas'][_k], _b['lanc'][_k]
+            _v = _b['contas'].get(_pa, 0)
+            assert abs(_b['contas'].get(_de, 0) + _v - _tot) < .005, ('utensilios', _m)
             _b['grupos']['5'] = round(_b['grupos']['5'] - _v, 2)
             _b['grupos']['11'] = round(_b['grupos'].get('11', 0) + _v, 2)
-            for _i in _b['itens']:
-                if _i[0] == _de:
-                    _i[0] = _pa
 
 CSS = r"""
 :root{--navy:#0D0F1A;--navy2:#141726;--navy3:#1C2032;--line:#262B40;--orange:#F97316;
