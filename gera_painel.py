@@ -121,7 +121,7 @@ body{font-family:'Inter',sans-serif;background:var(--offwhite);color:var(--ink);
  .kpis{grid-template-columns:repeat(5,1fr)}
  .sec-head h2{max-width:none}
 }
-@media(min-width:1100px) and (max-width:1320px){.nav .wrap{gap:10px}.nav-links a{padding:8px 6px;font-size:11.5px}}
+@media(min-width:1100px) and (max-width:1480px){.nav .wrap{gap:10px}.nav-links a{padding:8px 6px;font-size:11.5px}}
 .kpi{background:var(--card);border:1px solid var(--g200);border-radius:14px;padding:16px 17px 14px;
  box-shadow:var(--shadow)}
 .kpi .t{font-family:'Plus Jakarta Sans',sans-serif;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:#6B7280}
@@ -136,6 +136,13 @@ section{padding:52px 0}
 .sec-head h2{font-family:'Plus Jakarta Sans';font-weight:700;font-size:30.7px;letter-spacing:-.02em;line-height:1.12}
 .sec-head .lede{font-family:'Fraunces',Georgia,serif;color:var(--ink2);font-size:16px;line-height:1.55;max-width:800px;margin-top:9px}
 .rsm-wrap{overflow-x:auto}
+.mudg{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:26px}
+.mudg>div{min-width:0}
+.mud td{vertical-align:top}
+.mud td.l{white-space:normal;min-width:190px}
+.mud .mq{display:block;font-size:11.5px;color:var(--g500);line-height:1.45;margin-top:2px}
+@media(max-width:1080px){.mudg{grid-template-columns:1fr}}
+@media(max-width:720px){.mud th:nth-child(2),.mud td:nth-child(2){display:none}.mud td.l{min-width:0}}
 table.rsm,table.xtbl{width:100%;border-collapse:collapse;font-size:13px;background:#fff;
  border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
 .rsm th,.xtbl th{background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans';font-size:11px;
@@ -851,6 +858,10 @@ function semHora(){
   : 'ainda não há relatório com data e hora';}
 function tkCard(){var V=vd();
  if(!vdTemDia())return ['Ticket médio por conta',emC(ENT==='yo'?'a YO não fatura: a venda está no CNPJ da Boldró':semHora()),'',''];
+ /* nov/26: o 3LM veio sem numero de contas; o ticket sai do pagamento na maquininha */
+ if(V.ticket==null)return ['Ticket médio por pagamento',brl(V.ticket_pagamento),
+  V.pagamentos.toLocaleString('pt-BR')+' pagamentos em cartão e PIX',
+  'por pagamento na maquininha, não por conta: mesa que divide a conta gera mais de um. Não se compara ao ticket por conta de set e out'];
  return ['Ticket médio por conta',brl(V.ticket),V.contas.toLocaleString('pt-BR')+' contas no mês',
          'fonte: relatório do 3LM · por comanda, não por mesa']}
 function turnoCard(){var V=vd();
@@ -860,7 +871,7 @@ function turnoCard(){var V=vd();
     relatorio de horario nao traz a taxa de servico e nao traz 30/09. Mostrar
     "67,8% do mes" seria falso — sobre o mes o almoco e 59,6%. */
  var somaT=t.dia.valor+t.final.valor+((t.antes||{}).valor||0);
- return ['Consumo no almoço',(100*t.dia.valor/somaT).toFixed(1).replace('.',',')+'%',
+ return [V.hora_pagamento?'Pago das 11h às 16h':'Consumo no almoço',(100*t.dia.valor/somaT).toFixed(1).replace('.',',')+'%',
          brl(t.dia.valor)+' das 11h às 16h, sobre '+brl(somaT)+' com hora registrada',
          'fim de dia: '+(100*t.final.valor/somaT).toFixed(1).replace('.',',')+'% · '+brl(t.final.valor)+
          (V.nota_hora?' — '+V.nota_hora:' — a base do relatório de horário é '+pc(somaT,V.recebido)+' do mês: não traz a taxa de serviço nem o dia 30/09')]}
@@ -921,26 +932,32 @@ function vendasBloco(){
   return '<td class="num">'+brl(v)+'<span class="pq">'+
    (base?(100*v/base).toFixed(0).replace('.',',')+'%':'–')+'</span></td>';
  }
+ var TC=V.dias.some(function(d){return d.contas!=null||d.ticket!=null});
  h+='<h4 class="subt">Dia a dia · '+D.meses_nome[V.mes]+'</h4>'+
-    '<table class="xtbl"><thead><tr><th class="l">Data</th><th class="l">Dia</th><th>Contas</th>'+
-    '<th>Venda</th><th>Ticket</th><th>Almoço</th><th>Fim de dia</th>'+
+    '<table class="xtbl"><thead><tr><th class="l">Data</th><th class="l">Dia</th>'+(TC?'<th>Contas</th>':'')+
+    '<th>Venda</th>'+(TC?'<th>Ticket</th>':'')+'<th>'+(V.hora_pagamento?'Pago 11h às 16h':'Almoço')+'</th><th>'+
+    (V.hora_pagamento?'Pago após 16h':'Fim de dia')+'</th>'+
     '</tr></thead><tbody>';
  var sd=0,sf=0,sa=0;
  V.dias.forEach(function(d){
   var x=hr[d.data]||{}, bs=(x.dia||0)+(x.final||0)+(x.antes||0);
   sd+=x.dia||0; sf+=x.final||0; sa+=x.antes||0;
   h+='<tr><td class="l">'+d.data+'</td><td class="l">'+(NOM[d.sem]||d.sem)+'</td>'+
-     '<td class="num">'+(d.contas==null?'–':d.contas)+'</td><td class="num">'+brl(d.valor)+'</td>'+
-     '<td class="num">'+(d.ticket==null?'–':brl(d.ticket))+'</td>'+
+     (TC?'<td class="num">'+(d.contas==null?'–':d.contas)+'</td>':'')+'<td class="num">'+brl(d.valor)+'</td>'+
+     (TC?'<td class="num">'+(d.ticket==null?'–':brl(d.ticket))+'</td>':'')+
      turno(x.dia,bs)+turno(x.final,bs)+'</tr>';
  });
  var tc=V.dias.reduce(function(a,d){return a+(d.contas||0)},0)||V.contas||0,
      tv=V.dias.reduce(function(a,d){return a+d.valor},0);
  var sb=sd+sf+sa;
- h+='<tr class="dfcs"><td class="l">Total do mês</td><td class="l"></td><td class="num">'+tc+'</td>'+
-    '<td class="num">'+brl(tv)+'</td><td class="num">'+brl(tv/tc)+'</td>'+
+ h+='<tr class="dfcs"><td class="l">Total do mês</td><td class="l"></td>'+(TC?'<td class="num">'+tc+'</td>':'')+
+    '<td class="num">'+brl(tv)+'</td>'+(TC?'<td class="num">'+brl(tv/tc)+'</td>':'')+
     turno(sd,sb)+turno(sf,sb)+'</tr></tbody></table>'+
-    (vdTemTurno()?'<p class="repnote" style="margin-top:8px">No mês, <b>'+
+    (V.hora_pagamento?'<p class="repnote" style="margin-top:8px"><b>Fonte:</b> '+V.fonte+' A soma dos dias dá '+
+     brl(V.medido_dia)+', '+brl(Math.abs(V.medido_dia-V.recebido))+(V.medido_dia>V.recebido?' acima':' abaixo')+
+     ' da receita bruta do 3LM ('+brl(V.recebido)+'), que é a que vale na DRE. As duas últimas colunas são só cartão e PIX ('+
+     brl(sb)+'), porque o dinheiro não tem hora: '+V.nota_hora+'.</p>'
+    :vdTemTurno()?'<p class="repnote" style="margin-top:8px">No mês, <b>'+
     (sb?(100*sd/sb).toFixed(1).replace('.',',')+'%':'–')+' da venda com hora registrada é almoço</b> ('+
     brl(sd)+') e <b>'+(sb?(100*sf/sb).toFixed(1).replace('.',',')+'%':'–')+' é fim de dia</b> ('+
     brl(sf)+'). O resto, '+(sb?(100*sa/sb).toFixed(1).replace('.',',')+'%':'–')+' ('+brl(sa)+
@@ -952,7 +969,7 @@ function vendasBloco(){
      ' em '+(V.contas||0).toLocaleString('pt-BR')+' contas) vem do Itens Vendidos '+
      'Analítico. Turno e horário dependem da hora de cada conta, que só o Analítico '+
      'em CSV entrega.</p>');
- h+='<p class="repnote"><b>Ticket individual e por mesa continuam em construção:</b> '+
+ if(TC)h+='<p class="repnote"><b>Ticket individual e por mesa continuam em construção:</b> '+
     'o 3LM exporta a comanda, mas não o número de pessoas nem a mesa física. '+
     'Com essas duas colunas na exportação os dois indicadores entram. '+
     'Fonte: relatório de vendas do 3LM/Gourmet.</p>';
@@ -979,17 +996,22 @@ function montaMix(V){
      '<td class="av">'+(100*x.A.pct).toFixed(1).replace('.',',')+'%</td>'+
      '<td class="num">'+brl(x.B.valor)+'</td><td class="num">'+brl(x.C.valor)+'</td></tr>';
  });
- hm+='<tr class="dfcs"><td class="l">Venda de cardápio</td><td class="num">'+brl(tr)+'</td>'+
-    '<td class="av"><b>100,0%</b></td>'+
-    '<td class="av"></td><td class="num"></td><td class="av"></td><td class="num"></td><td class="num"></td></tr>';
+ var VZ='<td class="av"></td><td class="num"></td><td class="av"></td><td class="num"></td><td class="num"></td></tr>';
+ hm+='<tr class="dfcs"><td class="l">'+(V.abc_desconto?'Venda a preço de tabela':'Venda de cardápio')+'</td><td class="num">'+brl(tr)+'</td>'+
+    '<td class="av"><b>100,0%</b></td>'+VZ;
+ if(V.abc_desconto)hm+='<tr><td class="l">(−) Desconto dado no salão</td><td class="num">'+brl(-V.abc_desconto)+'</td><td class="av"></td>'+VZ+
+    '<tr class="dfcs"><td class="l">Venda de cardápio</td><td class="num">'+brl(V.produtos)+'</td><td class="av"></td>'+VZ;
  hm+='</tbody></table>';
  hm+='<p class="repnote"><b>A coluna "% da venda" é a fatia de cada tipo na venda de '+
     'cardápio</b> — é o mix do menu. A curva ABC de cada categoria, essa sim, é calculada '+
     'sobre a receita daquela categoria: classe A vai até 80% do faturamento do grupo, B de 80% '+
     'a 95%, C os 5% finais. Clique na categoria para abrir os itens. '+
-    '<b>Sai da mesma extração do 3LM que alimenta a DRE</b>, por isso o total desta curva '+
+    (V.abc_desconto?'<b>Neste mês a curva veio do 3LM a preço de tabela</b>, item a item, e o desconto só existe no total: '+
+    'por isso ele entra numa linha só, e a venda de cardápio ('+brl(V.produtos)+') é a venda bruta do mês menos a taxa de serviço. '+
+    'Nos outros meses cada item já vem com o desconto. A'
+    :'<b>Sai da mesma extração do 3LM que alimenta a DRE</b>, por isso o total desta curva '+
     'é exatamente a <b>venda de cardápio</b> da composição ('+brl(tr)+') — a venda bruta '+
-    'do mês menos a taxa de serviço. A classificação por tipo não existe no 3LM: vem do '+
+    'do mês menos a taxa de serviço. A')+' classificação por tipo não existe no 3LM: vem do '+
     'relatório da diretoria item a item, do prefixo da própria carta nas bebidas, e de '+
     'decisão da diretoria nos oito itens restantes.</p>';
  hm+=pgtoTabela()+horarioTabela();
@@ -997,7 +1019,7 @@ function montaMix(V){
 }
 
 /* 01/12/2026: nome de conta que veio do Omie sem acento, so na exibicao (a chave nao muda) */
-var ACENTO={'Prestadores de servicos gerais':'Prestadores de serviços gerais','Emprestimo concedido - saida':'Empréstimo concedido - saída'};
+var ACENTO={'Salario csc':'Salário CSC','Prestadores de servicos gerais':'Prestadores de serviços gerais','Emprestimo concedido - saida':'Empréstimo concedido - saída'};
 function nomeCat(s){return ACENTO[s]||s}
 
 /* forma de pagamento: a mesma abertura que abre no clique da receita bruta */
@@ -1021,8 +1043,9 @@ function pgtoTabela(){
 /* faturamento por horario: o 3LM separa antes do almoco, almoco e fim de dia */
 function horarioTabela(){
  var V=vd(); if(!vdTemTurno())return '';
- var t=V.turno, L=[['Início do dia',(t.antes||{}).valor||0],['Almoço (11h às 16h)',t.dia.valor],
-  ['Fim de dia',t.final.valor]], tot=0;
+ var t=V.turno, HP=V.hora_pagamento, L=[[HP?'Pago antes das 11h':'Início do dia',(t.antes||{}).valor||0],
+  [HP?'Pago das 11h às 16h':'Almoço (11h às 16h)',t.dia.valor],
+  [HP?'Pago depois das 16h':'Fim de dia',t.final.valor]], tot=0;
  L.forEach(function(x){tot+=x[1]});
  var h='<h4 class="subt">Faturamento por horário · '+D.meses_nome[V.mes]+'</h4>'+
   '<table class="xtbl"><thead><tr><th class="l">Horário</th><th>Valor</th>'+
@@ -1087,6 +1110,8 @@ function pgtoCard(){
 function contasCard(){
  var V=vd();
  if(!V)return ['Contas no mês',emC(ENT==='yo'?'a YO não fatura':'só há relatório de vendas de set/26'),'',''];
+ if(V.contas==null)return ['Contas com taxa de serviço',V.contas_servico.toLocaleString('pt-BR'),
+  'lançamentos da taxa de serviço no 3LM no mês','conta sem taxa de serviço não entra nesta contagem'];
  var pr=(D.prereserva||{})[MES];
  return ['Contas no mês',V.contas.toLocaleString('pt-BR'),
   pr===undefined?'pré-reserva: aguardando a gerência operacional'
@@ -1127,7 +1152,9 @@ function kpis(){
    ['Receita no mês',brl(rec),'reembolso e outras receitas','não é venda de salão'],
    ['Dinheiro em caixa',brl(s.fim),parcial()&&s.fim<0?'saldo do Omie, não do banco: faltam lançamentos do mês':'conta corrente mais aplicação',
     cus&&s.fim>=0?('dá para '+(s.fim/-cus).toFixed(1).replace('.',',')+' mês de estrutura'):''],
-   ['Share por turno',emC('a YO não fatura: a venda está no CNPJ da Boldró'),'','']
+   semDre(MES)?['Resultado do mês',emC('o custo do mês ainda está entrando no Omie'),'','']
+    :['Resultado do mês',brl(soma(ENT,'comp',MES,GR_RES)),'pela DRE, sem investimento nem aporte',
+      parcial(MES)?'mês parcial, ainda há lançamento a entrar':'a casa ainda não fatura neste CNPJ']
   ].map(card).join('');
  }
  var k=cozinha(MES), A=acumCozinha(), dias=(D.dias||{})[MES]||30;
@@ -1145,7 +1172,9 @@ function kpis(){
  /* geracao de caixa OPERACIONAL: a mesma linha do DFC, sem investimento,
     financiamento nem transferencia. E caixa, entao sai do regime 'caixa'. */
  var gco=soma(ENT,'caixa',MES,GRUPOS_OP);
- var custoEmCarga=parcial(MES);
+ /* 23/12/2026: novembro tem DRE com ressalva; a margem aparece marcada como parcial.
+    So o mes sem DRE (custo em carga) segue sem margem. */
+ var custoEmCarga=semDre(MES);
  return [
   semVenda?['Vendas brutas',emC('a venda do 3LM não entra na DRE enquanto o custo do mês estiver em carga — ela está na abertura da venda'),'','']
          :['Vendas brutas',brl(bruta),'o que a casa vendeu em '+D.meses_nome[MES],
@@ -1157,7 +1186,8 @@ function kpis(){
   (semVenda||custoEmCarga)
     ?['Margem EBITDA',emC(semVenda?'depende da venda do mês'
         :'a venda do mês já está medida, mas o custo ainda está em carga: margem aqui seria elogio falso'),'','']
-    :['Margem EBITDA',pc(ebitda,bruta),brl(ebitda)+' no mês','sobre a venda bruta'],
+    :['Margem EBITDA',pc(ebitda,bruta),brl(ebitda)+' no mês','sobre a venda bruta'+
+      (parcial(MES)?' · mês parcial, ainda há lançamento a entrar':'')],
   ['Geração de caixa operacional',brl(gco),'entrou menos saiu na operação, pelo extrato',
    'investimento e aporte ficam fora · caixa do mês: '+brl(s.fim-s.ini)],
   pgtoCard(), contasCard(),
@@ -1185,6 +1215,81 @@ function notaEbitdaCmv(){
   nomes[0]+' a '+nomes[nomes.length-1]+' seria <b>'+brl(eb-tot)+'</b>, e não '+brl(eb)+'.</p></div>';
 }
 
+/* ---- o que mudou no mes (23/12/2026, Joao: "ter uma nocao melhor do que aconteceu no mes
+   pra ocasionar o resultado"). Tudo sai da propria DRE e dos lancamentos: conta contra conta com
+   o mes anterior. Nome de fornecedor so onde a conta nao e de pessoa (folha, diaria, comissao,
+   cache, pro-labore e moradia mostram quantidade de lancamentos). */
+var GR_RES=['FAT','2','4','3','5','6','7','8','9','14','10','IR'], GR_EB=GR_RES.slice(0,10);
+var ROT_GR={FAT:'Receita bruta','2':'Deduções','4':'CMV','3':'Despesas variáveis de venda','5':'Custos de operação','6':'Pessoal operacional',
+ '7':'Ocupação','8':'Administrativas','9':'Marketing','14':'Entretenimento','10':'Resultado financeiro',IR:'IRPJ e CSLL'};
+var PESSOA=/sal[aá]rio|labore|f[ée]rias|13|diarista|extras|freelanc|comiss|moradia|rescis|gratifica|pessoal|art[ií]stas?|couvert|aux[ií]lio|consult|bolsa|est[aá]gi|gestor/i;
+function sgn(v){return (v>0?'+':'')+brl(v)}
+function porNome(b,k){var o={};(b.itens||[]).forEach(function(i){if(i[0]!==k)return;
+  var n=(i[3]||'sem nome').trim().toUpperCase();o[n]=(o[n]||0)+i[2]});return o}
+function titulo(n){return n.toLowerCase().replace(/(^|[\s.\/&-])([a-zà-ú])/g,function(_,a,b){return a+b.toUpperCase()})
+  .replace(/( (Ltda|Lt|Me|Epp|S\.?a|Eireli)\.?)+$/i,'').replace(/ (De|Da|Do|Dos|Das|E) /g,function(x){return x.toLowerCase()})}
+function mudou(){
+ var el=document.getElementById('mudou'), sec=document.getElementById('mudou-sec'); if(!el)return;
+ var MS=mesesDe('comp'), ix=MS.indexOf(MES), ant=MS[ix-1], nm=D.meses_nome;
+ var tit=document.getElementById('mudou-t');
+ if(ix<1||!temDado(ENT)){
+  tit.innerHTML='O que mudou <span class="light">no mês</span>';
+  el.innerHTML='<div class="vazio"><h4>'+(semDre(MES)?nm[MES]+' ainda não tem DRE':'Sem mês anterior para comparar')+'</h4><p>'+
+   (semDre(MES)?'O custo do mês ainda está entrando no Omie. Escolha um mês fechado nas pílulas.':'A comparação é sempre com o mês imediatamente anterior.')+'</p></div>';
+  return;
+ }
+ tit.innerHTML='De '+nm[ant]+' para '+nm[MES]+': <span class="light">o que fez o resultado mudar</span>';
+ var a=bloco(ENT,'comp',ant), b=bloco(ENT,'comp',MES), L=[];
+ var S=function(m,g){return soma(ENT,'comp',m,g)};
+ var va=S(ant,['FAT']), vb=S(MES,['FAT']), da=(D.dias||{})[ant], db=(D.dias||{})[MES];
+ if(Math.abs(vb-va)>=1){
+  var q=ENT!=='yo'&&da&&db&&va?'venda por dia: '+brl(va/da)+' em '+da+' dias → '+brl(vb/db)+' em '+db+' dias':'';
+  L.push({n:'Receita bruta',g:'FAT',a:va,b:vb,d:vb-va,q:q});
+ }
+ var ks={};[a,b].forEach(function(x){Object.keys(x.contas).forEach(function(k){
+  var g=k.split('|')[0]; if(g!=='FAT'&&GR_RES.indexOf(g)>=0)ks[k]=1})});
+ Object.keys(ks).forEach(function(k){
+  var x=a.contas[k]||0, y=b.contas[k]||0, d=y-x; if(Math.abs(d)<1)return;
+  var nome=k.split('|')[1], g=k.split('|')[0], q='', na=(a.lanc[k]||0), nb=(b.lanc[k]||0);
+  if(!nb)q='sem lançamento em '+nm[MES];
+  else if(!SOCIOS&&g!=='6'&&!PESSOA.test(nome)){
+   var pa=porNome(a,k), pb=porNome(b,k), t={};
+   Object.keys(pa).concat(Object.keys(pb)).forEach(function(n){t[n]=(pb[n]||0)-(pa[n]||0)});
+   q=Object.keys(t).filter(function(n){return t[n]*d>0&&Math.abs(t[n])>=Math.abs(d)*0.15})
+     .sort(function(m,n){return Math.abs(t[n])-Math.abs(t[m])}).slice(0,3)
+     .map(function(n){return titulo(n)+' '+sgn(t[n])}).join(' · ');
+  }
+  if(!q)q=na+' lançamento'+(na===1?'':'s')+' → '+nb;
+  L.push({n:nomeCat(nome),g:g,k:k,a:x,b:y,d:d,q:q});
+ });
+ function lista(t,f,cls){
+  var X=L.filter(f).sort(function(m,n){return Math.abs(n.d)-Math.abs(m.d)}), T=X.slice(0,8), r=0,tt=0;
+  X.forEach(function(x,i){tt+=x.d;if(i>=8)r+=x.d});
+  var h='<div><h4 class="subt">'+t+'</h4><div class="rsm-wrap"><table class="xtbl mud"><thead><tr><th class="l">Conta</th><th>'+nm[ant]+
+   '</th><th>'+nm[MES]+'</th><th>Efeito</th></tr></thead><tbody>';
+  T.forEach(function(x){
+   var c=(x.k&&!SOCIOS&&b.lanc[x.k])?' class="num clic" onclick="abreCaixa(event,\''+x.k.replace(/'/g,"\\'")+'\',\''+MES+'\',\'comp\')"':' class="num"';
+   h+='<tr><td class="l"><b>'+x.n+'</b><span class="mq">'+(x.g==='FAT'?'':ROT_GR[x.g]+' · ')+x.q+'</span></td><td class="num">'+brl(x.a)+'</td><td'+c+'>'+brl(x.b)+
+      '</td><td class="num '+cls+'"><b>'+sgn(x.d)+'</b></td></tr>'});
+  if(X.length>8)h+='<tr><td class="l">Outras '+(X.length-8)+' contas</td><td></td><td></td><td class="num '+cls+'">'+sgn(r)+'</td></tr>';
+  return h+'<tr class="dfcs"><td class="l">Soma</td><td></td><td></td><td class="num"><b>'+sgn(tt)+'</b></td></tr></tbody></table></div></div>';
+ }
+ var ea=S(ant,GR_EB), eb=S(MES,GR_EB), ra=S(ant,GR_RES), rb=S(MES,GR_RES);
+ var h='<div class="mudg">'+lista('O que mais pesou contra',function(x){return x.d<0},'neg')+lista('O que mais ajudou',function(x){return x.d>0},'pos')+'</div>';
+ h+='<h4 class="subt">A conta, grupo a grupo</h4><div class="rsm-wrap"><table class="xtbl"><thead><tr><th class="l">Linha da DRE</th><th>'+nm[ant]+
+  '</th><th>'+nm[MES]+'</th><th>Efeito no resultado</th></tr></thead><tbody>';
+ function lin(t,x,y,c){return '<tr'+(c?' class="dfcs"':'')+'><td class="l">'+(c?'<b>'+t+'</b>':t)+'</td><td class="num">'+brl(x)+'</td><td class="num">'+brl(y)+
+  '</td><td class="num '+(y-x<0?'neg':'pos')+'">'+sgn(y-x)+'</td></tr>'}
+ GR_RES.forEach(function(g){
+  var x=S(ant,[g]), y=S(MES,[g]); if(Math.abs(x)>=.5||Math.abs(y)>=.5)h+=lin(ROT_GR[g],x,y);
+  if(g==='14')h+=lin('EBITDA',ea,eb,1)});
+ h+=lin('Lucro líquido',ra,rb,1)+'</tbody></table></div>'+
+  '<p class="repnote">Comparação por competência, conta a conta, com o mês imediatamente anterior. Efeito negativo é custo que subiu ou receita que caiu. '+
+  'Investimento, aporte e transferência ficam fora: não passam pelo resultado.'+(SOCIOS?'':' Clique no valor do mês para abrir os lançamentos.')+
+  (parcial(MES)?' <b>'+nm[MES]+' ainda tem lançamento a entrar</b>: conta menor ou zerada pode ser documento que falta, e não economia.':'')+'</p>';
+ el.innerHTML=h;
+}
+
 var CORES=['#F97316','#0D0F1A','#0E9F6E','#DC2626','#6366F1','#D97706','#0891B2','#7C3AED',
  '#BE185D','#4D7C0F','#9CA3AF','#334155'];
 /* custo de receber: taxa por bandeira e antecipacao. Quem conclui e quem le. */
@@ -1208,7 +1313,8 @@ function custoReceber(){
    pc(total,(c.bruto||0)+(px.bruto||0))+' do que entrou por cartão e PIX'],
   ['Taxa de cartão',brl(c.taxa||0),txPc(c.pc||0)+' sobre '+brl(c.bruto||0),
    (c.n||0).toLocaleString('pt-BR')+' vendas no cartão'],
-  ['Antecipação',brl(an.custo||0),txPc(an.pc||0)+' sobre '+brl(an.base||0),
+  ['Antecipação',brl(an.custo||0),an.base?txPc(an.pc||0)+' sobre '+brl(an.base)
+    :(an.custo?'cobrada junto da taxa, dia a dia':'nenhuma cobrança lançada no mês'),
    an.total_creditado?('creditado no mês: '+brl(an.total_creditado)):''],
   ['PIX',brl(px.bruto||0),'entrou sem taxa nenhuma',
    (px.n||0).toLocaleString('pt-BR')+' recebimentos · '+
@@ -1230,11 +1336,15 @@ function custoReceber(){
   mv(-(c.taxa||0))+'</td><td class="num avtot">'+txPc(c.pc||0)+'</td></tr>';
  h+='</tbody></table></div>'+
   '<p class="repnote">A taxa efetiva é a que a GetNet cobrou de fato em cada venda, não a de tabela. '+
-  'As duas cobranças moram em linhas diferentes da DRE: a <b>taxa de cartão</b> ('+
+  (an.na_taxa?'<b>Neste mês o Omie traz as duas cobranças numa linha só</b>, "Taxa de cartão crédito", '+brl(an.na_taxa)+
+   ': '+brl(c.taxa||0)+' da taxa por venda e '+brl(an.custo||0)+' da antecipação, que é a diferença entre o lançado e a taxa do extrato. '+
+   'A linha inteira está em despesas variáveis de venda, <b>acima</b> do EBITDA. O valor antecipado não está no extrato de vendas, '+
+   'por isso não há percentual.</p>'
+  :'As duas cobranças moram em linhas diferentes da DRE: a <b>taxa de cartão</b> ('+
   brl(c.taxa||0)+') entra em despesas variáveis de venda, <b>acima</b> do EBITDA; a '+
-  '<b>antecipação</b> ('+brl(an.custo||0)+', '+txPc(an.pc||0)+' sobre '+brl(an.base||0)+
+  '<b>antecipação</b> ('+brl(an.custo||0)+(an.base?', '+txPc(an.pc||0)+' sobre '+brl(an.base):'')+
   ') entra em resultado financeiro, <b>abaixo</b> do EBITDA. Nenhuma das duas é '+
-  'dedução da receita.</p>';
+  'dedução da receita.</p>');
  tb.innerHTML=h;
 }
 
@@ -2083,6 +2193,7 @@ function pdocBuild(){
  (function(){var a=AVN(),k=cl('#kpis');if(!k){bloco('Resumo do período','Os números do período em um olhar',[a]);return}
   var b=page('Resumo do período','Os números do período em um olhar');if(a)b.appendChild(a);b.appendChild(k);
   if(a&&!cabe(b))b.removeChild(a);})();
+ bloco('O que mudou no mês','Conta a conta, contra o mês anterior',[vz('#mudou')]);
  /* a DRE sai em UMA folha, com a nota do CMV no pe — e a pagina 3 do padrao.
     Nao quebra: encaixa() no fim reduz a folha inteira ate caber. */
  /* 04/12/2026 (Tiago): "deixa o DRE e o DFC so os meses de operacao no inicio ...
@@ -2255,7 +2366,7 @@ function render(){
     barras: eixo em HTML ao lado de desenho em SVG desalinha sozinho. */
  document.getElementById('wfX').innerHTML='';
  document.getElementById('kpis').innerHTML=kpis();
- operacao(); pizza(); custoReceber(); receita(); seisNumeros();
+ mudou(); operacao(); pizza(); custoReceber(); receita(); seisNumeros();
  pintaRelatorios(); vendasBloco();
 }
 document.getElementById('mespills').innerHTML=D.meses.map(function(m){
@@ -2265,7 +2376,7 @@ document.getElementById('mespills').innerHTML=D.meses.map(function(m){
 ajustaMeses();
 window.addEventListener('scroll',function(){
  var y=scrollY+90,at='geral';
- document.querySelectorAll('section,header').forEach(function(s){if(s.offsetTop<=y)at=s.id});
+ document.querySelectorAll('section,header').forEach(function(s){if(s.id&&s.offsetHeight&&s.offsetTop<=y)at=s.id});
  document.querySelectorAll('.nav-links a').forEach(function(a){
   a.classList.toggle('on',a.getAttribute('href')==='#'+at)});
 });
@@ -2274,6 +2385,7 @@ render();
 """
 
 NAV_LINKS = ('<a href="#geral" class="on">Visão geral</a>'
+             '<a href="#mudou-sec">O que mudou</a>'
              '<a href="#relatorios">DRE e DFC</a>'
              '<a href="#venda-dia">Venda por dia</a>'
              '<a href="#venda-mix">Curva e mix</a>'
@@ -2712,6 +2824,11 @@ def pagina(socios=False):
 </div>
 </div></header>
 <div class="wrap"><div class="kpis" id="kpis"></div></div>
+<section id="mudou-sec"><div class="wrap">
+<div class="sec-head"><div class="k">O mês contra o anterior</div>
+<h2 id="mudou-t">O que mudou <span class="light">no mês</span></h2></div>
+<div id="mudou"></div>
+</div></section>
 
 %s
 %s
@@ -2729,7 +2846,7 @@ def pagina(socios=False):
 <div class="pz-leg" id="pzLeg"></div>
 </div>
 <div id="op-mix"></div>
-<p class="repnote">Sem integração com o PDV não há ticket médio, número de couverts nem venda por canal — salão, bar, beach club e day use vivem no 3LM. O que dá para medir pelo financeiro é o <b>mix de compra</b>: quanto do insumo foi para a cozinha e quanto foi para o bar.</p>
+<p class="repnote">Ticket, dia, horário e mix de venda estão em <a href="#venda-dia">Venda por dia</a> e <a href="#venda-mix">Curva e mix</a>. Aqui é o <b>mix de compra</b>: quanto do insumo foi para a cozinha e quanto foi para o bar.</p>
 </div></section>
 
 

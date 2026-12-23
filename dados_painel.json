@@ -6152,6 +6152,2451 @@
    },
    "produtos": 146768.39,
    "fonte_abc": "Extração bruta do 3LM — \"Vendas Por Funcionário (Backup)\", a mesma fonte da DRE"
+  },
+  "2026-11": {
+   "mes": "2026-11",
+   "dias": [
+    {
+     "data": "01/11",
+     "sem": "domingo",
+     "contas": null,
+     "valor": 37455.4,
+     "ticket": null
+    },
+    {
+     "data": "02/11",
+     "sem": "segunda",
+     "contas": null,
+     "valor": 40435.6,
+     "ticket": null
+    },
+    {
+     "data": "03/11",
+     "sem": "terca",
+     "contas": null,
+     "valor": 30519.06,
+     "ticket": null
+    },
+    {
+     "data": "04/11",
+     "sem": "quarta",
+     "contas": null,
+     "valor": 39582.64,
+     "ticket": null
+    },
+    {
+     "data": "05/11",
+     "sem": "quinta",
+     "contas": null,
+     "valor": 26368.47,
+     "ticket": null
+    },
+    {
+     "data": "06/11",
+     "sem": "sexta",
+     "contas": null,
+     "valor": 28648.44,
+     "ticket": null
+    },
+    {
+     "data": "07/11",
+     "sem": "sabado",
+     "contas": null,
+     "valor": 41667.37,
+     "ticket": null
+    },
+    {
+     "data": "08/11",
+     "sem": "domingo",
+     "contas": null,
+     "valor": 46781.64,
+     "ticket": null
+    },
+    {
+     "data": "09/11",
+     "sem": "segunda",
+     "contas": null,
+     "valor": 20720.45,
+     "ticket": null
+    },
+    {
+     "data": "10/11",
+     "sem": "terca",
+     "contas": null,
+     "valor": 38218.07,
+     "ticket": null
+    },
+    {
+     "data": "11/11",
+     "sem": "quarta",
+     "contas": null,
+     "valor": 39889.1,
+     "ticket": null
+    },
+    {
+     "data": "12/11",
+     "sem": "quinta",
+     "contas": null,
+     "valor": 62472.14,
+     "ticket": null
+    },
+    {
+     "data": "13/11",
+     "sem": "sexta",
+     "contas": null,
+     "valor": 68525.34,
+     "ticket": null
+    },
+    {
+     "data": "14/11",
+     "sem": "sabado",
+     "contas": null,
+     "valor": 38922.65,
+     "ticket": null
+    },
+    {
+     "data": "15/11",
+     "sem": "domingo",
+     "contas": null,
+     "valor": 48307.85,
+     "ticket": null
+    },
+    {
+     "data": "16/11",
+     "sem": "segunda",
+     "contas": null,
+     "valor": 23661.1,
+     "ticket": null
+    },
+    {
+     "data": "17/11",
+     "sem": "terca",
+     "contas": null,
+     "valor": 38903.43,
+     "ticket": null
+    },
+    {
+     "data": "18/11",
+     "sem": "quarta",
+     "contas": null,
+     "valor": 41072.86,
+     "ticket": null
+    },
+    {
+     "data": "19/11",
+     "sem": "quinta",
+     "contas": null,
+     "valor": 36510.58,
+     "ticket": null
+    },
+    {
+     "data": "20/11",
+     "sem": "sexta",
+     "contas": null,
+     "valor": 53320.92,
+     "ticket": null
+    },
+    {
+     "data": "21/11",
+     "sem": "sabado",
+     "contas": null,
+     "valor": 43729.15,
+     "ticket": null
+    },
+    {
+     "data": "22/11",
+     "sem": "domingo",
+     "contas": null,
+     "valor": 39271.84,
+     "ticket": null
+    },
+    {
+     "data": "23/11",
+     "sem": "segunda",
+     "contas": null,
+     "valor": 24612.38,
+     "ticket": null
+    },
+    {
+     "data": "24/11",
+     "sem": "terca",
+     "contas": null,
+     "valor": 26620.21,
+     "ticket": null
+    },
+    {
+     "data": "25/11",
+     "sem": "quarta",
+     "contas": null,
+     "valor": 23660.61,
+     "ticket": null
+    },
+    {
+     "data": "26/11",
+     "sem": "quinta",
+     "contas": null,
+     "valor": 31826.5,
+     "ticket": null
+    },
+    {
+     "data": "27/11",
+     "sem": "sexta",
+     "contas": null,
+     "valor": 35091.3,
+     "ticket": null
+    },
+    {
+     "data": "28/11",
+     "sem": "sabado",
+     "contas": null,
+     "valor": 51856.64,
+     "ticket": null
+    },
+    {
+     "data": "29/11",
+     "sem": "domingo",
+     "contas": null,
+     "valor": 47933.47,
+     "ticket": null
+    },
+    {
+     "data": "30/11",
+     "sem": "segunda",
+     "contas": null,
+     "valor": 29907.12,
+     "ticket": null
+    }
+   ],
+   "turno": {
+    "antes": {
+     "valor": 11419.17,
+     "pct": 0.0103
+    },
+    "dia": {
+     "valor": 414571.19,
+     "pct": 0.3745
+    },
+    "final": {
+     "valor": 681134.27,
+     "pct": 0.6152
+    }
+   },
+   "horario": [
+    {
+     "data": "01/11",
+     "antes": 267.91,
+     "dia": 12291.84,
+     "final": 21457.65,
+     "pct_dia": 0.3613,
+     "pct_final": 0.6308
+    },
+    {
+     "data": "02/11",
+     "antes": 407.68,
+     "dia": 18885.28,
+     "final": 16820.64,
+     "pct_dia": 0.5229,
+     "pct_final": 0.4658
+    },
+    {
+     "data": "03/11",
+     "antes": 44.1,
+     "dia": 11590.32,
+     "final": 16819.64,
+     "pct_dia": 0.4073,
+     "pct_final": 0.5911
+    },
+    {
+     "data": "04/11",
+     "antes": 0.0,
+     "dia": 12377.76,
+     "final": 23996.88,
+     "pct_dia": 0.3403,
+     "pct_final": 0.6597
+    },
+    {
+     "data": "05/11",
+     "antes": 52.6,
+     "dia": 9495.26,
+     "final": 16820.61,
+     "pct_dia": 0.3601,
+     "pct_final": 0.6379
+    },
+    {
+     "data": "06/11",
+     "antes": 471.52,
+     "dia": 8051.68,
+     "final": 19409.24,
+     "pct_dia": 0.2883,
+     "pct_final": 0.6949
+    },
+    {
+     "data": "07/11",
+     "antes": 7945.42,
+     "dia": 15442.54,
+     "final": 17795.41,
+     "pct_dia": 0.375,
+     "pct_final": 0.4321
+    },
+    {
+     "data": "08/11",
+     "antes": 131.04,
+     "dia": 30844.52,
+     "final": 14432.08,
+     "pct_dia": 0.6793,
+     "pct_final": 0.3178
+    },
+    {
+     "data": "09/11",
+     "antes": 19.04,
+     "dia": 8343.53,
+     "final": 12346.88,
+     "pct_dia": 0.4029,
+     "pct_final": 0.5962
+    },
+    {
+     "data": "10/11",
+     "antes": 0.0,
+     "dia": 8734.46,
+     "final": 28554.61,
+     "pct_dia": 0.2342,
+     "pct_final": 0.7658
+    },
+    {
+     "data": "11/11",
+     "antes": 38.08,
+     "dia": 8479.38,
+     "final": 29901.64,
+     "pct_dia": 0.2207,
+     "pct_final": 0.7783
+    },
+    {
+     "data": "12/11",
+     "antes": 0.0,
+     "dia": 6474.92,
+     "final": 54797.22,
+     "pct_dia": 0.1057,
+     "pct_final": 0.8943
+    },
+    {
+     "data": "13/11",
+     "antes": 29.12,
+     "dia": 15373.96,
+     "final": 52902.26,
+     "pct_dia": 0.2251,
+     "pct_final": 0.7745
+    },
+    {
+     "data": "14/11",
+     "antes": 62.72,
+     "dia": 16022.88,
+     "final": 21699.05,
+     "pct_dia": 0.4241,
+     "pct_final": 0.5743
+    },
+    {
+     "data": "15/11",
+     "antes": 618.24,
+     "dia": 17017.82,
+     "final": 29846.79,
+     "pct_dia": 0.3584,
+     "pct_final": 0.6286
+    },
+    {
+     "data": "16/11",
+     "antes": 0.0,
+     "dia": 12816.16,
+     "final": 9200.94,
+     "pct_dia": 0.5821,
+     "pct_final": 0.4179
+    },
+    {
+     "data": "17/11",
+     "antes": 133.28,
+     "dia": 15267.77,
+     "final": 23006.38,
+     "pct_dia": 0.3975,
+     "pct_final": 0.599
+    },
+    {
+     "data": "18/11",
+     "antes": 10.5,
+     "dia": 10364.18,
+     "final": 25051.18,
+     "pct_dia": 0.2926,
+     "pct_final": 0.7071
+    },
+    {
+     "data": "19/11",
+     "antes": 21.0,
+     "dia": 7545.48,
+     "final": 28071.4,
+     "pct_dia": 0.2117,
+     "pct_final": 0.7877
+    },
+    {
+     "data": "20/11",
+     "antes": 29.12,
+     "dia": 21934.45,
+     "final": 30465.35,
+     "pct_dia": 0.4184,
+     "pct_final": 0.5811
+    },
+    {
+     "data": "21/11",
+     "antes": 244.16,
+     "dia": 18795.82,
+     "final": 24352.17,
+     "pct_dia": 0.4332,
+     "pct_final": 0.5612
+    },
+    {
+     "data": "22/11",
+     "antes": 243.04,
+     "dia": 17848.47,
+     "final": 20204.33,
+     "pct_dia": 0.4661,
+     "pct_final": 0.5276
+    },
+    {
+     "data": "23/11",
+     "antes": 31.36,
+     "dia": 7454.56,
+     "final": 16205.46,
+     "pct_dia": 0.3147,
+     "pct_final": 0.684
+    },
+    {
+     "data": "24/11",
+     "antes": 50.4,
+     "dia": 8343.57,
+     "final": 17465.24,
+     "pct_dia": 0.3227,
+     "pct_final": 0.6754
+    },
+    {
+     "data": "25/11",
+     "antes": 377.44,
+     "dia": 13323.65,
+     "final": 9458.52,
+     "pct_dia": 0.5753,
+     "pct_final": 0.4084
+    },
+    {
+     "data": "26/11",
+     "antes": 10.5,
+     "dia": 14528.44,
+     "final": 14217.56,
+     "pct_dia": 0.5052,
+     "pct_final": 0.4944
+    },
+    {
+     "data": "27/11",
+     "antes": 54.88,
+     "dia": 19556.74,
+     "final": 13189.68,
+     "pct_dia": 0.5962,
+     "pct_final": 0.4021
+    },
+    {
+     "data": "28/11",
+     "antes": 0.0,
+     "dia": 24073.51,
+     "final": 23303.13,
+     "pct_dia": 0.5081,
+     "pct_final": 0.4919
+    },
+    {
+     "data": "29/11",
+     "antes": 46.5,
+     "dia": 17179.28,
+     "final": 27917.69,
+     "pct_dia": 0.3805,
+     "pct_final": 0.6184
+    },
+    {
+     "data": "30/11",
+     "antes": 79.52,
+     "dia": 6112.96,
+     "final": 21424.64,
+     "pct_dia": 0.2213,
+     "pct_final": 0.7758
+    }
+   ],
+   "recebido": 1142608.49,
+   "contas": null,
+   "media_diaria": 38086.95,
+   "ticket": null,
+   "pagamentos": 2203,
+   "ticket_pagamento": 502.55,
+   "contas_servico": 1508,
+   "hora_pagamento": true,
+   "medido_dia": 1156492.33,
+   "abc": {
+    "Prato Principal": {
+     "receita": 230528.0,
+     "itens": 22,
+     "A": {
+      "itens": 6,
+      "valor": 181712.0,
+      "pct": 0.788243
+     },
+     "B": {
+      "itens": 5,
+      "valor": 33710.0,
+      "pct": 0.14623
+     },
+     "C": {
+      "itens": 11,
+      "valor": 15106.0,
+      "pct": 0.065528
+     },
+     "itens_lista": [
+      {
+       "n": 1,
+       "item": "Peixe Assado",
+       "qtd": 98,
+       "preco": 427.14,
+       "total": 41860.0,
+       "pct": 0.181583,
+       "acum": 0.181583,
+       "classe": "A"
+      },
+      {
+       "n": 2,
+       "item": "File Mignon Com Fritas",
+       "qtd": 222,
+       "preco": 188.29,
+       "total": 41800.0,
+       "pct": 0.181323,
+       "acum": 0.362906,
+       "classe": "A"
+      },
+      {
+       "n": 3,
+       "item": "Risoto Ao Limone Com Camaroes",
+       "qtd": 181,
+       "preco": 196.0,
+       "total": 35476.0,
+       "pct": 0.15389,
+       "acum": 0.516796,
+       "classe": "A"
+      },
+      {
+       "n": 4,
+       "item": "Peixe A Moqueca",
+       "qtd": 189,
+       "preco": 174.0,
+       "total": 32886.0,
+       "pct": 0.142655,
+       "acum": 0.659451,
+       "classe": "A"
+      },
+      {
+       "n": 5,
+       "item": "Ancho (cód. 21)",
+       "qtd": 79,
+       "preco": 214.0,
+       "total": 16906.0,
+       "pct": 0.073336,
+       "acum": 0.732787,
+       "classe": "A"
+      },
+      {
+       "n": 6,
+       "item": "Atum E Maca",
+       "qtd": 68,
+       "preco": 188.0,
+       "total": 12784.0,
+       "pct": 0.055455,
+       "acum": 0.788243,
+       "classe": "A"
+      },
+      {
+       "n": 7,
+       "item": "Costela Black Angus",
+       "qtd": 22,
+       "preco": 460.0,
+       "total": 10120.0,
+       "pct": 0.043899,
+       "acum": 0.832142,
+       "classe": "B"
+      },
+      {
+       "n": 8,
+       "item": "Bobo De Camarao",
+       "qtd": 19,
+       "preco": 380.0,
+       "total": 7220.0,
+       "pct": 0.031319,
+       "acum": 0.863461,
+       "classe": "B"
+      },
+      {
+       "n": 9,
+       "item": "Moqueca Mista",
+       "qtd": 16,
+       "preco": 406.0,
+       "total": 6496.0,
+       "pct": 0.028179,
+       "acum": 0.89164,
+       "classe": "B"
+      },
+      {
+       "n": 10,
+       "item": "Linguine De Frutos Do",
+       "qtd": 29,
+       "preco": 196.0,
+       "total": 5684.0,
+       "pct": 0.024656,
+       "acum": 0.916297,
+       "classe": "B"
+      },
+      {
+       "n": 11,
+       "item": "Moqueca De Peixe",
+       "qtd": 19,
+       "preco": 220.53,
+       "total": 4190.0,
+       "pct": 0.018176,
+       "acum": 0.934472,
+       "classe": "B"
+      },
+      {
+       "n": 12,
+       "item": "Carne De Sol",
+       "qtd": 22,
+       "preco": 188.0,
+       "total": 4136.0,
+       "pct": 0.017941,
+       "acum": 0.952414,
+       "classe": "C"
+      },
+      {
+       "n": 13,
+       "item": "File E Parmesao",
+       "qtd": 14,
+       "preco": 196.0,
+       "total": 2744.0,
+       "pct": 0.011903,
+       "acum": 0.964317,
+       "classe": "C"
+      },
+      {
+       "n": 14,
+       "item": "Salmao Comeia",
+       "qtd": 11,
+       "preco": 188.0,
+       "total": 2068.0,
+       "pct": 0.008971,
+       "acum": 0.973287,
+       "classe": "C"
+      },
+      {
+       "n": 15,
+       "item": "Rigatoni De Beterraba",
+       "qtd": 12,
+       "preco": 148.0,
+       "total": 1776.0,
+       "pct": 0.007704,
+       "acum": 0.980991,
+       "classe": "C"
+      },
+      {
+       "n": 16,
+       "item": "Ancho (cód. 231)",
+       "qtd": 5,
+       "preco": 194.0,
+       "total": 970.0,
+       "pct": 0.004208,
+       "acum": 0.985199,
+       "classe": "C"
+      },
+      {
+       "n": 17,
+       "item": "Peixe Inteiro - P2",
+       "qtd": 2,
+       "preco": 420.0,
+       "total": 840.0,
+       "pct": 0.003644,
+       "acum": 0.988843,
+       "classe": "C"
+      },
+      {
+       "n": 18,
+       "item": "Pappardelle De",
+       "qtd": 5,
+       "preco": 168.0,
+       "total": 840.0,
+       "pct": 0.003644,
+       "acum": 0.992487,
+       "classe": "C"
+      },
+      {
+       "n": 19,
+       "item": "Capeletti De",
+       "qtd": 5,
+       "preco": 164.0,
+       "total": 820.0,
+       "pct": 0.003557,
+       "acum": 0.996044,
+       "classe": "C"
+      },
+      {
+       "n": 20,
+       "item": "Sobrecoxa Desossada",
+       "qtd": 3,
+       "preco": 138.0,
+       "total": 414.0,
+       "pct": 0.001796,
+       "acum": 0.99784,
+       "classe": "C"
+      },
+      {
+       "n": 21,
+       "item": "Costela Suina (cód. 233)",
+       "qtd": 1,
+       "preco": 340.0,
+       "total": 340.0,
+       "pct": 0.001475,
+       "acum": 0.999315,
+       "classe": "C"
+      },
+      {
+       "n": 22,
+       "item": "Costela Suina (cód. 225)",
+       "qtd": 1,
+       "preco": 158.0,
+       "total": 158.0,
+       "pct": 0.000685,
+       "acum": 1.0,
+       "classe": "C"
+      }
+     ]
+    },
+    "Entrada": {
+     "receita": 287913.0,
+     "itens": 28,
+     "A": {
+      "itens": 10,
+      "valor": 222988.0,
+      "pct": 0.774498
+     },
+     "B": {
+      "itens": 9,
+      "valor": 47689.0,
+      "pct": 0.165637
+     },
+     "C": {
+      "itens": 9,
+      "valor": 17236.0,
+      "pct": 0.059865
+     },
+     "itens_lista": [
+      {
+       "n": 1,
+       "item": "Camaroes A Hungara",
+       "qtd": 211,
+       "preco": 198.0,
+       "total": 41778.0,
+       "pct": 0.145106,
+       "acum": 0.145106,
+       "classe": "A"
+      },
+      {
+       "n": 2,
+       "item": "Ceviche Tropical",
+       "qtd": 225,
+       "preco": 157.52,
+       "total": 35442.0,
+       "pct": 0.1231,
+       "acum": 0.268206,
+       "classe": "A"
+      },
+      {
+       "n": 3,
+       "item": "Pastel De Lagosta",
+       "qtd": 209,
+       "preco": 161.3,
+       "total": 33712.0,
+       "pct": 0.117091,
+       "acum": 0.385297,
+       "classe": "A"
+      },
+      {
+       "n": 4,
+       "item": "Selecao De Frutos Do Mar",
+       "qtd": 90,
+       "preco": 258.0,
+       "total": 23220.0,
+       "pct": 0.080649,
+       "acum": 0.465946,
+       "classe": "A"
+      },
+      {
+       "n": 5,
+       "item": "Carpaccio De Atum",
+       "qtd": 78,
+       "preco": 218.0,
+       "total": 17004.0,
+       "pct": 0.05906,
+       "acum": 0.525006,
+       "classe": "A"
+      },
+      {
+       "n": 6,
+       "item": "Arrumadinho De",
+       "qtd": 35,
+       "preco": 440.0,
+       "total": 15400.0,
+       "pct": 0.053488,
+       "acum": 0.578494,
+       "classe": "A"
+      },
+      {
+       "n": 7,
+       "item": "Isca De Peixe",
+       "qtd": 95,
+       "preco": 159.58,
+       "total": 15160.0,
+       "pct": 0.052655,
+       "acum": 0.631149,
+       "classe": "A"
+      },
+      {
+       "n": 8,
+       "item": "Atum Ao Maracuja",
+       "qtd": 102,
+       "preco": 148.0,
+       "total": 15096.0,
+       "pct": 0.052433,
+       "acum": 0.683581,
+       "classe": "A"
+      },
+      {
+       "n": 9,
+       "item": "Croquetes De Camarao",
+       "qtd": 95,
+       "preco": 144.0,
+       "total": 13680.0,
+       "pct": 0.047514,
+       "acum": 0.731096,
+       "classe": "A"
+      },
+      {
+       "n": 10,
+       "item": "Burrata",
+       "qtd": 83,
+       "preco": 150.55,
+       "total": 12496.0,
+       "pct": 0.043402,
+       "acum": 0.774498,
+       "classe": "A"
+      },
+      {
+       "n": 11,
+       "item": "Crudo De Atum & Uva",
+       "qtd": 76,
+       "preco": 144.0,
+       "total": 10944.0,
+       "pct": 0.038011,
+       "acum": 0.812509,
+       "classe": "B"
+      },
+      {
+       "n": 12,
+       "item": "Tabua Yo",
+       "qtd": 50,
+       "preco": 132.0,
+       "total": 6600.0,
+       "pct": 0.022924,
+       "acum": 0.835433,
+       "classe": "B"
+      },
+      {
+       "n": 13,
+       "item": "Focaccia & Pera",
+       "qtd": 67,
+       "preco": 89.0,
+       "total": 5963.0,
+       "pct": 0.020711,
+       "acum": 0.856144,
+       "classe": "B"
+      },
+      {
+       "n": 14,
+       "item": "Polvo Ao Romesco",
+       "qtd": 28,
+       "preco": 204.0,
+       "total": 5712.0,
+       "pct": 0.019839,
+       "acum": 0.875983,
+       "classe": "B"
+      },
+      {
+       "n": 15,
+       "item": "Casquinha De",
+       "qtd": 54,
+       "preco": 82.0,
+       "total": 4428.0,
+       "pct": 0.01538,
+       "acum": 0.891363,
+       "classe": "B"
+      },
+      {
+       "n": 16,
+       "item": "Pastel De Queijo E",
+       "qtd": 32,
+       "preco": 114.0,
+       "total": 3648.0,
+       "pct": 0.01267,
+       "acum": 0.904034,
+       "classe": "B"
+      },
+      {
+       "n": 17,
+       "item": "Panelinha De Bobo",
+       "qtd": 43,
+       "preco": 83.95,
+       "total": 3610.0,
+       "pct": 0.012539,
+       "acum": 0.916572,
+       "classe": "B"
+      },
+      {
+       "n": 18,
+       "item": "Camarao Da Avo Celia",
+       "qtd": 37,
+       "preco": 94.0,
+       "total": 3478.0,
+       "pct": 0.01208,
+       "acum": 0.928652,
+       "classe": "B"
+      },
+      {
+       "n": 19,
+       "item": "Caldinho De Polvo",
+       "qtd": 57,
+       "preco": 58.0,
+       "total": 3306.0,
+       "pct": 0.011483,
+       "acum": 0.940135,
+       "classe": "B"
+      },
+      {
+       "n": 20,
+       "item": "Agulhinha",
+       "qtd": 28,
+       "preco": 114.0,
+       "total": 3192.0,
+       "pct": 0.011087,
+       "acum": 0.951221,
+       "classe": "C"
+      },
+      {
+       "n": 21,
+       "item": "Caldinho De Camarao",
+       "qtd": 53,
+       "preco": 58.0,
+       "total": 3074.0,
+       "pct": 0.010677,
+       "acum": 0.961898,
+       "classe": "C"
+      },
+      {
+       "n": 22,
+       "item": "Dadinho De Tapioca",
+       "qtd": 30,
+       "preco": 98.0,
+       "total": 2940.0,
+       "pct": 0.010211,
+       "acum": 0.97211,
+       "classe": "C"
+      },
+      {
+       "n": 23,
+       "item": "Panelinha De Sururu",
+       "qtd": 28,
+       "preco": 85.14,
+       "total": 2384.0,
+       "pct": 0.00828,
+       "acum": 0.98039,
+       "classe": "C"
+      },
+      {
+       "n": 24,
+       "item": "Mexilhoes",
+       "qtd": 14,
+       "preco": 168.0,
+       "total": 2352.0,
+       "pct": 0.008169,
+       "acum": 0.988559,
+       "classe": "C"
+      },
+      {
+       "n": 25,
+       "item": "Polvo",
+       "qtd": 6,
+       "preco": 194.0,
+       "total": 1164.0,
+       "pct": 0.004043,
+       "acum": 0.992602,
+       "classe": "C"
+      },
+      {
+       "n": 26,
+       "item": "Pao - Extra",
+       "qtd": 31,
+       "preco": 30.0,
+       "total": 930.0,
+       "pct": 0.00323,
+       "acum": 0.995832,
+       "classe": "C"
+      },
+      {
+       "n": 27,
+       "item": "Caldinho De Peixe",
+       "qtd": 14,
+       "preco": 48.0,
+       "total": 672.0,
+       "pct": 0.002334,
+       "acum": 0.998166,
+       "classe": "C"
+      },
+      {
+       "n": 28,
+       "item": "Caldinho De Feijao",
+       "qtd": 11,
+       "preco": 48.0,
+       "total": 528.0,
+       "pct": 0.001834,
+       "acum": 1.0,
+       "classe": "C"
+      }
+     ]
+    },
+    "Couvert": {
+     "receita": 39420.0,
+     "itens": 1,
+     "A": {
+      "itens": 1,
+      "valor": 39420.0,
+      "pct": 1.0
+     },
+     "B": {
+      "itens": 0,
+      "valor": 0.0,
+      "pct": 0.0
+     },
+     "C": {
+      "itens": 0,
+      "valor": 0.0,
+      "pct": 0.0
+     },
+     "itens_lista": [
+      {
+       "n": 1,
+       "item": "Couvert",
+       "qtd": 1150,
+       "preco": 34.28,
+       "total": 39420.0,
+       "pct": 1.0,
+       "acum": 1.0,
+       "classe": "A"
+      }
+     ]
+    },
+    "Bebida": {
+     "receita": 490246.0,
+     "itens": 105,
+     "A": {
+      "itens": 32,
+      "valor": 391126.0,
+      "pct": 0.797816
+     },
+     "B": {
+      "itens": 29,
+      "valor": 73353.0,
+      "pct": 0.149625
+     },
+     "C": {
+      "itens": 44,
+      "valor": 25767.0,
+      "pct": 0.052559
+     },
+     "itens_lista": [
+      {
+       "n": 1,
+       "item": "Corona Extra 330Ml",
+       "qtd": 1470,
+       "preco": 26.0,
+       "total": 38220.0,
+       "pct": 0.077961,
+       "acum": 0.077961,
+       "classe": "A"
+      },
+      {
+       "n": 2,
+       "item": "Aperol Spritz",
+       "qtd": 405,
+       "preco": 69.0,
+       "total": 27945.0,
+       "pct": 0.057002,
+       "acum": 0.134963,
+       "classe": "A"
+      },
+      {
+       "n": 3,
+       "item": "Corona 600Ml",
+       "qtd": 721,
+       "preco": 38.0,
+       "total": 27398.0,
+       "pct": 0.055886,
+       "acum": 0.190849,
+       "classe": "A"
+      },
+      {
+       "n": 4,
+       "item": "Bco Milani P Grigio Ven",
+       "qtd": 92,
+       "preco": 290.0,
+       "total": 26680.0,
+       "pct": 0.054422,
+       "acum": 0.245271,
+       "classe": "A"
+      },
+      {
+       "n": 5,
+       "item": "Stella Pure Gold 330Ml",
+       "qtd": 1139,
+       "preco": 23.0,
+       "total": 26197.0,
+       "pct": 0.053436,
+       "acum": 0.298707,
+       "classe": "A"
+      },
+      {
+       "n": 6,
+       "item": "Agua Sem Gas Minalba",
+       "qtd": 1198,
+       "preco": 17.0,
+       "total": 20366.0,
+       "pct": 0.041542,
+       "acum": 0.34025,
+       "classe": "A"
+      },
+      {
+       "n": 7,
+       "item": "Caipifrutas Importada",
+       "qtd": 333,
+       "preco": 56.0,
+       "total": 18648.0,
+       "pct": 0.038038,
+       "acum": 0.378288,
+       "classe": "A"
+      },
+      {
+       "n": 8,
+       "item": "Tropical Brut",
+       "qtd": 262,
+       "preco": 56.0,
+       "total": 14672.0,
+       "pct": 0.029928,
+       "acum": 0.408215,
+       "classe": "A"
+      },
+      {
+       "n": 9,
+       "item": "Mango Spritz",
+       "qtd": 198,
+       "preco": 69.0,
+       "total": 13662.0,
+       "pct": 0.027868,
+       "acum": 0.436083,
+       "classe": "A"
+      },
+      {
+       "n": 10,
+       "item": "Caipirinha",
+       "qtd": 241,
+       "preco": 56.0,
+       "total": 13496.0,
+       "pct": 0.027529,
+       "acum": 0.463612,
+       "classe": "A"
+      },
+      {
+       "n": 11,
+       "item": "Fitzgerald",
+       "qtd": 185,
+       "preco": 69.0,
+       "total": 12765.0,
+       "pct": 0.026038,
+       "acum": 0.48965,
+       "classe": "A"
+      },
+      {
+       "n": 12,
+       "item": "Agua Com Gas Indaia",
+       "qtd": 645,
+       "preco": 17.0,
+       "total": 10965.0,
+       "pct": 0.022366,
+       "acum": 0.512016,
+       "classe": "A"
+      },
+      {
+       "n": 13,
+       "item": "Bco Petit Chablis T Lab",
+       "qtd": 17,
+       "preco": 640.0,
+       "total": 10880.0,
+       "pct": 0.022193,
+       "acum": 0.534209,
+       "classe": "A"
+      },
+      {
+       "n": 14,
+       "item": "Rose Milani Pinot",
+       "qtd": 37,
+       "preco": 290.0,
+       "total": 10730.0,
+       "pct": 0.021887,
+       "acum": 0.556096,
+       "classe": "A"
+      },
+      {
+       "n": 15,
+       "item": "Esp Chandon Brut",
+       "qtd": 30,
+       "preco": 320.0,
+       "total": 9600.0,
+       "pct": 0.019582,
+       "acum": 0.575678,
+       "classe": "A"
+      },
+      {
+       "n": 16,
+       "item": "Suco De Fruta",
+       "qtd": 326,
+       "preco": 28.0,
+       "total": 9128.0,
+       "pct": 0.018619,
+       "acum": 0.594298,
+       "classe": "A"
+      },
+      {
+       "n": 17,
+       "item": "Bco W Cole V S Sauv",
+       "qtd": 30,
+       "preco": 290.0,
+       "total": 8700.0,
+       "pct": 0.017746,
+       "acum": 0.612044,
+       "classe": "A"
+      },
+      {
+       "n": 18,
+       "item": "Vista Calma Estate",
+       "qtd": 27,
+       "preco": 310.0,
+       "total": 8370.0,
+       "pct": 0.017073,
+       "acum": 0.629117,
+       "classe": "A"
+      },
+      {
+       "n": 19,
+       "item": "Caipifrutas Premium",
+       "qtd": 118,
+       "preco": 69.0,
+       "total": 8142.0,
+       "pct": 0.016608,
+       "acum": 0.645725,
+       "classe": "A"
+      },
+      {
+       "n": 20,
+       "item": "Coca Cola Zero 350Ml",
+       "qtd": 483,
+       "preco": 15.0,
+       "total": 7245.0,
+       "pct": 0.014778,
+       "acum": 0.660503,
+       "classe": "A"
+      },
+      {
+       "n": 21,
+       "item": "Villebois Sauvignon",
+       "qtd": 19,
+       "preco": 360.0,
+       "total": 6840.0,
+       "pct": 0.013952,
+       "acum": 0.674455,
+       "classe": "A"
+      },
+      {
+       "n": 22,
+       "item": "Michelob Ultra 330Ml",
+       "qtd": 271,
+       "preco": 24.0,
+       "total": 6504.0,
+       "pct": 0.013267,
+       "acum": 0.687722,
+       "classe": "A"
+      },
+      {
+       "n": 23,
+       "item": "Esp Rose Chandon",
+       "qtd": 20,
+       "preco": 320.0,
+       "total": 6400.0,
+       "pct": 0.013055,
+       "acum": 0.700777,
+       "classe": "A"
+      },
+      {
+       "n": 24,
+       "item": "Agua De Coco",
+       "qtd": 228,
+       "preco": 28.0,
+       "total": 6384.0,
+       "pct": 0.013022,
+       "acum": 0.713799,
+       "classe": "A"
+      },
+      {
+       "n": 25,
+       "item": "Quilha Moscow Mule",
+       "qtd": 74,
+       "preco": 79.0,
+       "total": 5846.0,
+       "pct": 0.011925,
+       "acum": 0.725723,
+       "classe": "A"
+      },
+      {
+       "n": 26,
+       "item": "Champ Perrier Jouet",
+       "qtd": 6,
+       "preco": 960.0,
+       "total": 5760.0,
+       "pct": 0.011749,
+       "acum": 0.737473,
+       "classe": "A"
+      },
+      {
+       "n": 27,
+       "item": "Do Capim Eu Gosto",
+       "qtd": 115,
+       "preco": 49.0,
+       "total": 5635.0,
+       "pct": 0.011494,
+       "acum": 0.748967,
+       "classe": "A"
+      },
+      {
+       "n": 28,
+       "item": "Spaten 330Ml",
+       "qtd": 248,
+       "preco": 22.0,
+       "total": 5456.0,
+       "pct": 0.011129,
+       "acum": 0.760096,
+       "classe": "A"
+      },
+      {
+       "n": 29,
+       "item": "Champ Moet & Chandon",
+       "qtd": 5,
+       "preco": 960.0,
+       "total": 4800.0,
+       "pct": 0.009791,
+       "acum": 0.769887,
+       "classe": "A"
+      },
+      {
+       "n": 30,
+       "item": "Champ Louis Roederer",
+       "qtd": 1,
+       "preco": 4700.0,
+       "total": 4700.0,
+       "pct": 0.009587,
+       "acum": 0.779474,
+       "classe": "A"
+      },
+      {
+       "n": 31,
+       "item": "Red Bull 250Ml",
+       "qtd": 176,
+       "preco": 26.0,
+       "total": 4576.0,
+       "pct": 0.009334,
+       "acum": 0.788808,
+       "classe": "A"
+      },
+      {
+       "n": 32,
+       "item": "Gin & Tonica",
+       "qtd": 64,
+       "preco": 69.0,
+       "total": 4416.0,
+       "pct": 0.009008,
+       "acum": 0.797816,
+       "classe": "A"
+      },
+      {
+       "n": 33,
+       "item": "Esp Cava Castelfino",
+       "qtd": 15,
+       "preco": 290.0,
+       "total": 4350.0,
+       "pct": 0.008873,
+       "acum": 0.806689,
+       "classe": "B"
+      },
+      {
+       "n": 34,
+       "item": "Negroni",
+       "qtd": 51,
+       "preco": 79.0,
+       "total": 4029.0,
+       "pct": 0.008218,
+       "acum": 0.814907,
+       "classe": "B"
+      },
+      {
+       "n": 35,
+       "item": "Mare Calma",
+       "qtd": 77,
+       "preco": 49.0,
+       "total": 3773.0,
+       "pct": 0.007696,
+       "acum": 0.822603,
+       "classe": "B"
+      },
+      {
+       "n": 36,
+       "item": "Agua Com Gas Premium",
+       "qtd": 188,
+       "preco": 19.0,
+       "total": 3572.0,
+       "pct": 0.007286,
+       "acum": 0.829889,
+       "classe": "B"
+      },
+      {
+       "n": 37,
+       "item": "Coca Cola 350Ml",
+       "qtd": 237,
+       "preco": 15.0,
+       "total": 3555.0,
+       "pct": 0.007251,
+       "acum": 0.837141,
+       "classe": "B"
+      },
+      {
+       "n": 38,
+       "item": "Tranquilo",
+       "qtd": 47,
+       "preco": 69.0,
+       "total": 3243.0,
+       "pct": 0.006615,
+       "acum": 0.843756,
+       "classe": "B"
+      },
+      {
+       "n": 39,
+       "item": "Dose Licor 43 50Ml",
+       "qtd": 56,
+       "preco": 55.0,
+       "total": 3080.0,
+       "pct": 0.006283,
+       "acum": 0.850039,
+       "classe": "B"
+      },
+      {
+       "n": 40,
+       "item": "Mojito",
+       "qtd": 53,
+       "preco": 56.0,
+       "total": 2968.0,
+       "pct": 0.006054,
+       "acum": 0.856093,
+       "classe": "B"
+      },
+      {
+       "n": 41,
+       "item": "Ilha Verde",
+       "qtd": 81,
+       "preco": 35.0,
+       "total": 2835.0,
+       "pct": 0.005783,
+       "acum": 0.861875,
+       "classe": "B"
+      },
+      {
+       "n": 42,
+       "item": "Corona Zero 330Ml",
+       "qtd": 117,
+       "preco": 24.0,
+       "total": 2808.0,
+       "pct": 0.005728,
+       "acum": 0.867603,
+       "classe": "B"
+      },
+      {
+       "n": 43,
+       "item": "Dose Absolut 50Ml",
+       "qtd": 50,
+       "preco": 55.0,
+       "total": 2750.0,
+       "pct": 0.005609,
+       "acum": 0.873213,
+       "classe": "B"
+      },
+      {
+       "n": 44,
+       "item": "Aperol Bramble - (G)",
+       "qtd": 37,
+       "preco": 74.0,
+       "total": 2738.0,
+       "pct": 0.005585,
+       "acum": 0.878798,
+       "classe": "B"
+      },
+      {
+       "n": 45,
+       "item": "Caju Amigo (Vitoriosa)",
+       "qtd": 39,
+       "preco": 69.0,
+       "total": 2691.0,
+       "pct": 0.005489,
+       "acum": 0.884287,
+       "classe": "B"
+      },
+      {
+       "n": 46,
+       "item": "Bco Mestizaje",
+       "qtd": 6,
+       "preco": 410.0,
+       "total": 2460.0,
+       "pct": 0.005018,
+       "acum": 0.889305,
+       "classe": "B"
+      },
+      {
+       "n": 47,
+       "item": "Caipirinha Importada",
+       "qtd": 34,
+       "preco": 69.0,
+       "total": 2346.0,
+       "pct": 0.004785,
+       "acum": 0.89409,
+       "classe": "B"
+      },
+      {
+       "n": 48,
+       "item": "Bco Paco Do Conde",
+       "qtd": 6,
+       "preco": 360.0,
+       "total": 2160.0,
+       "pct": 0.004406,
+       "acum": 0.898496,
+       "classe": "B"
+      },
+      {
+       "n": 49,
+       "item": "Bco Familia Viu Res",
+       "qtd": 13,
+       "preco": 160.0,
+       "total": 2080.0,
+       "pct": 0.004243,
+       "acum": 0.902739,
+       "classe": "B"
+      },
+      {
+       "n": 50,
+       "item": "Latino",
+       "qtd": 30,
+       "preco": 69.0,
+       "total": 2070.0,
+       "pct": 0.004222,
+       "acum": 0.906961,
+       "classe": "B"
+      },
+      {
+       "n": 51,
+       "item": "Esp Rose Cava",
+       "qtd": 7,
+       "preco": 290.0,
+       "total": 2030.0,
+       "pct": 0.004141,
+       "acum": 0.911102,
+       "classe": "B"
+      },
+      {
+       "n": 52,
+       "item": "Kit 2 - Gin Beef. + 06",
+       "qtd": 2,
+       "preco": 1000.0,
+       "total": 2000.0,
+       "pct": 0.00408,
+       "acum": 0.915181,
+       "classe": "B"
+      },
+      {
+       "n": 53,
+       "item": "Bourbon Almonds - (P)",
+       "qtd": 27,
+       "preco": 74.0,
+       "total": 1998.0,
+       "pct": 0.004076,
+       "acum": 0.919257,
+       "classe": "B"
+      },
+      {
+       "n": 54,
+       "item": "Margarita",
+       "qtd": 27,
+       "preco": 69.0,
+       "total": 1863.0,
+       "pct": 0.0038,
+       "acum": 0.923057,
+       "classe": "B"
+      },
+      {
+       "n": 55,
+       "item": "Dose Campari 50Ml",
+       "qtd": 35,
+       "preco": 52.0,
+       "total": 1820.0,
+       "pct": 0.003712,
+       "acum": 0.926769,
+       "classe": "B"
+      },
+      {
+       "n": 56,
+       "item": "Gin - Beefeter",
+       "qtd": 2,
+       "preco": 900.0,
+       "total": 1800.0,
+       "pct": 0.003672,
+       "acum": 0.930441,
+       "classe": "B"
+      },
+      {
+       "n": 57,
+       "item": "Flower Gin - (P)",
+       "qtd": 23,
+       "preco": 74.0,
+       "total": 1702.0,
+       "pct": 0.003472,
+       "acum": 0.933913,
+       "classe": "B"
+      },
+      {
+       "n": 58,
+       "item": "Rose W Cole Reserva",
+       "qtd": 5,
+       "preco": 340.0,
+       "total": 1700.0,
+       "pct": 0.003468,
+       "acum": 0.93738,
+       "classe": "B"
+      },
+      {
+       "n": 59,
+       "item": "Gin Com Tanqueray",
+       "qtd": 19,
+       "preco": 89.0,
+       "total": 1691.0,
+       "pct": 0.003449,
+       "acum": 0.94083,
+       "classe": "B"
+      },
+      {
+       "n": 60,
+       "item": "Suco Coral",
+       "qtd": 47,
+       "preco": 35.0,
+       "total": 1645.0,
+       "pct": 0.003355,
+       "acum": 0.944185,
+       "classe": "B"
+      },
+      {
+       "n": 61,
+       "item": "El Nino",
+       "qtd": 21,
+       "preco": 76.0,
+       "total": 1596.0,
+       "pct": 0.003256,
+       "acum": 0.947441,
+       "classe": "B"
+      },
+      {
+       "n": 62,
+       "item": "Adun - (G)",
+       "qtd": 19,
+       "preco": 79.0,
+       "total": 1501.0,
+       "pct": 0.003062,
+       "acum": 0.950502,
+       "classe": "C"
+      },
+      {
+       "n": 63,
+       "item": "Oeste",
+       "qtd": 19,
+       "preco": 69.0,
+       "total": 1311.0,
+       "pct": 0.002674,
+       "acum": 0.953177,
+       "classe": "C"
+      },
+      {
+       "n": 64,
+       "item": "Guarana Antarctica (cód. 96)",
+       "qtd": 87,
+       "preco": 15.0,
+       "total": 1305.0,
+       "pct": 0.002662,
+       "acum": 0.955838,
+       "classe": "C"
+      },
+      {
+       "n": 65,
+       "item": "Agua Tonica",
+       "qtd": 81,
+       "preco": 16.0,
+       "total": 1296.0,
+       "pct": 0.002644,
+       "acum": 0.958482,
+       "classe": "C"
+      },
+      {
+       "n": 66,
+       "item": "Mate De Casa",
+       "qtd": 25,
+       "preco": 49.0,
+       "total": 1225.0,
+       "pct": 0.002499,
+       "acum": 0.960981,
+       "classe": "C"
+      },
+      {
+       "n": 67,
+       "item": "Cosmopolitan",
+       "qtd": 17,
+       "preco": 69.0,
+       "total": 1173.0,
+       "pct": 0.002393,
+       "acum": 0.963373,
+       "classe": "C"
+      },
+      {
+       "n": 68,
+       "item": "Guarana Antarctica (cód. 95)",
+       "qtd": 74,
+       "preco": 15.0,
+       "total": 1110.0,
+       "pct": 0.002264,
+       "acum": 0.965638,
+       "classe": "C"
+      },
+      {
+       "n": 69,
+       "item": "Tto Vista Calma Res",
+       "qtd": 3,
+       "preco": 340.0,
+       "total": 1020.0,
+       "pct": 0.002081,
+       "acum": 0.967718,
+       "classe": "C"
+      },
+      {
+       "n": 70,
+       "item": "Drink Boldro",
+       "qtd": 20,
+       "preco": 49.0,
+       "total": 980.0,
+       "pct": 0.001999,
+       "acum": 0.969717,
+       "classe": "C"
+      },
+      {
+       "n": 71,
+       "item": "Whisky - Bucanas",
+       "qtd": 1,
+       "preco": 900.0,
+       "total": 900.0,
+       "pct": 0.001836,
+       "acum": 0.971553,
+       "classe": "C"
+      },
+      {
+       "n": 72,
+       "item": "Nosso Caju Amigo",
+       "qtd": 13,
+       "preco": 69.0,
+       "total": 897.0,
+       "pct": 0.00183,
+       "acum": 0.973383,
+       "classe": "C"
+      },
+      {
+       "n": 73,
+       "item": "Cuba Pineapple - (D)",
+       "qtd": 14,
+       "preco": 64.0,
+       "total": 896.0,
+       "pct": 0.001828,
+       "acum": 0.97521,
+       "classe": "C"
+      },
+      {
+       "n": 74,
+       "item": "Dose Tanqueray 50Ml",
+       "qtd": 17,
+       "preco": 50.0,
+       "total": 850.0,
+       "pct": 0.001734,
+       "acum": 0.976944,
+       "classe": "C"
+      },
+      {
+       "n": 75,
+       "item": "Bco J De V Pouilly",
+       "qtd": 1,
+       "preco": 780.0,
+       "total": 780.0,
+       "pct": 0.001591,
+       "acum": 0.978535,
+       "classe": "C"
+      },
+      {
+       "n": 76,
+       "item": "Dose Jack Daniel",
+       "qtd": 14,
+       "preco": 55.0,
+       "total": 770.0,
+       "pct": 0.001571,
+       "acum": 0.980106,
+       "classe": "C"
+      },
+      {
+       "n": 77,
+       "item": "Dose Ciroc 50Ml",
+       "qtd": 13,
+       "preco": 55.0,
+       "total": 715.0,
+       "pct": 0.001458,
+       "acum": 0.981564,
+       "classe": "C"
+      },
+      {
+       "n": 78,
+       "item": "Suco Especial De",
+       "qtd": 25,
+       "preco": 28.0,
+       "total": 700.0,
+       "pct": 0.001428,
+       "acum": 0.982992,
+       "classe": "C"
+      },
+      {
+       "n": 79,
+       "item": "Dose Black Label 50Ml",
+       "qtd": 10,
+       "preco": 65.0,
+       "total": 650.0,
+       "pct": 0.001326,
+       "acum": 0.984318,
+       "classe": "C"
+      },
+      {
+       "n": 80,
+       "item": "Pepsi Black 350Ml",
+       "qtd": 43,
+       "preco": 15.0,
+       "total": 645.0,
+       "pct": 0.001316,
+       "acum": 0.985634,
+       "classe": "C"
+      },
+      {
+       "n": 81,
+       "item": "Soda Limonada 350Ml",
+       "qtd": 39,
+       "preco": 15.0,
+       "total": 585.0,
+       "pct": 0.001193,
+       "acum": 0.986827,
+       "classe": "C"
+      },
+      {
+       "n": 82,
+       "item": "Pepsi 350Ml",
+       "qtd": 37,
+       "preco": 15.0,
+       "total": 555.0,
+       "pct": 0.001132,
+       "acum": 0.987959,
+       "classe": "C"
+      },
+      {
+       "n": 83,
+       "item": "Cachaca Premium",
+       "qtd": 8,
+       "preco": 69.0,
+       "total": 552.0,
+       "pct": 0.001126,
+       "acum": 0.989085,
+       "classe": "C"
+      },
+      {
+       "n": 84,
+       "item": "Buchanans Dose",
+       "qtd": 7,
+       "preco": 65.0,
+       "total": 455.0,
+       "pct": 0.000928,
+       "acum": 0.990013,
+       "classe": "C"
+      },
+      {
+       "n": 85,
+       "item": "Dose Seleta Gold 50Ml",
+       "qtd": 10,
+       "preco": 45.0,
+       "total": 450.0,
+       "pct": 0.000918,
+       "acum": 0.990931,
+       "classe": "C"
+      },
+      {
+       "n": 86,
+       "item": "Blood Moon - (D)",
+       "qtd": 7,
+       "preco": 64.0,
+       "total": 448.0,
+       "pct": 0.000914,
+       "acum": 0.991845,
+       "classe": "C"
+      },
+      {
+       "n": 87,
+       "item": "Dose Don Julio",
+       "qtd": 2,
+       "preco": 210.0,
+       "total": 420.0,
+       "pct": 0.000857,
+       "acum": 0.992702,
+       "classe": "C"
+      },
+      {
+       "n": 88,
+       "item": "Dose Beefeater 50Ml",
+       "qtd": 8,
+       "preco": 50.0,
+       "total": 400.0,
+       "pct": 0.000816,
+       "acum": 0.993518,
+       "classe": "C"
+      },
+      {
+       "n": 89,
+       "item": "Bulevardier",
+       "qtd": 5,
+       "preco": 79.0,
+       "total": 395.0,
+       "pct": 0.000806,
+       "acum": 0.994323,
+       "classe": "C"
+      },
+      {
+       "n": 90,
+       "item": "Dose Hendricks 50Ml",
+       "qtd": 5,
+       "preco": 65.0,
+       "total": 325.0,
+       "pct": 0.000663,
+       "acum": 0.994986,
+       "classe": "C"
+      },
+      {
+       "n": 91,
+       "item": "Dose Bacardi Ouro",
+       "qtd": 7,
+       "preco": 45.0,
+       "total": 315.0,
+       "pct": 0.000643,
+       "acum": 0.995629,
+       "classe": "C"
+      },
+      {
+       "n": 92,
+       "item": "Tto Agustinos Res",
+       "qtd": 1,
+       "preco": 290.0,
+       "total": 290.0,
+       "pct": 0.000592,
+       "acum": 0.99622,
+       "classe": "C"
+      },
+      {
+       "n": 93,
+       "item": "Tto Familia Viu Res",
+       "qtd": 2,
+       "preco": 130.0,
+       "total": 260.0,
+       "pct": 0.00053,
+       "acum": 0.996751,
+       "classe": "C"
+      },
+      {
+       "n": 94,
+       "item": "Dose Limoncello",
+       "qtd": 5,
+       "preco": 45.0,
+       "total": 225.0,
+       "pct": 0.000459,
+       "acum": 0.99721,
+       "classe": "C"
+      },
+      {
+       "n": 95,
+       "item": "Dose Pitu Gold 50Ml",
+       "qtd": 5,
+       "preco": 45.0,
+       "total": 225.0,
+       "pct": 0.000459,
+       "acum": 0.997669,
+       "classe": "C"
+      },
+      {
+       "n": 96,
+       "item": "Dose Amarula 50Ml",
+       "qtd": 4,
+       "preco": 55.0,
+       "total": 220.0,
+       "pct": 0.000449,
+       "acum": 0.998117,
+       "classe": "C"
+      },
+      {
+       "n": 97,
+       "item": "Dose Vitoriosa 50Ml",
+       "qtd": 2,
+       "preco": 85.0,
+       "total": 170.0,
+       "pct": 0.000347,
+       "acum": 0.998464,
+       "classe": "C"
+      },
+      {
+       "n": 98,
+       "item": "Stella Artois 330Ml",
+       "qtd": 6,
+       "preco": 22.0,
+       "total": 132.0,
+       "pct": 0.000269,
+       "acum": 0.998733,
+       "classe": "C"
+      },
+      {
+       "n": 99,
+       "item": "Dose Old Parr 50Ml",
+       "qtd": 2,
+       "preco": 65.0,
+       "total": 130.0,
+       "pct": 0.000265,
+       "acum": 0.998998,
+       "classe": "C"
+      },
+      {
+       "n": 100,
+       "item": "Dose Chivas Regal 12",
+       "qtd": 2,
+       "preco": 60.0,
+       "total": 120.0,
+       "pct": 0.000245,
+       "acum": 0.999243,
+       "classe": "C"
+      },
+      {
+       "n": 101,
+       "item": "Dose Havana Club 7",
+       "qtd": 2,
+       "preco": 55.0,
+       "total": 110.0,
+       "pct": 0.000224,
+       "acum": 0.999468,
+       "classe": "C"
+      },
+      {
+       "n": 102,
+       "item": "Sukita Laranja 350Ml",
+       "qtd": 7,
+       "preco": 15.0,
+       "total": 105.0,
+       "pct": 0.000214,
+       "acum": 0.999682,
+       "classe": "C"
+      },
+      {
+       "n": 103,
+       "item": "Dose Tanqueray Ten",
+       "qtd": 1,
+       "preco": 65.0,
+       "total": 65.0,
+       "pct": 0.000133,
+       "acum": 0.999814,
+       "classe": "C"
+      },
+      {
+       "n": 104,
+       "item": "Dose Red Label 50Ml",
+       "qtd": 1,
+       "preco": 55.0,
+       "total": 55.0,
+       "pct": 0.000112,
+       "acum": 0.999927,
+       "classe": "C"
+      },
+      {
+       "n": 105,
+       "item": "Dose Ypioca Branca",
+       "qtd": 2,
+       "preco": 18.0,
+       "total": 36.0,
+       "pct": 7.3e-05,
+       "acum": 1.0,
+       "classe": "C"
+      }
+     ]
+    },
+    "Outros": {
+     "receita": 61443.06,
+     "itens": 23,
+     "A": {
+      "itens": 7,
+      "valor": 48955.0,
+      "pct": 0.796754
+     },
+     "B": {
+      "itens": 3,
+      "valor": 7636.0,
+      "pct": 0.124278
+     },
+     "C": {
+      "itens": 13,
+      "valor": 4852.06,
+      "pct": 0.078968
+     },
+     "itens_lista": [
+      {
+       "n": 1,
+       "item": "Chocolatudo",
+       "qtd": 121,
+       "preco": 88.0,
+       "total": 10648.0,
+       "pct": 0.173299,
+       "acum": 0.173299,
+       "classe": "A"
+      },
+      {
+       "n": 2,
+       "item": "Salada De Camarao",
+       "qtd": 61,
+       "preco": 148.0,
+       "total": 9028.0,
+       "pct": 0.146933,
+       "acum": 0.320231,
+       "classe": "A"
+      },
+      {
+       "n": 3,
+       "item": "Baguete De Atum",
+       "qtd": 53,
+       "preco": 148.0,
+       "total": 7844.0,
+       "pct": 0.127663,
+       "acum": 0.447894,
+       "classe": "A"
+      },
+      {
+       "n": 4,
+       "item": "Mil Folhas De Morango",
+       "qtd": 73,
+       "preco": 98.0,
+       "total": 7154.0,
+       "pct": 0.116433,
+       "acum": 0.564327,
+       "classe": "A"
+      },
+      {
+       "n": 5,
+       "item": "File Mignon Kids",
+       "qtd": 68,
+       "preco": 94.0,
+       "total": 6392.0,
+       "pct": 0.104031,
+       "acum": 0.668359,
+       "classe": "A"
+      },
+      {
+       "n": 6,
+       "item": "Cafe Caps",
+       "qtd": 269,
+       "preco": 15.0,
+       "total": 4035.0,
+       "pct": 0.065671,
+       "acum": 0.734029,
+       "classe": "A"
+      },
+      {
+       "n": 7,
+       "item": "Cheesecake Tropical",
+       "qtd": 47,
+       "preco": 82.0,
+       "total": 3854.0,
+       "pct": 0.062725,
+       "acum": 0.796754,
+       "classe": "A"
+      },
+      {
+       "n": 8,
+       "item": "Salada De Frango",
+       "qtd": 24,
+       "preco": 124.0,
+       "total": 2976.0,
+       "pct": 0.048435,
+       "acum": 0.845189,
+       "classe": "B"
+      },
+      {
+       "n": 9,
+       "item": "Peixe Kids",
+       "qtd": 25,
+       "preco": 94.0,
+       "total": 2350.0,
+       "pct": 0.038247,
+       "acum": 0.883436,
+       "classe": "B"
+      },
+      {
+       "n": 10,
+       "item": "Batata Frita - Extra",
+       "qtd": 77,
+       "preco": 30.0,
+       "total": 2310.0,
+       "pct": 0.037596,
+       "acum": 0.921032,
+       "classe": "B"
+      },
+      {
+       "n": 11,
+       "item": "Hamburguer Com",
+       "qtd": 18,
+       "preco": 124.0,
+       "total": 2232.0,
+       "pct": 0.036326,
+       "acum": 0.957358,
+       "classe": "C"
+      },
+      {
+       "n": 12,
+       "item": "Arroz - Extra",
+       "qtd": 39,
+       "preco": 30.0,
+       "total": 1170.0,
+       "pct": 0.019042,
+       "acum": 0.9764,
+       "classe": "C"
+      },
+      {
+       "n": 13,
+       "item": "Farofa - Extra",
+       "qtd": 11,
+       "preco": 30.0,
+       "total": 330.0,
+       "pct": 0.005371,
+       "acum": 0.981771,
+       "classe": "C"
+      },
+      {
+       "n": 14,
+       "item": "Chips - Extra",
+       "qtd": 10,
+       "preco": 30.0,
+       "total": 300.0,
+       "pct": 0.004883,
+       "acum": 0.986653,
+       "classe": "C"
+      },
+      {
+       "n": 15,
+       "item": "Peixe Grelhado - (Guia)",
+       "qtd": 6,
+       "preco": 49.9,
+       "total": 299.4,
+       "pct": 0.004873,
+       "acum": 0.991526,
+       "classe": "C"
+      },
+      {
+       "n": 16,
+       "item": "Pure - Extra",
+       "qtd": 4,
+       "preco": 30.0,
+       "total": 120.0,
+       "pct": 0.001953,
+       "acum": 0.993479,
+       "classe": "C"
+      },
+      {
+       "n": 17,
+       "item": "Baguete De Atum -",
+       "qtd": 2,
+       "preco": 49.9,
+       "total": 99.8,
+       "pct": 0.001624,
+       "acum": 0.995103,
+       "classe": "C"
+      },
+      {
+       "n": 18,
+       "item": "Legumes - Extra",
+       "qtd": 3,
+       "preco": 30.0,
+       "total": 90.0,
+       "pct": 0.001465,
+       "acum": 0.996568,
+       "classe": "C"
+      },
+      {
+       "n": 19,
+       "item": "Feijao - Extra",
+       "qtd": 2,
+       "preco": 30.0,
+       "total": 60.0,
+       "pct": 0.000977,
+       "acum": 0.997545,
+       "classe": "C"
+      },
+      {
+       "n": 20,
+       "item": "Cafe Caps Descaf",
+       "qtd": 3,
+       "preco": 17.0,
+       "total": 51.0,
+       "pct": 0.00083,
+       "acum": 0.998375,
+       "classe": "C"
+      },
+      {
+       "n": 21,
+       "item": "Rigatoni De Beterraba",
+       "qtd": 1,
+       "preco": 49.9,
+       "total": 49.9,
+       "pct": 0.000812,
+       "acum": 0.999187,
+       "classe": "C"
+      },
+      {
+       "n": 22,
+       "item": "Salada Vegetariana",
+       "qtd": 1,
+       "preco": 49.9,
+       "total": 49.9,
+       "pct": 0.000812,
+       "acum": 0.999999,
+       "classe": "C"
+      },
+      {
+       "n": 23,
+       "item": "Agua Sistema",
+       "qtd": 6,
+       "preco": 0.01,
+       "total": 0.06,
+       "pct": 1e-06,
+       "acum": 1.0,
+       "classe": "C"
+      }
+     ]
+    },
+    "Taxa de rolha": {
+     "receita": 4800.0,
+     "itens": 1,
+     "A": {
+      "itens": 1,
+      "valor": 4800.0,
+      "pct": 1.0
+     },
+     "B": {
+      "itens": 0,
+      "valor": 0.0,
+      "pct": 0.0
+     },
+     "C": {
+      "itens": 0,
+      "valor": 0.0,
+      "pct": 0.0
+     },
+     "itens_lista": [
+      {
+       "n": 1,
+       "item": "Taxa De Rolha",
+       "qtd": 32,
+       "preco": 150.0,
+       "total": 4800.0,
+       "pct": 1.0,
+       "acum": 1.0,
+       "classe": "A"
+      }
+     ]
+    },
+    "Aluguel de espaço": {
+     "receita": 1500.0,
+     "itens": 1,
+     "A": {
+      "itens": 1,
+      "valor": 1500.0,
+      "pct": 1.0
+     },
+     "B": {
+      "itens": 0,
+      "valor": 0.0,
+      "pct": 0.0
+     },
+     "C": {
+      "itens": 0,
+      "valor": 0.0,
+      "pct": 0.0
+     },
+     "itens_lista": [
+      {
+       "n": 1,
+       "item": "Reserva Lounge",
+       "qtd": 1,
+       "preco": 1500.0,
+       "total": 1500.0,
+       "pct": 1.0,
+       "acum": 1.0,
+       "classe": "A"
+      }
+     ]
+    }
+   },
+   "abc_desconto": 93820.78,
+   "produtos": 1022029.28,
+   "fonte_abc": "Itens Vendidos Sintético, Curva Abc (Backup), do 3LM, emitido em 18/12/2026, a preço de tabela, menos o desconto dado no salão",
+   "fonte": "Extrato de Vendas Detalhado da GetNet pela data da venda (cartão e PIX) mais o dinheiro do fundo fixo.",
+   "fonte_hora": "Extrato de Vendas Detalhado da GetNet, pela hora do pagamento",
+   "nota_hora": "em novembro a hora é a do pagamento na maquininha, e não a do pedido, que é a de setembro e outubro: quem almoça e paga depois das 16h conta no fim de dia. Os meses não se comparam"
   }
  },
  "taxas": {
@@ -6529,6 +8974,89 @@
     "base": 0.0,
     "pc": 0
    }
+  },
+  "2026-11": {
+   "cartao": {
+    "bruto": 999768.85,
+    "taxa": 11426.73,
+    "pc": 1.143,
+    "n": 1942
+   },
+   "pix": {
+    "bruto": 107355.78,
+    "n": 261
+   },
+   "linhas": [
+    {
+     "bandeira": "Visa",
+     "modalidade": "Crédito",
+     "n": 738,
+     "bruto": 404056.11,
+     "taxa": 4242.63,
+     "pc": 1.05,
+     "ticket": 547.5
+    },
+    {
+     "bandeira": "Mastercard",
+     "modalidade": "Crédito",
+     "n": 746,
+     "bruto": 400231.1,
+     "taxa": 4402.63,
+     "pc": 1.1,
+     "ticket": 536.5
+    },
+    {
+     "bandeira": "Mastercard",
+     "modalidade": "Débito",
+     "n": 220,
+     "bruto": 73931.8,
+     "taxa": 694.97,
+     "pc": 0.94,
+     "ticket": 336.05
+    },
+    {
+     "bandeira": "Visa",
+     "modalidade": "Débito",
+     "n": 118,
+     "bruto": 51359.15,
+     "taxa": 457.09,
+     "pc": 0.89,
+     "ticket": 435.25
+    },
+    {
+     "bandeira": "Amex",
+     "modalidade": "Crédito",
+     "n": 69,
+     "bruto": 47768.14,
+     "taxa": 1218.11,
+     "pc": 2.55,
+     "ticket": 692.29
+    },
+    {
+     "bandeira": "Elo",
+     "modalidade": "Crédito",
+     "n": 43,
+     "bruto": 20224.43,
+     "taxa": 374.17,
+     "pc": 1.85,
+     "ticket": 470.34
+    },
+    {
+     "bandeira": "Elo",
+     "modalidade": "Débito",
+     "n": 8,
+     "bruto": 2198.12,
+     "taxa": 37.13,
+     "pc": 1.689,
+     "ticket": 274.77
+    }
+   ],
+   "antecipacao": {
+    "custo": 13589.58,
+    "base": 0.0,
+    "pc": 0,
+    "na_taxa": 25016.31
+   }
   }
  },
  "receita": {
@@ -6762,15 +9290,15 @@
    "abertura": [
     [
      "A&B",
-     941282.23
+     977341.43
     ],
     [
      "Taxa de servico",
      120579.21
     ],
     [
-     "Couvert e taxa de rolha",
-     80747.05
+     "Couvert, rolha e reserva do lounge",
+     44687.85
     ]
    ],
    "desconto": 98141.64,
@@ -6797,7 +9325,7 @@
      "mede": "Tudo que a casa vendeu no mês: cardápio, taxa de serviço, couvert e rolha.",
      "fora": "Nada — é o escopo completo. É esta a receita bruta da DRE.",
      "fonte": "Extração bruta do 3LM, relatório \"Vendas Por Funcionário (Backup)\", 2.869 itens",
-     "conta_rot": "As quatro linhas do 3LM que somam o bruto",
+     "conta_rot": "As linhas do 3LM que somam o bruto",
      "conta": [
       [
        "A&B — cardápio",
@@ -6972,7 +9500,7 @@
      "mede": "Tudo que a casa vendeu no mês: cardápio, taxa de serviço, couvert e rolha.",
      "fora": "Nada — é o escopo completo. É esta a receita bruta da DRE.",
      "fonte": "Extração bruta do 3LM, relatório \"Vendas Por Funcionário (Backup)\", 15.837 itens",
-     "conta_rot": "As quatro linhas do 3LM que somam o bruto",
+     "conta_rot": "As linhas do 3LM que somam o bruto",
      "conta": [
       [
        "A&B — cardápio",
@@ -7071,8 +9599,8 @@
       ],
       [
        "Entrada",
-       275901.28,
-       "19 itens"
+       259180.44,
+       "17 itens"
       ],
       [
        "Prato Principal",
@@ -7083,6 +9611,11 @@
        "Outros",
        43272.55,
        "10 itens"
+      ],
+      [
+       "Couvert",
+       16720.84,
+       "2 itens"
       ],
       [
        "Taxa de rolha",
@@ -7248,7 +9781,7 @@
      "mede": "Tudo que a casa vendeu no mês: cardápio, taxa de serviço, couvert e rolha.",
      "fora": "Nada — é o escopo completo. É esta a receita bruta da DRE.",
      "fonte": "Extração bruta do 3LM, relatório \"Vendas Por Funcionário (Backup)\", 18.714 itens",
-     "conta_rot": "As quatro linhas do 3LM que somam o bruto",
+     "conta_rot": "As linhas do 3LM que somam o bruto",
      "conta": [
       [
        "A&B — cardápio",
@@ -7362,8 +9895,8 @@
       ],
       [
        "Entrada",
-       305483.8,
-       "16 itens"
+       263016.93,
+       "15 itens"
       ],
       [
        "Prato Principal",
@@ -7374,6 +9907,11 @@
        "Outros",
        57410.74,
        "14 itens"
+      ],
+      [
+       "Couvert",
+       42466.87,
+       "1 itens"
       ],
       [
        "Taxa de rolha",
@@ -7395,6 +9933,31 @@
      "fonte": "Relatório \"Vendas Por Tipo de Pagamento\" do 3LM, dia a dia. Veio como imagem e foi transcrito: as 7 formas e os 31 dias somam, cada um por si, o Total Geral do mês.",
      "conta_rot": "Os dias do mês",
      "conta": []
+    },
+    {
+     "n": "Faturamento por horário",
+     "v": 1166157.32,
+     "mede": "Produto vendido, distribuído pelas faixas de horário.",
+     "fora": "A taxa de serviço.",
+     "fonte": "Relatório de faturamento por horário do 3LM. Cada faixa vem arredondada ao real inteiro na origem.",
+     "conta_rot": "Os turnos",
+     "conta": [
+      [
+       "Antes do almoço",
+       56594.29,
+       "4.9% do que tem hora registrada"
+      ],
+      [
+       "Almoço e tarde",
+       702001.02,
+       "60.2% do que tem hora registrada"
+      ],
+      [
+       "Fim de tarde e noite",
+       407562.01,
+       "34.9% do que tem hora registrada"
+      ]
+     ]
     }
    ],
    "ponte": [
@@ -7445,6 +10008,243 @@
      "v": 1131846.82,
      "t": "res",
      "nota": "fecha no centavo"
+    },
+    {
+     "rot": "Curva ABC",
+     "v": 1067009.32,
+     "t": "base",
+     "nota": ""
+    },
+    {
+     "rot": "(−) dias ausentes no relatório de horário",
+     "v": 0,
+     "t": "mid",
+     "nota": ""
+    },
+    {
+     "rot": "≈ Faturamento por horário",
+     "v": 1166157.32,
+     "t": "res2",
+     "nota": "resíduo de R$ 99.148,00 (8,31% do mês) — o relatório arredonda cada faixa ao real inteiro na origem"
+    }
+   ]
+  },
+  "2026-11": {
+   "linhas": [
+    {
+     "n": "Receita bruta",
+     "v": 1142608.49,
+     "oficial": true,
+     "mede": "Tudo que a casa vendeu no mês: cardápio, taxa de serviço, couvert e rolha.",
+     "fora": "Nada — é o escopo completo. É esta a receita bruta da DRE.",
+     "fonte": "Relatório \"Vendas por Categoria\" do 3LM, líquido do desconto, 17.729 itens",
+     "conta_rot": "As linhas do 3LM que somam o bruto",
+     "conta": [
+      [
+       "A&B — cardápio",
+       977341.43,
+       "comida e bebida do cardápio, já líquido do desconto dado no salão"
+      ],
+      [
+       "Taxa de serviço",
+       120579.21,
+       "item do PDV, código 100000, lançado no funcionário 0 SERVICO"
+      ],
+      [
+       "Couvert, rolha e reserva do lounge",
+       44687.85,
+       "uma categoria só no 3LM: 1.150 couverts, 32 rolhas e 1 reserva"
+      ]
+     ]
+    },
+    {
+     "n": "Como o cliente pagou",
+     "v": 1156492.33,
+     "mede": "A mesma venda do bruto, somada por forma de pagamento.",
+     "fora": "A soma das formas fica R$ 13.883,84 acima do bruto do 3LM — 1,22% do mês.",
+     "fonte": "Extrato de Vendas Detalhado da GetNet por data da venda, mais os títulos de FUNDO FIXO no Omie",
+     "conta_rot": "As formas de pagamento do mês",
+     "conta": [
+      [
+       "Cartão de crédito à vista",
+       872279.78,
+       ""
+      ],
+      [
+       "Cartão de débito",
+       127489.07,
+       ""
+      ],
+      [
+       "PIX",
+       107355.78,
+       ""
+      ],
+      [
+       "Dinheiro (fundo fixo)",
+       49367.7,
+       ""
+      ]
+     ]
+    },
+    {
+     "n": "Venda cartão e PIX",
+     "v": 1107124.63,
+     "mede": "Só o que passou pela maquininha.",
+     "fora": "O dinheiro — R$ 49.367,70 do fundo fixo.",
+     "fonte": "Extrato de Vendas Detalhado da GetNet. Confere com o bruto da adquirente no centavo: cartão R$ 999.768,85 em 1.942 vendas mais PIX R$ 107.355,78 em 261 recebimentos.",
+     "conta_rot": "As formas de pagamento, sem o dinheiro",
+     "conta": [
+      [
+       "Cartão de crédito à vista",
+       872279.78,
+       ""
+      ],
+      [
+       "Cartão de débito",
+       127489.07,
+       ""
+      ],
+      [
+       "PIX",
+       107355.78,
+       ""
+      ]
+     ]
+    },
+    {
+     "n": "Curva ABC",
+     "v": 1022029.28,
+     "mede": "Só o que saiu da cozinha e do bar: produto vendido, item a item.",
+     "fora": "A taxa de serviço inteira — R$ 120.579,21. Taxa de serviço não é produto.",
+     "fonte": "Itens Vendidos Sintético, Curva Abc (Backup), do 3LM, emitido em 18/12/2026, a preço de tabela, menos o desconto dado no salão",
+     "conta_rot": "As categorias do cardápio",
+     "conta": [
+      [
+       "Bebida",
+       490246.0,
+       "105 itens"
+      ],
+      [
+       "Entrada",
+       287913.0,
+       "28 itens"
+      ],
+      [
+       "Prato Principal",
+       230528.0,
+       "22 itens"
+      ],
+      [
+       "Outros",
+       61443.06,
+       "23 itens"
+      ],
+      [
+       "Couvert",
+       39420.0,
+       "1 itens"
+      ],
+      [
+       "Taxa de rolha",
+       4800.0,
+       "1 itens"
+      ],
+      [
+       "Aluguel de espaço",
+       1500.0,
+       "1 itens"
+      ],
+      [
+       "(−) desconto dado no salão",
+       -93820.78,
+       "a curva do mês vem a preço de tabela"
+      ]
+     ]
+    },
+    {
+     "n": "Venda dia a dia",
+     "v": 1156492.33,
+     "mede": "O que o cliente pagou, somado pela data da venda — 30 dias.",
+     "fora": "A soma das formas fica R$ 13.883,84 acima do bruto do 3LM — 1,22% do mês.",
+     "fonte": "Extrato de Vendas Detalhado da GetNet pela data da venda (cartão e PIX) mais o dinheiro do fundo fixo.",
+     "conta_rot": "Os dias do mês",
+     "conta": []
+    },
+    {
+     "n": "Faturamento por horário",
+     "v": 1107124.63,
+     "mede": "Cartão e PIX, pela hora em que o cliente pagou.",
+     "fora": "O dinheiro — R$ 49.367,70 do fundo fixo, sem hora registrada.",
+     "fonte": "Extrato de Vendas Detalhado da GetNet, pela hora do pagamento",
+     "conta_rot": "Os turnos",
+     "conta": [
+      [
+       "Antes do almoço",
+       11419.17,
+       "1,0% do que tem hora registrada"
+      ],
+      [
+       "Almoço e tarde",
+       414571.19,
+       "37,5% do que tem hora registrada"
+      ],
+      [
+       "Fim de tarde e noite",
+       681134.27,
+       "61,5% do que tem hora registrada"
+      ]
+     ]
+    }
+   ],
+   "ponte": [
+    {
+     "rot": "Receita bruta",
+     "v": 1142608.49,
+     "t": "base",
+     "nota": ""
+    },
+    {
+     "rot": "(−) taxa de serviço",
+     "v": -120579.21,
+     "t": "mid",
+     "nota": ""
+    },
+    {
+     "rot": "= Curva ABC",
+     "v": 1022029.28,
+     "t": "res",
+     "nota": "fecha no centavo"
+    },
+    {
+     "rot": "Receita bruta",
+     "v": 1142608.49,
+     "t": "base",
+     "nota": ""
+    },
+    {
+     "rot": "(+) resíduo de reconciliação da forma de pagamento",
+     "v": 13883.84,
+     "t": "mid",
+     "nota": ""
+    },
+    {
+     "rot": "= Como o cliente pagou",
+     "v": 1156492.33,
+     "t": "res",
+     "nota": "fecha no centavo"
+    },
+    {
+     "rot": "(−) dinheiro do fundo fixo",
+     "v": -49367.7,
+     "t": "mid",
+     "nota": ""
+    },
+    {
+     "rot": "= Venda cartão e PIX",
+     "v": 1107124.63,
+     "t": "res",
+     "nota": "fecha no centavo — e igual ao bruto da adquirente"
     }
    ]
   }
@@ -41536,7 +44336,7 @@
       "OR": 14346.74,
       "NEUTRO": 46587.6,
       "8": -36209.8,
-      "5": -147068.07,
+      "5": -131775.57,
       "4": -386964.03999999986,
       "6": -307795.77999999985,
       "11": -21340.34,
@@ -41565,7 +44365,7 @@
       "11|Equipamentos e mobiliário": -11850.0,
       "5|Diversos de operação": -1725.0,
       "8|Contabilidade, jurídico e consultorias": -21353.010000000002,
-      "5|Alojamento e ajuda de custo para moradia": -73321.67,
+      "5|Alojamento e ajuda de custo para moradia": -58029.17,
       "4|Frete de insumos de alimentos e bebidas": -59251.129999999976,
       "5|Aluguel de máquinas e equipamentos": -531.9,
       "4|Gelo e gases": -6495.0,
@@ -41632,7 +44432,7 @@
       "11|Equipamentos e mobiliário": 3,
       "5|Diversos de operação": 2,
       "8|Contabilidade, jurídico e consultorias": 8,
-      "5|Alojamento e ajuda de custo para moradia": 18,
+      "5|Alojamento e ajuda de custo para moradia": 17,
       "4|Frete de insumos de alimentos e bebidas": 39,
       "5|Aluguel de máquinas e equipamentos": 1,
       "4|Gelo e gases": 13,
@@ -45824,17 +48624,6 @@
        "",
        "15/11/2026",
        "001/001"
-      ],
-      [
-       "5|Alojamento e ajuda de custo para moradia",
-       "30/11/2026",
-       -15292.5,
-       "CICERO VITAL NUNES",
-       "",
-       "",
-       "",
-       "15/11/2027",
-       "011/012"
       ],
       [
        "5|Alojamento e ajuda de custo para moradia",
@@ -53434,11 +56223,11 @@
      "fat": {
       "valor": 1142608.49,
       "fonte": "3LM",
-      "detalhe": "Relatorio 'Vendas por Categoria' do 3LM, 01 a 30/11/2026, com faturamento, emitido em 18/12/2026: 17.729 itens, liquido de desconto. Curva ABC do mesmo mes: bruto R$ 1.240.750,13, desconto R$ 98.141,64. A categoria TAXA DE ROLHA do relatorio traz junto o item COUVERT (99997); como o relatorio so da o liquido por categoria, couvert e rolha entram numa linha so.",
+      "detalhe": "Relatorio 'Vendas por Categoria' do 3LM, 01 a 30/11/2026, com faturamento, emitido em 18/12/2026: 17.729 itens, liquido de desconto. Curva ABC do mesmo mes: bruto R$ 1.240.750,13, desconto R$ 98.141,64. A categoria TAXA DE ROLHA do relatorio traz o COUVERT (99997), a rolha e a reserva do lounge, e a categoria COUVERT (430 unidades) e comida: esta em A&B.",
       "abertura": {
-       "A&B": 941282.23,
+       "A&B": 977341.43,
        "Taxa de servico": 120579.21,
-       "Couvert e taxa de rolha": 80747.05
+       "Couvert, rolha e reserva do lounge": 44687.85
       },
       "desconto": 98141.64,
       "itens": 17729
