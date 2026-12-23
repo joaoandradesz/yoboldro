@@ -1125,8 +1125,8 @@ function kpis(){
     'no período: '+brl(-qT)],
    ['Aporte no mês',brl(apo),'entrada de sócio','no período: '+brl(aT)],
    ['Receita no mês',brl(rec),'reembolso e outras receitas','não é venda de salão'],
-   ['Dinheiro em caixa',brl(s.fim),'conta corrente mais aplicação',
-    cus?('dá para '+(s.fim/-cus).toFixed(1).replace('.',',')+' mês de estrutura'):''],
+   ['Dinheiro em caixa',brl(s.fim),parcial()&&s.fim<0?'saldo do Omie, não do banco: faltam lançamentos do mês':'conta corrente mais aplicação',
+    cus&&s.fim>=0?('dá para '+(s.fim/-cus).toFixed(1).replace('.',',')+' mês de estrutura'):''],
    ['Share por turno',emC('a YO não fatura: a venda está no CNPJ da Boldró'),'','']
   ].map(card).join('');
  }
@@ -1161,8 +1161,8 @@ function kpis(){
   ['Geração de caixa operacional',brl(gco),'entrou menos saiu na operação, pelo extrato',
    'investimento e aporte ficam fora · caixa do mês: '+brl(s.fim-s.ini)],
   pgtoCard(), contasCard(),
-  ['Dinheiro em caixa',brl(s.fim),'no banco e no fundo fixo ao fim do mês',
-   (fixo&&MES>=ABERTURA)?('dá para '+(s.fim/fixo).toFixed(1).replace('.',',')+' mês de casa aberta'):''],
+  ['Dinheiro em caixa',brl(s.fim),parcial()&&s.fim<0?'saldo do Omie, não do banco: faltam lançamentos do mês':'no banco e no fundo fixo ao fim do mês',
+   (fixo&&MES>=ABERTURA&&s.fim>=0)?('dá para '+(s.fim/fixo).toFixed(1).replace('.',',')+' mês de casa aberta'):''],
   turnoCard(), diaForteCard()
  ].map(card).join('')+notaEbitdaCmv();
 }
@@ -2462,7 +2462,7 @@ def ressalva():
             q.append('%d lan&ccedil;amentos em %d dias na %s' % (len(it), dias, nome))
         if m in (D.get('parciais') or []):
             bloco_out += ('<b>%s incompleto e n&atilde;o auditado &mdash; classifica&ccedil;&otilde;es podem mudar.</b> '
-                          % {'2026-11': 'Novembro/26'}.get(m, D['meses_nome'][m]))
+                          % {'2026-11': 'Novembro/26', '2026-12': 'Dezembro/26'}.get(m, D['meses_nome'][m]))
         bloco_out += ('<b>%s entra apenas no fluxo de caixa</b>: %s. O resultado por '
                       'compet&ecirc;ncia do m&ecirc;s entra quando a carga e a concilia&ccedil;&atilde;o fecharem. '
                       % (D['meses_nome'][m], ' e '.join(q)))
@@ -2483,9 +2483,10 @@ def ressalva():
                     bloco_out += ('<b>O saldo de %s da %s &eacute; o do Omie, n&atilde;o do banco, e sai negativo, em %s.</b> '
                                   'Conta varrida n&atilde;o fica negativa: o n&uacute;mero mostra o que '
                                   'ainda n&atilde;o foi lan&ccedil;ado. At&eacute; a data entraram <b>%s de recebimentos</b> no '
-                                  'sistema; o restante das entradas &eacute; transfer&ecirc;ncia entre contas. Os cr&eacute;ditos '
-                                  'de cart&atilde;o do m&ecirc;s ainda n&atilde;o foram lan&ccedil;ados. '
-                                  % (D['meses_nome'][m], nome, brlpt(sd['fim']), brlpt(rec)))
+                                  'sistema; o restante das entradas &eacute; transfer&ecirc;ncia entre contas. %s'
+                                  % (D['meses_nome'][m], nome, brlpt(sd['fim']), brlpt(rec),
+                                     'Os cr&eacute;ditos de cart&atilde;o do m&ecirc;s ainda n&atilde;o foram '
+                                     'lan&ccedil;ados. ' if emp == 'boldro' else ''))
 
     dias_ago = (D.get('dias') or {}).get(MESES[0])
     return (
