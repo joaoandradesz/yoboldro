@@ -1,0 +1,2542 @@
+{
+"cartao_yo": [
+{
+"fatura": "01/10/2026",
+"cat": "11|Investimentos diversos",
+"total": 22032.81,
+"em": [
+[
+"comp",
+"2026-10"
+],
+[
+"caixa",
+"2026-10"
+]
+],
+"itens": [
+[
+"25/07",
+"GOL 2/2",
+430.54
+],
+[
+"27/07",
+"GOL 2/2",
+1150.57
+],
+[
+"29/07",
+"AZUL 2/2",
+1163.31
+],
+[
+"30/07",
+"Mercado Livre notebook 2/10",
+1080.15
+],
+[
+"11/08",
+"Mercado Livre JRAT 2/2",
+2990.83
+],
+[
+"11/08",
+"Mercado Livre JRAT 2/2",
+19.95
+],
+[
+"23/08",
+"Uber",
+96.6
+],
+[
+"24/08",
+"99",
+4.5
+],
+[
+"25/08",
+"99",
+3.4
+],
+[
+"26/08",
+"99",
+4.0
+],
+[
+"26/08",
+"99",
+3.7
+],
+[
+"31/08",
+"99",
+23.11
+],
+[
+"02/09",
+"Google Workspace",
+699.24
+],
+[
+"03/09",
+"Starlink",
+249.0
+],
+[
+"03/09",
+"Spotify",
+490.0
+],
+[
+"03/09",
+"Starlink",
+249.0
+],
+[
+"03/09",
+"Starlink",
+249.0
+],
+[
+"04/09",
+"Starlink",
+249.0
+],
+[
+"07/09",
+"Pousada Zé Maria (hospedagem)",
+360.96
+],
+[
+"08/09",
+"AZUL",
+1551.08
+],
+[
+"08/09",
+"Mercado Livre",
+141.52
+],
+[
+"09/09",
+"GOL",
+861.08
+],
+[
+"10/09",
+"AZUL",
+521.2
+],
+[
+"11/09",
+"Mercado Livre",
+1105.87
+],
+[
+"11/09",
+"99",
+4.2
+],
+[
+"11/09",
+"Mercado Livre Cleannewstor",
+1799.99
+],
+[
+"12/09",
+"AZUL",
+525.54
+],
+[
+"12/09",
+"AZUL",
+521.2
+],
+[
+"12/09",
+"Mercado Livre (estorno)",
+-53.89
+],
+[
+"13/09",
+"Mercado Livre (estorno)",
+-373.5
+],
+[
+"14/09",
+"Mercado Livre",
+311.59
+],
+[
+"14/09",
+"Mercado Livre",
+321.79
+],
+[
+"15/09",
+"Mercado Livre Cleannews",
+100.0
+],
+[
+"16/09",
+"AZUL",
+525.55
+],
+[
+"16/09",
+"Starlink",
+249.0
+],
+[
+"16/09",
+"AZUL",
+525.54
+],
+[
+"17/09",
+"Mercado Livre",
+2177.99
+],
+[
+"17/09",
+"AZUL",
+521.2
+],
+[
+"18/09",
+"AZUL",
+525.54
+],
+[
+"18/09",
+"Starlink",
+17.4
+],
+[
+"18/09",
+"GOL",
+426.2
+],
+[
+"18/09",
+"Starlink",
+249.0
+],
+[
+"18/09",
+"Anuidade 10/12",
+38.66
+],
+[
+"19/09",
+"AZUL",
+521.2
+],
+[
+"20/09",
+"Mercado Livre (estorno)",
+-599.0
+]
+]
+},
+{
+"fatura": "01/11/2026",
+"cat": "11|Equipamentos e mobiliário",
+"total": 1835.15,
+"em": [
+[
+"comp",
+"2026-10"
+],
+[
+"caixa",
+"2026-11"
+]
+],
+"itens": [
+[
+"30/07",
+"Mercado Livre notebook 3/10",
+1080.15
+],
+[
+"21/09",
+"Mercado Livre antena Starlink Mini",
+755.0
+]
+]
+},
+{
+"fatura": "01/11/2026",
+"cat": "8|Telefonia e internet",
+"total": 1905.2,
+"em": [
+[
+"comp",
+"2026-10"
+],
+[
+"caixa",
+"2026-11"
+]
+],
+"itens": [
+[
+"21/09",
+"Starlink",
+124.5
+],
+[
+"21/09",
+"Starlink",
+747.0
+],
+[
+"24/09",
+"Starlink",
+249.0
+],
+[
+"01/10",
+"Starlink",
+249.0
+],
+[
+"03/10",
+"Starlink",
+142.83
+],
+[
+"03/10",
+"Starlink",
+143.87
+],
+[
+"16/10",
+"Starlink",
+249.0
+]
+]
+},
+{
+"fatura": "01/11/2026",
+"cat": "6|Passagens aéreas da equipe",
+"total": 9680.46,
+"em": [
+[
+"comp",
+"2026-10"
+],
+[
+"caixa",
+"2026-11"
+]
+],
+"itens": [
+[
+"21/09",
+"AZUL",
+525.54
+],
+[
+"21/09",
+"AZUL",
+406.2
+],
+[
+"23/09",
+"AZUL",
+721.2
+],
+[
+"23/09",
+"AZUL",
+300.0
+],
+[
+"23/09",
+"AZUL",
+421.2
+],
+[
+"25/09",
+"AZUL",
+771.2
+],
+[
+"25/09",
+"AZUL",
+775.54
+],
+[
+"27/09",
+"GOL",
+430.54
+],
+[
+"30/09",
+"AZUL",
+521.2
+],
+[
+"05/10",
+"AZUL",
+521.2
+],
+[
+"09/10",
+"AZUL",
+362.2
+],
+[
+"11/10",
+"AZUL",
+1576.62
+],
+[
+"14/10",
+"AZUL",
+775.54
+],
+[
+"17/10",
+"AZUL",
+1051.08
+],
+[
+"17/10",
+"AZUL",
+521.2
+]
+]
+},
+{
+"fatura": "01/11/2026",
+"cat": "13|Pagamento indevido / a maior",
+"total": 188.17,
+"em": [
+[
+"comp",
+"2026-10"
+],
+[
+"caixa",
+"2026-11"
+]
+],
+"itens": [
+[
+"28/09",
+"99",
+3.0
+],
+[
+"28/09",
+"99",
+20.9
+],
+[
+"30/09",
+"99",
+4.4
+],
+[
+"06/10",
+"99",
+2.42
+],
+[
+"07/10",
+"99",
+8.2
+],
+[
+"08/10",
+"99",
+12.9
+],
+[
+"08/10",
+"99",
+2.94
+],
+[
+"09/10",
+"99",
+5.5
+],
+[
+"10/10",
+"99",
+14.7
+],
+[
+"12/10",
+"99",
+22.7
+],
+[
+"12/10",
+"99",
+13.14
+],
+[
+"14/10",
+"99",
+3.76
+],
+[
+"14/10",
+"99",
+9.7
+],
+[
+"19/10",
+"99",
+13.25
+],
+[
+"19/10",
+"99",
+16.2
+],
+[
+"19/10",
+"99",
+22.86
+],
+[
+"19/10",
+"99",
+8.0
+],
+[
+"20/10",
+"99",
+3.6
+]
+]
+},
+{
+"fatura": "01/11/2026",
+"cat": "8|Sistemas",
+"total": 899.8,
+"em": [
+[
+"comp",
+"2026-10"
+],
+[
+"caixa",
+"2026-11"
+]
+],
+"itens": [
+[
+"01/10",
+"Google Workspace",
+899.8
+]
+]
+},
+{
+"fatura": "01/11/2026",
+"cat": "8|Outras despesas administrativas",
+"total": 194.97,
+"em": [
+[
+"comp",
+"2026-10"
+],
+[
+"caixa",
+"2026-11"
+]
+],
+"itens": [
+[
+"08/10",
+"Serasa Experian",
+64.99
+],
+[
+"08/10",
+"Serasa Experian",
+64.99
+],
+[
+"08/10",
+"Serasa Experian",
+64.99
+]
+]
+},
+{
+"fatura": "01/11/2026",
+"cat": "5|Limpeza e descartáveis",
+"total": 102.99,
+"em": [
+[
+"comp",
+"2026-10"
+],
+[
+"caixa",
+"2026-11"
+]
+],
+"itens": [
+[
+"09/10",
+"Mercado Livre kit limpa telas",
+102.99
+]
+]
+},
+{
+"fatura": "01/11/2026",
+"cat": "3|Taxa de cartão crédito",
+"total": 38.66,
+"em": [
+[
+"comp",
+"2026-10"
+],
+[
+"caixa",
+"2026-11"
+]
+],
+"itens": [
+[
+"20/10",
+"Anuidade 11/12",
+38.66
+]
+]
+},
+{
+"fatura": "01/12/2026",
+"cat": "11|Equipamentos e mobiliário",
+"total": 9095.42,
+"em": [
+[
+"comp",
+"2026-11"
+],
+[
+"caixa",
+"2026-12"
+]
+],
+"itens": [
+[
+"30/07",
+"Mercado Livre notebook 4/10",
+1080.15
+],
+[
+"27/10",
+"Mercado Livre (produto a identificar)",
+4140.47
+],
+[
+"29/10",
+"Mercado Livre (produto a identificar)",
+1090.68
+],
+[
+"03/11",
+"Mercado Livre (produto a identificar)",
+607.23
+],
+[
+"05/11",
+"Mercado Livre (produto a identificar) 1/2",
+717.26
+],
+[
+"10/11",
+"Mercado Livre (produto a identificar)",
+229.63
+],
+[
+"10/11",
+"Mercado Livre (produto a identificar)",
+1230.0
+]
+]
+},
+{
+"fatura": "01/12/2026",
+"cat": "13|Pagamento indevido / a maior",
+"total": 23.58,
+"em": [
+[
+"comp",
+"2026-11"
+],
+[
+"caixa",
+"2026-12"
+]
+],
+"itens": [
+[
+"21/10",
+"99",
+3.68
+],
+[
+"21/10",
+"99",
+8.73
+],
+[
+"05/11",
+"99",
+3.7
+],
+[
+"09/11",
+"99",
+7.47
+]
+]
+},
+{
+"fatura": "01/12/2026",
+"cat": "8|Telefonia e internet",
+"total": 1992.0,
+"em": [
+[
+"comp",
+"2026-11"
+],
+[
+"caixa",
+"2026-12"
+]
+],
+"itens": [
+[
+"21/10",
+"Starlink",
+249.0
+],
+[
+"21/10",
+"Starlink",
+1245.0
+],
+[
+"24/10",
+"Starlink",
+249.0
+],
+[
+"01/11",
+"Starlink",
+249.0
+]
+]
+},
+{
+"fatura": "01/12/2026",
+"cat": "6|ISS | Permanência",
+"total": 634.76,
+"em": [
+[
+"comp",
+"2026-11"
+],
+[
+"caixa",
+"2026-12"
+]
+],
+"itens": [
+[
+"21/10",
+"Autarquia Territorial (TPA)",
+423.17
+],
+[
+"05/11",
+"Autarquia Territorial (TPA)",
+211.59
+]
+]
+},
+{
+"fatura": "01/12/2026",
+"cat": "6|Passagens aéreas da equipe",
+"total": 11235.93,
+"em": [
+[
+"comp",
+"2026-11"
+],
+[
+"caixa",
+"2026-12"
+]
+],
+"itens": [
+[
+"22/10",
+"AZUL",
+175.0
+],
+[
+"23/10",
+"AZUL",
+525.54
+],
+[
+"23/10",
+"AZUL",
+366.54
+],
+[
+"24/10",
+"AZUL",
+406.2
+],
+[
+"27/10",
+"AZUL",
+395.0
+],
+[
+"27/10",
+"AZUL",
+775.54
+],
+[
+"27/10",
+"AZUL",
+521.21
+],
+[
+"27/10",
+"AZUL",
+1046.74
+],
+[
+"27/10",
+"AZUL",
+521.2
+],
+[
+"30/10",
+"AZUL",
+100.0
+],
+[
+"30/10",
+"AZUL",
+771.2
+],
+[
+"03/11",
+"GOL",
+861.08
+],
+[
+"04/11",
+"AZUL",
+521.2
+],
+[
+"04/11",
+"AZUL",
+1563.6
+],
+[
+"05/11",
+"LATAM",
+782.4
+],
+[
+"05/11",
+"GOL",
+430.54
+],
+[
+"05/11",
+"GOL",
+426.2
+],
+[
+"07/11",
+"AZUL",
+521.2
+],
+[
+"07/11",
+"AZUL",
+525.54
+]
+]
+},
+{
+"fatura": "01/12/2026",
+"cat": "8|Sistemas",
+"total": 934.1,
+"em": [
+[
+"comp",
+"2026-11"
+],
+[
+"caixa",
+"2026-12"
+]
+],
+"itens": [
+[
+"01/11",
+"Google Workspace",
+934.1
+]
+]
+}
+],
+"oia": [
+[
+"2026-10",
+"31/10/2026",
+1000,
+"JOSE FORTUNATO DA COSTA",
+"Manutenção e serviço avulso"
+],
+[
+"2026-10",
+"02/10/2026",
+400,
+"THIAGO MACHADO STORCK",
+"Cozinha"
+],
+[
+"2026-10",
+"02/10/2026",
+400,
+"INACIO ADRIANO DE LIMA",
+"Cozinha"
+],
+[
+"2026-10",
+"02/10/2026",
+350,
+"PAULO CESAR DA SILVA",
+"Cozinha"
+],
+[
+"2026-10",
+"02/10/2026",
+300,
+"JOSE EVANDRO DA SILVA",
+"dias 26/9 A 26/12"
+],
+[
+"2026-10",
+"02/10/2026",
+300,
+"JOAO WICTTOR MARCELINO MEDEIROS",
+"Cozinha"
+],
+[
+"2026-10",
+"02/10/2026",
+400,
+"ANTONIO JOSE DA SILVA JUNIOR",
+"Cozinha"
+],
+[
+"2026-10",
+"02/10/2026",
+450,
+"VOLHA DRAZIELI SOARES DE SOUZA",
+"Cozinha"
+],
+[
+"2026-10",
+"02/10/2026",
+400,
+"GLEICE KELLY DE OLIVEIRA GOMES DE SOUZA",
+"Cozinha"
+],
+[
+"2026-10",
+"02/10/2026",
+412.5,
+"DIOGO BRISOLA MARTINELLI",
+"Cozinha"
+],
+[
+"2026-10",
+"02/10/2026",
+900,
+"MARIANA GOICOECHEA",
+"Cozinha"
+],
+[
+"2026-10",
+"20/10/2026",
+500,
+"THIAGO MACHADO STORCK",
+"Cozinha"
+],
+[
+"2026-10",
+"20/10/2026",
+450,
+"INACIO ADRIANO DE LIMA",
+"Cozinha"
+],
+[
+"2026-10",
+"20/10/2026",
+500,
+"PAULO CESAR DA SILVA",
+"Cozinha"
+],
+[
+"2026-10",
+"21/10/2026",
+450,
+"ANTONIO JOSE DA SILVA JUNIOR",
+"Cozinha"
+],
+[
+"2026-10",
+"21/10/2026",
+400,
+"VOLHA DRAZIELI SOARES DE SOUZA",
+"Cozinha"
+],
+[
+"2026-10",
+"21/10/2026",
+537.5,
+"DIOGO BRISOLA MARTINELLI",
+"Cozinha"
+],
+[
+"2026-10",
+"21/10/2026",
+1066.67,
+"JOSE EVANDRO DA SILVA",
+"Cozinha"
+],
+[
+"2026-10",
+"26/10/2026",
+325,
+"JOSE MANOEL DOS SANTOS",
+"ASG e limpeza"
+],
+[
+"2026-10",
+"31/10/2026",
+500,
+"DIEGO CLEOVANSOSTENES VITAL DE VASCONCELOS",
+"Valor fixo mensal"
+],
+[
+"2026-10",
+"31/10/2026",
+500,
+"GLAUBER ANTONIO SILVA SANTANA",
+"Valor fixo mensal"
+],
+[
+"2026-10",
+"30/10/2026",
+200,
+"MARIO ROBERTO DE OLIVEIRA LOPES",
+"Valor fixo mensal"
+],
+[
+"2026-10",
+"31/10/2026",
+300,
+"PEDRO FRANZO XAVIER",
+"Valor fixo mensal"
+],
+[
+"2026-10",
+"31/10/2026",
+200,
+"ROBINSON BARBOSA BORGES",
+"Valor fixo mensal"
+],
+[
+"2026-10",
+"31/10/2026",
+500,
+"SEVERINO ALEXANDRE DA SILVA",
+"Valor fixo mensal"
+],
+[
+"2026-10",
+"30/10/2026",
+500,
+"ALUISIO FREITAS DE MORAIS",
+"Estoque"
+],
+[
+"2026-10",
+"30/10/2026",
+200,
+"ROBERT DE MELO CRUZ DE JESUS",
+"Salão · dias 30.10.26"
+],
+[
+"2026-10",
+"16/10/2026",
+500,
+"JOSE MANOEL DOS SANTOS",
+"ASG e limpeza · dias 16, 20, 26 OUT E 3 NOV 2026"
+],
+[
+"2026-10",
+"20/10/2026",
+600,
+"VOLHA DRAZIELI SOARES DE SOUZA",
+"Cozinha"
+],
+[
+"2026-10",
+"20/10/2026",
+850,
+"THIAGO MACHADO STORCK",
+"Cozinha"
+],
+[
+"2026-10",
+"20/10/2026",
+900,
+"PAULO CESAR DA SILVA",
+"Cozinha"
+],
+[
+"2026-10",
+"20/10/2026",
+450,
+"JOSE EVANDRO DA SILVA",
+"Cozinha"
+],
+[
+"2026-10",
+"20/10/2026",
+600,
+"EDIVALDO IVAN DOS SANTOS",
+"Cozinha"
+],
+[
+"2026-10",
+"20/10/2026",
+600,
+"DIOGO BRISOLA MARTINELLI",
+"Cozinha"
+],
+[
+"2026-10",
+"20/10/2026",
+500,
+"ANTONIO JOSE DA SILVA JUNIOR",
+"Cozinha"
+],
+[
+"2026-10",
+"20/10/2026",
+600,
+"INACIO ADRIANO DE LIMA",
+"Cozinha"
+],
+[
+"2026-10",
+"27/10/2026",
+500,
+"THIAGO MACHADO STORCK",
+"Cozinha · dias 22 A 27.10.26"
+],
+[
+"2026-10",
+"27/10/2026",
+600,
+"PAULO CESAR DA SILVA",
+"Cozinha · dias 21 A 27.10.26"
+],
+[
+"2026-10",
+"27/10/2026",
+800,
+"INACIO ADRIANO DE LIMA",
+"Cozinha · dias 21 A 27.10.26"
+],
+[
+"2026-10",
+"27/10/2026",
+600,
+"VOLHA DRAZIELI SOARES DE SOUZA",
+"Cozinha · dias 21 A 27.10.26"
+],
+[
+"2026-10",
+"27/10/2026",
+600,
+"ANTONIO JOSE DA SILVA JUNIOR",
+"Cozinha · dias 21 A 27.10.26"
+],
+[
+"2026-10",
+"27/10/2026",
+575,
+"ALEXSANDRO NASCIMENTO DA SILVA",
+"Cozinha · dias 21 A 27.10.26"
+],
+[
+"2026-10",
+"27/10/2026",
+1741.67,
+"MANOELLA COSME DA SILVA",
+"Cozinha · dias 21 A 27.10.26"
+],
+[
+"2026-10",
+"27/10/2026",
+1721.01,
+"ANDREA ORDONIO IRINEU",
+"Cozinha · dias 21 A 27.10.26"
+],
+[
+"2026-10",
+"27/10/2026",
+900,
+"DIOGO BRISOLA MARTINELLI",
+"Cozinha · dias 21 A 27.10.26"
+],
+[
+"2026-10",
+"27/10/2026",
+554.17,
+"JOSE EVANDRO DA SILVA",
+"Cozinha · dias 21 A 27.10.26"
+],
+[
+"2026-10",
+"29/10/2026",
+250,
+"PAULO CESAR DA SILVA",
+"Cozinha"
+],
+[
+"2026-10",
+"29/10/2026",
+125,
+"DIEGO MORAIS DOURADO",
+"Salão · dias 26 E 28 OUT 2026"
+],
+[
+"2026-10",
+"31/10/2026",
+675,
+"RONALDO RODRIGUES DA SILVA",
+"Cozinha · dias 31.10.2026 12"
+],
+[
+"2026-10",
+"30/10/2026",
+100,
+"WENDEL LUAN DELFINO DO NASCIMENTO",
+"Cozinha · dias 30.10.2026 10"
+],
+[
+"2026-10",
+"30/10/2026",
+1050,
+"JOSE EVANDRO DA SILVA",
+"Cozinha · dias 30,31/10/2026 A 01 A 05/11/2026"
+],
+[
+"2026-10",
+"26/10/2026",
+1634,
+"HELIO LEVINBUK",
+"Peixe, insumo"
+],
+[
+"2026-10",
+"02/10/2026",
+400,
+"VITORIA FRAGOSO DA SILVA",
+"ASG e limpeza · dias 02 E 03/10"
+],
+[
+"2026-10",
+"03/10/2026",
+500,
+"JOAO WICTTOR MARCELINO MEDEIROS",
+"Cozinha"
+],
+[
+"2026-10",
+"13/10/2026",
+100,
+"REBECA RAYANE GOMES DE SOUZA",
+"Salão"
+],
+[
+"2026-10",
+"13/10/2026",
+225,
+"FERNANDA VICTORIA SANTOS DE MORAIS",
+"Bar"
+],
+[
+"2026-10",
+"04/10/2026",
+1080,
+"Cliente Consumidor / Sem Tomador",
+"ASG e limpeza"
+],
+[
+"2026-10",
+"06/10/2026",
+525,
+"GLAUBER ANTONIO SILVA SANTANA",
+"Bar"
+],
+[
+"2026-10",
+"06/10/2026",
+300,
+"SWESLLEN SAYONARA SANTOS DE BRITO",
+"Salão"
+],
+[
+"2026-10",
+"07/10/2026",
+200,
+"VITORIA FAGUNDES DA SILVA",
+"ASG e limpeza"
+],
+[
+"2026-10",
+"07/10/2026",
+450,
+"JOSE RODRIGO OLIVEIRA DA SILVA",
+"Bar"
+],
+[
+"2026-10",
+"08/10/2026",
+225,
+"JOSE RODRIGO OLIVEIRA DA SILVA",
+"Bar"
+],
+[
+"2026-10",
+"13/10/2026",
+125,
+"JOSE MANOEL DOS SANTOS",
+"ASG e limpeza"
+],
+[
+"2026-10",
+"10/10/2026",
+200,
+"FERNANDA VICTORIA SANTOS DE MORAIS",
+"Bar"
+],
+[
+"2026-10",
+"07/10/2026",
+100,
+"DIEGO CLEOVANSOSTENES VITAL DE VASCONCELOS",
+"Bar"
+],
+[
+"2026-10",
+"13/10/2026",
+350,
+"GLEICE KELLY DE OLIVEIRA GOMES DE SOUZA",
+"Cozinha"
+],
+[
+"2026-10",
+"13/10/2026",
+856.25,
+"DIOGO BRISOLA MARTINELLI",
+"Cozinha"
+],
+[
+"2026-10",
+"13/10/2026",
+250,
+"ALUISIO FREITAS DE MORAIS",
+"Estoque"
+],
+[
+"2026-10",
+"13/10/2026",
+897.92,
+"JOSE EVANDRO DA SILVA",
+"Cozinha"
+],
+[
+"2026-10",
+"10/10/2026",
+225,
+"JONAS SOARES ALVES",
+"Bar"
+],
+[
+"2026-10",
+"09/10/2026",
+325,
+"JOSE MANOEL DOS SANTOS",
+"ASG e limpeza"
+],
+[
+"2026-10",
+"12/10/2026",
+375,
+"FERNANDA VICTORIA SANTOS DE MORAIS",
+"Bar"
+],
+[
+"2026-10",
+"06/10/2026",
+150,
+"PEDRO FRANZO XAVIER",
+"Bar"
+],
+[
+"2026-10",
+"13/10/2026",
+200,
+"IVAN JOSE DE SANTANA JUNIOR",
+"Salão"
+],
+[
+"2026-10",
+"12/10/2026",
+200,
+"WELTON BARBOSA DE ALMEIDA",
+"Salão"
+],
+[
+"2026-10",
+"12/10/2026",
+400,
+"IVAN JOSE DE SANTANA JUNIOR",
+"Bar"
+],
+[
+"2026-10",
+"13/10/2026",
+500,
+"Cliente Consumidor / Sem Tomador",
+"Cozinha"
+],
+[
+"2026-10",
+"13/10/2026",
+350,
+"GLAUBER ANTONIO SILVA SANTANA",
+"Bar"
+],
+[
+"2026-10",
+"13/10/2026",
+325,
+"Cliente Consumidor / Sem Tomador",
+"ASG e limpeza"
+],
+[
+"2026-10",
+"13/10/2026",
+150,
+"DIEGO CLEOVANSOSTENES VITAL DE VASCONCELOS",
+"Bar"
+],
+[
+"2026-10",
+"13/10/2026",
+75,
+"Cliente Consumidor / Sem Tomador",
+"Cozinha"
+],
+[
+"2026-10",
+"13/10/2026",
+50,
+"Cliente Consumidor / Sem Tomador",
+"Cozinha"
+],
+[
+"2026-10",
+"13/10/2026",
+50,
+"PEDRO FRANZO XAVIER",
+"Bar"
+],
+[
+"2026-10",
+"10/10/2026",
+450,
+"JONAS SOARES ALVES",
+"Estoque"
+],
+[
+"2026-10",
+"11/10/2026",
+200,
+"MAXIMILLIAN MARINHO DE LIMA",
+"Salão"
+],
+[
+"2026-10",
+"12/10/2026",
+400,
+"HOELL TEODOSIO DOS SANTOS",
+"Salão"
+],
+[
+"2026-10",
+"10/10/2026",
+100,
+"Cliente Consumidor / Sem Tomador",
+"Salão"
+],
+[
+"2026-10",
+"17/10/2026",
+200,
+"GABRIEL JOSE DA SILVA SANTOS",
+"Salão"
+],
+[
+"2026-10",
+"16/10/2026",
+200,
+"WELTON BARBOSA DE ALMEIDA",
+"Salão"
+],
+[
+"2026-10",
+"16/10/2026",
+175,
+"Cliente Consumidor / Sem Tomador",
+"Salão"
+],
+[
+"2026-10",
+"16/10/2026",
+225,
+"GABRIEL IZAIAS DA SILVA",
+"Salão"
+],
+[
+"2026-10",
+"16/10/2026",
+225,
+"ANA KAROLINA REGO",
+"Salão"
+],
+[
+"2026-10",
+"16/10/2026",
+700,
+"JOSE RODRIGO OLIVEIRA DA SILVA",
+"Bar"
+],
+[
+"2026-10",
+"16/10/2026",
+175,
+"DIEGO NERY SILVA",
+"Salão"
+],
+[
+"2026-10",
+"17/10/2026",
+500,
+"FERNANDA VICTORIA SANTOS DE MORAIS",
+"Bar"
+],
+[
+"2026-10",
+"17/10/2026",
+400,
+"ANTONIO CARLOS CHERU",
+"ASG e limpeza"
+],
+[
+"2026-10",
+"19/10/2026",
+200,
+"FERNANDA VICTORIA SANTOS DE MORAIS",
+"Bar"
+],
+[
+"2026-10",
+"23/10/2026",
+250,
+"MAXIMILLIAN MARINHO DE LIMA",
+"Salão"
+],
+[
+"2026-10",
+"23/10/2026",
+100,
+"Cliente Consumidor / Sem Tomador",
+"Estoque"
+],
+[
+"2026-10",
+"20/10/2026",
+850,
+"IVAN JOSE DE SANTANA JUNIOR",
+"Salão"
+],
+[
+"2026-10",
+"23/10/2026",
+550,
+"ALUISIO FREITAS DE MORAIS",
+"Estoque"
+],
+[
+"2026-10",
+"31/10/2026",
+900,
+"VIVIANE DE SOUZA SILVA",
+"Cozinha"
+],
+[
+"2026-10",
+"16/10/2026",
+650,
+"JOSE MANOEL DOS SANTOS",
+"ASG e limpeza · dias 16"
+],
+[
+"2026-10",
+"31/10/2026",
+2000,
+"DIEGO MORAIS DOURADO",
+"Valor fixo mensal"
+],
+[
+"2026-10",
+"26/10/2026",
+500,
+"ALUISIO FREITAS DE MORAIS",
+"Salão"
+],
+[
+"2026-11",
+"30/11/2026",
+500,
+"DIEGO CLEOVANSOSTENES VITAL DE VASCONCELOS",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"30/11/2026",
+500,
+"GLAUBER ANTONIO SILVA SANTANA",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"30/11/2026",
+200,
+"MARIO ROBERTO DE OLIVEIRA LOPES",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"30/11/2026",
+200,
+"ROBINSON BARBOSA BORGES",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"05/11/2026",
+200,
+"SEBASTIAO DO CARMO MAIA FARIAS",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"30/11/2026",
+500,
+"SEVERINO ALEXANDRE DA SILVA",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"05/11/2026",
+200,
+"YURI COSTA BARRETO",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"05/11/2026",
+400,
+"EMANUEL LEONARDO DA SILVA",
+"Manutenção e serviço avulso"
+],
+[
+"2026-11",
+"05/11/2026",
+400,
+"IZAILDO JOSE FELIX",
+"Manutenção e serviço avulso"
+],
+[
+"2026-11",
+"05/11/2026",
+150,
+"MAXIMILLIAN MARINHO DE LIMA",
+"ASG e limpeza"
+],
+[
+"2026-11",
+"01/11/2026",
+200,
+"DIEGO NERY SILVA",
+"Salão · dias 01.11.26"
+],
+[
+"2026-11",
+"01/11/2026",
+225,
+"HUY FAN ARAUJO DE SOUZA",
+"Salão · dias 01.11.26"
+],
+[
+"2026-11",
+"03/11/2026",
+700,
+"DYON GALDINO ALVES",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"02/11/2026",
+150,
+"ALEXSANDRO NASCIMENTO DA SILVA",
+"Cozinha · dias 02.11.2026 13"
+],
+[
+"2026-11",
+"09/11/2026",
+1978,
+"HELIO LEVINBUK",
+"Peixe, insumo"
+],
+[
+"2026-11",
+"09/11/2026",
+1978,
+"HELIO LEVINBUK",
+"Peixe, insumo"
+],
+[
+"2026-11",
+"05/11/2026",
+400,
+"PAULO CESAR DA SILVA",
+"Cozinha · dias 05 A 06/11/2026"
+],
+[
+"2026-11",
+"05/11/2026",
+366.67,
+"INACIO ADRIANO DE LIMA",
+"Cozinha · dias 05 A 06/11/2026"
+],
+[
+"2026-11",
+"04/11/2026",
+275,
+"VIVIANE DE SOUZA SILVA",
+"Cozinha · dias 04 A 05/11/2026"
+],
+[
+"2026-11",
+"05/11/2026",
+200,
+"JOSE PAULO FERREIRA",
+"Cozinha · dias 05 A 06/11/2026"
+],
+[
+"2026-11",
+"04/11/2026",
+1050,
+"MANOELLA COSME DA SILVA",
+"Cozinha · dias 04 A 10/11/2026"
+],
+[
+"2026-11",
+"10/11/2026",
+600,
+"THIAGO MACHADO STORCK",
+"Cozinha · dias 28 A 31/10 - 01 A 03/11/2026"
+],
+[
+"2026-11",
+"10/11/2026",
+600,
+"PAULO CESAR DA SILVA",
+"Cozinha · dias 28 A 31/10 - 01 A 03/11/2026"
+],
+[
+"2026-11",
+"10/11/2026",
+600,
+"INACIO ADRIANO DE LIMA",
+"Cozinha · dias 28 A 31/10 - 01 A 03/11/2026"
+],
+[
+"2026-11",
+"10/11/2026",
+600,
+"VOLHA DRAZIELI SOARES DE SOUZA",
+"Cozinha · dias 28 A 31/10 - 01 A 03/11"
+],
+[
+"2026-11",
+"10/11/2026",
+600,
+"ANTONIO JOSE DA SILVA JUNIOR",
+"Cozinha · dias 28 A 31/10 - 01 A 03/11"
+],
+[
+"2026-11",
+"10/11/2026",
+600,
+"EDIVALDO IVAN DOS SANTOS",
+"Cozinha"
+],
+[
+"2026-11",
+"10/11/2026",
+735.42,
+"ANDREA ORDONIO IRINEU",
+"Cozinha"
+],
+[
+"2026-11",
+"10/11/2026",
+1308.33,
+"VIVIANE DE SOUZA SILVA",
+"Cozinha · dias 24,26,28,29,30,31/10/2026 - 01 a 03/11/2026"
+],
+[
+"2026-11",
+"10/11/2026",
+600,
+"JOSE PAULO FERREIRA",
+"Cozinha · dias 28 A 31/10 - 01 A 03/11/2026"
+],
+[
+"2026-11",
+"10/11/2026",
+600,
+"DIOGO BRISOLA MARTINELLI",
+"Cozinha · dias 27 A 31/10"
+],
+[
+"2026-11",
+"10/11/2026",
+750,
+"JOSE EVANDRO DA SILVA",
+"Cozinha · dias 24 a 29/10/2026"
+],
+[
+"2026-11",
+"10/11/2026",
+1458.33,
+"MANOELLA COSME DA SILVA",
+"Cozinha · dias 28 A 31/10 - 01 A 03/11/2026"
+],
+[
+"2026-11",
+"09/11/2026",
+5000,
+"EDMILSON DE LIMA JUNIOR",
+"Bonificação dos meses de obra da YO"
+],
+[
+"2026-11",
+"10/11/2026",
+100,
+"MARIA GORETE PEREIRA DA SILVA",
+"Cozinha · dias 06.11.2026"
+],
+[
+"2026-11",
+"30/11/2026",
+4000,
+"ANDRE LUIS SANTIAGO EIRAS",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"06/11/2026",
+1725.01,
+"CINTHIA GOMES DE VASCONCELOS",
+"Cozinha · dias 06 A 12.11.2026"
+],
+[
+"2026-11",
+"06/11/2026",
+1050,
+"RAFAEL RICARDO BARBOSA GONCALVES DO NASCIMENTO",
+"Cozinha · dias 06 A 12.11.2026"
+],
+[
+"2026-11",
+"06/11/2026",
+1458.33,
+"MANOELLA COSME DA SILVA",
+"Cozinha · dias 06 A 12.11.26"
+],
+[
+"2026-11",
+"06/11/2026",
+956.25,
+"JOSE EVANDRO DA SILVA",
+"Cozinha · dias 06 A 12.11.2026"
+],
+[
+"2026-11",
+"04/11/2026",
+825,
+"JOSE PAULO FERREIRA",
+"Cozinha"
+],
+[
+"2026-11",
+"11/11/2026",
+125,
+"VOLHA DRAZIELI SOARES DE SOUZA",
+"Cozinha · dias 11.11.2026"
+],
+[
+"2026-11",
+"11/11/2026",
+100,
+"THIAGO MACHADO STORCK",
+"Cozinha"
+],
+[
+"2026-11",
+"06/11/2026",
+450,
+"PAULO CESAR DA SILVA",
+"Cozinha · dias 06 A 12.11.2026"
+],
+[
+"2026-11",
+"11/11/2026",
+200,
+"INACIO ADRIANO DE LIMA",
+"Cozinha · dias 11.11.2026 E 12.11.2026"
+],
+[
+"2026-11",
+"11/11/2026",
+250,
+"FLAVIA MARIA SILVA TORRES",
+"Cozinha · dias 11.11.2026 E 12.11.2026"
+],
+[
+"2026-11",
+"01/11/2026",
+1958.34,
+"DIOGO BRISOLA MARTINELLI",
+"Cozinha · dias 01 A 14.11.2026"
+],
+[
+"2026-11",
+"15/11/2026",
+250,
+"KELLE CRISTINA DE JESUS",
+"Cozinha · dias 15.11.2026"
+],
+[
+"2026-11",
+"17/11/2026",
+2400,
+"ANTONIO CARLOS CHERU",
+"ASG e limpeza"
+],
+[
+"2026-11",
+"17/11/2026",
+600,
+"DIEGO JOSE CANDIDO DO NASCIMENTO",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"23/11/2026",
+400,
+"EDIVALDO IVAN DOS SANTOS",
+"Cozinha · dias 11 E 17.11.26"
+],
+[
+"2026-11",
+"23/11/2026",
+1033.34,
+"DIOGO BRISOLA MARTINELLI",
+"Cozinha"
+],
+[
+"2026-11",
+"23/11/2026",
+1033.34,
+"JOSE EVANDRO DA SILVA",
+"Cozinha · dias 14 A 20.11.2026"
+],
+[
+"2026-11",
+"23/11/2026",
+1675,
+"MANOELLA COSME DA SILVA",
+"Cozinha · dias 13 A 24.11.2026"
+],
+[
+"2026-11",
+"23/11/2026",
+1875,
+"CINTHIA GOMES DE VASCONCELOS",
+"Cozinha · dias 13 A 24.11.2026"
+],
+[
+"2026-11",
+"23/11/2026",
+400,
+"ANTONIO JOSE DA SILVA JUNIOR",
+"Cozinha · dias 10 E 17.11.2026"
+],
+[
+"2026-11",
+"24/11/2026",
+1025,
+"INACIO ADRIANO DE LIMA",
+"Cozinha · dias 13 A 20.11.26"
+],
+[
+"2026-11",
+"24/11/2026",
+275,
+"FLAVIA MARIA SILVA TORRES",
+"Cozinha"
+],
+[
+"2026-11",
+"24/11/2026",
+225,
+"VOLHA DRAZIELI SOARES DE SOUZA",
+"Cozinha · dias 15 17 E 18.11.26"
+],
+[
+"2026-11",
+"24/11/2026",
+925,
+"PAULO CESAR DA SILVA",
+"Cozinha · dias 13 A 20.11.2026"
+],
+[
+"2026-11",
+"24/11/2026",
+600,
+"JOSE PAULO FERREIRA",
+"Cozinha · dias 14 A 18.11.26"
+],
+[
+"2026-11",
+"24/11/2026",
+1825,
+"VIVIANE DE SOUZA SILVA",
+"Cozinha · dias 13 A 24.11.26"
+],
+[
+"2026-11",
+"24/11/2026",
+1075,
+"PEDRO FRANZO XAVIER",
+"Bar · dias 14 A 19.11.26"
+],
+[
+"2026-11",
+"24/11/2026",
+1600,
+"RAFAEL RICARDO BARBOSA GONCALVES DO NASCIMENTO",
+"Cozinha · dias 13 A 24.11.26"
+],
+[
+"2026-11",
+"24/11/2026",
+2200,
+"CAIO CESAR DE ALBUQUERQUE NASCIMENTO",
+"Manutenção e serviço avulso"
+],
+[
+"2026-11",
+"26/11/2026",
+2250,
+"ISADORA PRICILA CARLOS DE ARAUJO",
+"Cozinha"
+],
+[
+"2026-11",
+"30/11/2026",
+225,
+"ANTONIO JOSE DA SILVA JUNIOR",
+"Cozinha · dias 08, 23, 30/11/2026"
+],
+[
+"2026-11",
+"30/11/2026",
+125,
+"EDIVALDO IVAN DOS SANTOS",
+"Cozinha · dias 15.11.26"
+],
+[
+"2026-11",
+"30/11/2026",
+200,
+"FLAVIA MARIA SILVA TORRES",
+"Cozinha · dias 24 A 26/11"
+],
+[
+"2026-11",
+"30/11/2026",
+525,
+"JOSE PAULO FERREIRA",
+"Cozinha · dias 21 a 24/11"
+],
+[
+"2026-11",
+"30/11/2026",
+1100,
+"PAULO CESAR DA SILVA",
+"Cozinha · dias 21 A 27/11"
+],
+[
+"2026-11",
+"30/11/2026",
+725,
+"RAI VINICIUS GUIMARAES",
+"Cozinha · dias 21 A 23/11"
+],
+[
+"2026-11",
+"30/11/2026",
+325,
+"THIAGO MACHADO STORCK",
+"Cozinha · dias 20, 24, 26, 27/11"
+],
+[
+"2026-11",
+"30/11/2026",
+2225,
+"VIVIANE DE SOUZA SILVA",
+"Cozinha · dias 21 a 30/11 - 01/12"
+],
+[
+"2026-11",
+"30/11/2026",
+200,
+"VOLHA DRAZIELI SOARES DE SOUZA",
+"Cozinha · dias 21 a 24/11"
+],
+[
+"2026-11",
+"30/11/2026",
+1925,
+"MANOELLA COSME DA SILVA",
+"Cozinha · dias 21 A 30/11 - 01/12"
+],
+[
+"2026-11",
+"30/11/2026",
+1925,
+"KELLY MANUELLA PEREIRA DO NASCIMENTO",
+"Cozinha · dias 21 A 30/11 - 01/12"
+],
+[
+"2026-11",
+"30/11/2026",
+1254.17,
+"DAYNARA MARYELLE DE FREITAS SANTOS",
+"Cozinha · dias 24 A 30/11 - 01/12"
+],
+[
+"2026-11",
+"26/11/2026",
+575,
+"DIEGO NERY SILVA",
+"Salão · dias 15 A 20.11.26"
+],
+[
+"2026-11",
+"30/11/2026",
+887.5,
+"DIOGO BRISOLA MARTINELLI",
+"Cozinha · dias 22 A 28/11"
+],
+[
+"2026-11",
+"30/11/2026",
+916.67,
+"JOSE EVANDRO DA SILVA",
+"Cozinha · dias 21 A 26/11"
+],
+[
+"2026-11",
+"30/11/2026",
+325,
+"ZEILSON MEDEIROS MARTILIANO",
+"Cozinha · dias 23 E 24/11"
+],
+[
+"2026-11",
+"30/11/2026",
+1600,
+"ANA BEATRIZ TABOSA SILVA",
+"Cozinha · dias 20, 30/11 E 01/12"
+],
+[
+"2026-11",
+"30/11/2026",
+1600,
+"RAMATHYS AGRYLAR MENEZES DA SILVA",
+"Salão · dias 12 A 22.11"
+],
+[
+"2026-11",
+"30/11/2026",
+2810.33,
+"MARIO ROBERTO DE OLIVEIRA LOPES",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"30/11/2026",
+200,
+"SEBASTIAO DO CARMO MAIA FARIAS",
+"Valor fixo mensal"
+],
+[
+"2026-11",
+"08/11/2026",
+150,
+"DIEGO NERY SILVA",
+"Salão"
+],
+[
+"2026-11",
+"17/11/2026",
+200,
+"Cliente Consumidor / Sem Tomador",
+"Salão"
+],
+[
+"2026-11",
+"19/11/2026",
+400,
+"FERNANDO CANTO ALVES",
+"Salão"
+],
+[
+"2026-11",
+"19/11/2026",
+100,
+"DIEGO CLEOVANSOSTENES VITAL DE VASCONCELOS",
+"Bar · dias 14.11 - 4"
+],
+[
+"2026-11",
+"19/11/2026",
+100,
+"JOSE MARCILIO DO NASCIMENTO",
+"Salão"
+],
+[
+"2026-11",
+"22/11/2026",
+175,
+"FABIANA PEREIRA DA SILVA",
+"Salão · dias 22.11 - 7"
+],
+[
+"2026-11",
+"23/11/2026",
+125,
+"ROBERT DE MELO CRUZ DE JESUS",
+"Salão · dias 21.11"
+],
+[
+"2026-11",
+"26/11/2026",
+350,
+"ALUISIO FREITAS DE MORAIS",
+"Estoque"
+],
+[
+"2026-11",
+"26/11/2026",
+200,
+"DIEGO MORAIS DOURADO",
+"Estoque"
+],
+[
+"2026-11",
+"26/11/2026",
+450,
+"FILIPE DE SOUSA PINTO",
+"Salão · dias 18, 20, 21 E 24.11 - 18"
+],
+[
+"2026-11",
+"27/11/2026",
+100,
+"DIEGO CARNEIRO DOS SANTOS",
+"Bar · dias 22.11 - 4"
+],
+[
+"2026-11",
+"29/11/2026",
+175,
+"JOSE MARCILIO DO NASCIMENTO",
+"Salão"
+],
+[
+"2026-11",
+"30/11/2026",
+175,
+"DIEGO NERY SILVA",
+"Salão"
+],
+[
+"2026-11",
+"21/11/2026",
+125,
+"HOELL TEODOSIO DOS SANTOS",
+"Salão · dias 21.11"
+],
+[
+"2026-11",
+"21/11/2026",
+150,
+"FERNANDO CANTO ALVES",
+"Salão · dias 20.11"
+],
+[
+"2026-11",
+"04/11/2026",
+175,
+"GABRIEL IZAIAS DA SILVA",
+"Salão · dias 31.10.26"
+],
+[
+"2026-11",
+"08/11/2026",
+480,
+"RAMATHYS AGRYLAR MENEZES DA SILVA",
+"Salão"
+],
+[
+"2026-11",
+"08/11/2026",
+100,
+"MARIO ROBERTO DE OLIVEIRA LOPES",
+"Salão"
+],
+[
+"2026-11",
+"13/11/2026",
+350,
+"YURI COSTA BARRETO",
+"Salão"
+],
+[
+"2026-11",
+"13/11/2026",
+150,
+"Cliente Consumidor / Sem Tomador",
+"Salão"
+],
+[
+"2026-11",
+"13/11/2026",
+200,
+"WELTON BARBOSA DE ALMEIDA",
+"Salão"
+],
+[
+"2026-11",
+"13/11/2026",
+300,
+"RAMATHYS AGRYLAR MENEZES DA SILVA",
+"Salão · dias 10 E 11.11.26 - 12"
+],
+[
+"2026-11",
+"13/11/2026",
+200,
+"Cliente Consumidor / Sem Tomador",
+"Salão"
+],
+[
+"2026-11",
+"13/11/2026",
+160,
+"RAMATHYS AGRYLAR MENEZES DA SILVA",
+"Salão"
+],
+[
+"2026-11",
+"13/11/2026",
+125,
+"Cliente Consumidor / Sem Tomador",
+"Salão"
+],
+[
+"2026-11",
+"15/11/2026",
+200,
+"JOSE RODRIGO OLIVEIRA DA SILVA",
+"Bar"
+],
+[
+"2026-11",
+"28/11/2026",
+220,
+"GABRIEL IZAIAS DA SILVA",
+"Salão · dias 28.11.26 - 9"
+],
+[
+"2026-11",
+"30/11/2026",
+275,
+"RAMATHYS AGRYLAR MENEZES DA SILVA",
+"Salão"
+],
+[
+"2026-11",
+"13/11/2026",
+150,
+"Cliente Consumidor / Sem Tomador",
+"Salão"
+],
+[
+"2026-11",
+"13/11/2026",
+150,
+"Cliente Consumidor / Sem Tomador",
+"Salão"
+],
+[
+"2026-11",
+"13/11/2026",
+150,
+"Cliente Consumidor / Sem Tomador",
+"ASG e limpeza"
+],
+[
+"2026-11",
+"30/11/2026",
+1225,
+"VIVIANE DE SOUZA SILVA",
+"Cozinha · dias 28 A 30/11 - 01 A 04/12"
+],
+[
+"2026-11",
+"30/11/2026",
+100,
+"THIAGO MACHADO STORCK",
+"Cozinha"
+],
+[
+"2026-11",
+"30/11/2026",
+700,
+"PAULO CESAR DA SILVA",
+"Cozinha · dias 28 A 30/11 -01 A 05/12"
+],
+[
+"2026-11",
+"30/11/2026",
+250,
+"VOLHA DRAZIELI SOARES DE SOUZA",
+"Cozinha · dias 28 A 30/11"
+],
+[
+"2026-11",
+"30/11/2026",
+575,
+"INACIO ADRIANO DE LIMA",
+"Cozinha · dias 28 A 30/11 - 01 A 05/12"
+],
+[
+"2026-11",
+"30/11/2026",
+150,
+"DIOGO BRISOLA MARTINELLI",
+"Cozinha · dias 30"
+],
+[
+"2026-11",
+"30/11/2026",
+600,
+"DAYNARA MARYELLE DE FREITAS SANTOS",
+"Cozinha · dias 27 A 30/11"
+],
+[
+"2026-11",
+"30/11/2026",
+450,
+"JOSE EVANDRO DA SILVA",
+"Cozinha · dias 28 A 30/11"
+],
+[
+"2026-11",
+"30/11/2026",
+375,
+"ANTONIO CARLOS CHERU",
+"Cozinha · dias 18 E 25/11 - 05/12"
+],
+[
+"2026-11",
+"30/11/2026",
+400,
+"JOSE MANOEL DOS SANTOS",
+"ASG e limpeza · dias 17 E 24.11 - 01 E 07/12"
+],
+[
+"2026-11",
+"30/11/2026",
+75,
+"ANTONIO JOSE DA SILVA JUNIOR",
+"Cozinha · dias 28"
+]
+]
+}

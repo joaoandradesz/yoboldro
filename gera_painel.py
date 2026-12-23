@@ -45,6 +45,30 @@ for _m in FORA_DO_PAINEL:
         for _k in ('comp', 'caixa', 'saldos'):
             (_e.get(_k) or {}).pop(_m, None)
 
+# 23/12/2026 (Tiago): abrir as faturas do cartao e entender a OIA. So o DETALHE do
+# clique muda: cada compra da fatura no lugar da linha unica "BANCO BRADESCO", e a
+# funcao/dias da observacao do titulo ao lado do nome na OIA. Totais nao mudam.
+_det = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'detalhe_lancamentos.json')))
+for _f in _det['cartao_yo']:
+    assert abs(sum(x[2] for x in _f['itens']) - _f['total']) < .005, _f['fatura']
+    for _reg, _m in _f['em']:
+        _b = D['ents']['yo'][_reg].get(_m)
+        if not _b:
+            continue
+        _i = [n for n, i in enumerate(_b['itens']) if i[0] == _f['cat'] and abs(i[2] + _f['total']) < .005
+              and 'BRADESCO' in i[3]]
+        assert len(_i) == 1, ('fatura do cartao nao achada', _f['fatura'], _f['cat'], _reg, _m)
+        _o = _b['itens'][_i[0]]
+        _b['itens'][_i[0]:_i[0] + 1] = [
+            [_o[0], _o[1], round(-v, 2), '%s · compra de %s' % (n, d), 'Fatura Visa ' + _f['fatura'][:5]] + list(_o[5:])
+            for d, n, v in _f['itens']]
+        _b['lanc'][_f['cat']] += len(_f['itens']) - 1
+for _m, _dt, _v, _n, _t in _det['oia']:
+    for _i in D['ents']['boldro']['comp'][_m]['itens']:
+        if _i[0] == '6|Diarista (OIA)' and _i[1] == _dt and abs(_i[2] + _v) < .005 and _i[3] == _n:
+            _i[3] = _n + ' · ' + _t
+            break
+
 CSS = r"""
 :root{--navy:#0D0F1A;--navy2:#141726;--navy3:#1C2032;--line:#262B40;--orange:#F97316;
  --orange-soft:#FFF7ED;--offwhite:#FAFAF7;--ink:#0D0F1A;--ink2:#374151;--g400:#9CA3AF;
@@ -2193,7 +2217,6 @@ function pdocBuild(){
  (function(){var a=AVN(),k=cl('#kpis');if(!k){bloco('Resumo do período','Os números do período em um olhar',[a]);return}
   var b=page('Resumo do período','Os números do período em um olhar');if(a)b.appendChild(a);b.appendChild(k);
   if(a&&!cabe(b))b.removeChild(a);})();
- bloco('O que mudou no mês','Conta a conta, contra o mês anterior',[vz('#mudou')]);
  /* a DRE sai em UMA folha, com a nota do CMV no pe — e a pagina 3 do padrao.
     Nao quebra: encaixa() no fim reduz a folha inteira ate caber. */
  /* 04/12/2026 (Tiago): "deixa o DRE e o DFC so os meses de operacao no inicio ...
@@ -2264,6 +2287,8 @@ function pdocBuild(){
          'Visão resumida · % sobre o total de saídas do mês'+(AVP?' · ATENÇÃO: '+AVP:''));
   ABERTO=_ab2; pinta();
  }
+ /* padrao fixo: novidade entra sempre no fim (Tiago, 23/12/2026) */
+ bloco('O que mudou no mês','Conta a conta, contra o mês anterior',[vz('#mudou')]);
 
  /* trava: folha que passar da pagina REDUZ ate caber, nunca corta.
     O piso era .52 e o piso cortava — a folha "Quando a casa vende" passava
@@ -2385,7 +2410,6 @@ render();
 """
 
 NAV_LINKS = ('<a href="#geral" class="on">Visão geral</a>'
-             '<a href="#mudou-sec">O que mudou</a>'
              '<a href="#relatorios">DRE e DFC</a>'
              '<a href="#venda-dia">Venda por dia</a>'
              '<a href="#venda-mix">Curva e mix</a>'
@@ -2394,6 +2418,7 @@ NAV_LINKS = ('<a href="#geral" class="on">Visão geral</a>'
              '<a href="#custo-receber">Custo de receber</a>'
              '<a href="#vendas-sec">Composição</a>'
              '<a href="caixa.html">Projeção de caixa</a>'
+             '<a href="#mudou-sec">O que mudou</a>'
              # 09/11/2026: simulador fora da nav por decisao do Joao, "remova o
              # simulador por hora". gera_simulador.py continua no repo; devolver
              # o link e desfazer esta linha e regerar a pagina dele.
@@ -2824,11 +2849,6 @@ def pagina(socios=False):
 </div>
 </div></header>
 <div class="wrap"><div class="kpis" id="kpis"></div></div>
-<section id="mudou-sec"><div class="wrap">
-<div class="sec-head"><div class="k">O mês contra o anterior</div>
-<h2 id="mudou-t">O que mudou <span class="light">no mês</span></h2></div>
-<div id="mudou"></div>
-</div></section>
 
 %s
 %s
@@ -2858,6 +2878,13 @@ def pagina(socios=False):
 
 <div id="cx-fundo" class="cx-fundo" onclick="if(event.target===this)fechaCaixa()">
 <div class="cx" id="cx-corpo"></div></div>
+
+<!-- padrao fixo: novidade entra sempre no fim (Tiago, 23/12/2026) -->
+<section id="mudou-sec"><div class="wrap">
+<div class="sec-head"><div class="k">O mês contra o anterior</div>
+<h2 id="mudou-t">O que mudou <span class="light">no mês</span></h2></div>
+<div id="mudou"></div>
+</div></section>
 
 <footer class="foot"><div class="wrap"><div class="fg">
 <div><div class="sig">João Victor Andrade de Souza</div><div class="r">Sócio-fundador · Exact BR</div></div>
