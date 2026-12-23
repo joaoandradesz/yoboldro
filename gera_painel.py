@@ -2722,6 +2722,15 @@ def ressalva():
         'aparece como sa&iacute;da em Taxa de cart&atilde;o: R$ 4.139,37 em agosto, R$ 22.810,36 em setembro e '
         'R$ 25.779,29 em outubro. Gera&ccedil;&atilde;o de caixa, saldo e DRE n&atilde;o mudaram. Desde novembro o CSC lan&ccedil;a '
         'a venda bruta na conta GetNet e a transfer&ecirc;ncia para o banco como transfer&ecirc;ncia entre contas. '
+        '<b>Em 23/12/2026 setembro e outubro da Boldr&oacute; foram retificados</b> para o que o Omie '
+        'mostra depois dos ajustes do CSC. Outubro: as comiss&otilde;es de Jo&atilde;o Wicttor (3.200 &rarr; 1.200) e '
+        'Severino (2.800 &rarr; 2.300) foram corrigidas, e entraram fretes da Alem-Mar (R$ 1.353,26 de insumos e '
+        'R$ 438,44 de materiais) e FGTS (R$ 570,54) que faltavam; o EBITDA consolidado de outubro saiu de '
+        'R$ 98.589,33 para %s. Setembro: entraram R$ 6.206,40 de frete de materiais da Alem-Mar, em '
+        'Investimentos; os fretes de insumos que entraram (R$ 1.948,29) e a nota de bebidas da INGA que saiu '
+        '(R$ 4.391,74) ficam dentro do ajuste do CMV a 33%% da receita, e o EBITDA n&atilde;o muda. Caixa e saldo '
+        'n&atilde;o mudaram. As altera&ccedil;&otilde;es da Y&oacute; nos mesmos meses ainda n&atilde;o entraram: est&atilde;o em '
+        'confer&ecirc;ncia com o CSC. '
         '%s%s'
         'Dados lidos da API do Omie em %s.'
         % (rec, dias_ago, bloco_cmv, bloco_ir, bloco_out,
@@ -2731,7 +2740,8 @@ def ressalva():
            # 30/11/2026: a frase de 09/11 guarda o numero de 09/11; o atual vai na de 30/11
            'R$ -182.005,58', 'R$ 88.857,26', 'R$ 63.895,78',
            brlpt(soma('2026-08', EB)), brlpt(soma('2026-09', EB)),
-           brlpt(soma('2026-09', EB + ['10', 'IR'])), bloco_dup, bloco_rat, D['gerado']))
+           brlpt(soma('2026-09', EB + ['10', 'IR'])), brlpt(soma('2026-10', EB)),
+           bloco_dup, bloco_rat, D['gerado']))
 
 
 def data_projecao():

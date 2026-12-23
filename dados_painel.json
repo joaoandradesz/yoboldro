@@ -14288,9 +14288,9 @@
       "NEUTRO": 1058.2300000000012,
       "OR": 340.0,
       "8": -53876.46,
-      "11": -88822.65,
+      "11": -95029.04999999996,
       "9": -7500.0,
-      "6": -224038.35,
+      "6": -224038.3500000001,
       "5": -37537.69,
       "4": -358132.49,
       "14": -23215.83,
@@ -14326,10 +14326,10 @@
       "5|Limpeza e descartáveis": -2948.46,
       "8|Tarifas bancárias": -782.2500000000001,
       "6|Remuneração PJ": -27933.34,
-      "4|Bebidas alcoólicas": -202736.1,
+      "4|Bebidas alcoólicas": -198344.36000000002,
       "6|ISS | Permanência": -2134.33,
       "9|Agência e conteúdo": -2500.0,
-      "4|Frete de insumos de alimentos e bebidas": -14428.04,
+      "4|Frete de insumos de alimentos e bebidas": -16376.33,
       "4|Gás de cozinha": -1000.0,
       "CC|Adiantamento a reembolsar - saída": -3466.67,
       "8|Contabilidade, jurídico e consultorias": -6870.0,
@@ -14359,12 +14359,13 @@
       "3|Taxa de cartão crédito": -10451.569999999998,
       "5|Energia elétrica": -386.18,
       "5|Reposição de utensílios": -1780.8,
+      "11|Frete de materiais de operação": -6206.4,
       "FAT|Cartão de crédito à vista": 819896.32,
       "FAT|Cartão de débito": 114362.71,
       "FAT|PIX": 72746.84,
       "FAT|Dinheiro (fundo fixo)": 47022.72,
       "FAT|Ajuste ao total do 3LM": 31221.39,
-      "4|Ajuste de CMV para 33% da receita": 94620.53,
+      "4|Ajuste de CMV para 33% da receita": 92177.08,
       "IR|IRPJ e CSLL do 3T — rateio pela receita do mês": 4162.65
      },
      "lanc": {
@@ -14391,10 +14392,10 @@
       "5|Limpeza e descartáveis": 3,
       "8|Tarifas bancárias": 25,
       "6|Remuneração PJ": 6,
-      "4|Bebidas alcoólicas": 39,
+      "4|Bebidas alcoólicas": 38,
       "6|ISS | Permanência": 6,
       "9|Agência e conteúdo": 1,
-      "4|Frete de insumos de alimentos e bebidas": 2,
+      "4|Frete de insumos de alimentos e bebidas": 4,
       "4|Gás de cozinha": 1,
       "CC|Adiantamento a reembolsar - saída": 2,
       "8|Contabilidade, jurídico e consultorias": 3,
@@ -14424,6 +14425,7 @@
       "3|Taxa de cartão crédito": 177,
       "5|Energia elétrica": 1,
       "5|Reposição de utensílios": 2,
+      "11|Frete de materiais de operação": 7,
       "FAT|Cartão de crédito à vista": 30,
       "FAT|Cartão de débito": 30,
       "FAT|Dinheiro (fundo fixo)": 28,
@@ -14434,8 +14436,8 @@
      },
      "familias": {
       "cozinha": -216082.38,
-      "comum": -25787.54,
-      "bar": -210883.1
+      "comum": -27735.83,
+      "bar": -206491.36000000002
      },
      "itens": [
       [
@@ -29345,17 +29347,6 @@
       ],
       [
        "4|Bebidas alcoólicas",
-       "21/09/2026",
-       -4391.74,
-       "INGA - DISTRIBUIDORA LTDA",
-       "18286",
-       "",
-       "",
-       "21/12/2026",
-       "001/001"
-      ],
-      [
-       "4|Bebidas alcoólicas",
        "28/09/2026",
        -354,
        "SWELL DISTRIBUIDORA ATACADISTA DE PRODUTOS ALI",
@@ -29374,6 +29365,116 @@
        "",
        "",
        "10/10/2026",
+       "001/001"
+      ],
+      [
+       "6|FGTS e contribuições",
+       "30/09/2026",
+       -612.9,
+       "MINISTERIO DA FAZENDA",
+       "",
+       "",
+       "",
+       "18/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "02/09/2026",
+       -909.4,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000096869/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "02/09/2026",
+       -909.4,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000096866/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "02/09/2026",
+       -909.4,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000096867/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "02/09/2026",
+       -909.4,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000096864/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "02/09/2026",
+       -909.4,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000096868/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "02/09/2026",
+       -909.4,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000096865/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "02/09/2026",
+       -909.4,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000096863/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "10/09/2026",
+       -750,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000098203/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "30/09/2026",
+       -1038.89,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000101535/1",
+       "",
+       "",
+       "22/12/2026",
        "001/001"
       ],
       [
@@ -30483,11 +30584,11 @@
       [
        "4|Ajuste de CMV para 33% da receita",
        "30/09/2026",
-       94620.53,
+       92177.08,
        "Diretoria",
        "AJUSTE",
        "",
-       "A DRE mostra o CMV a 33% da receita, por decisao da diretoria em 07/11/2026. A compra de insumo do mes foi R$ 452.753,02, ou 41.7% da receita; a diferenca de R$ 94.620,53 e estoque comprado e nao consumido dentro do mes.",
+       "A DRE mostra o CMV a 33% da receita, por decisao da diretoria em 07/11/2026. A compra de insumo do mes foi R$ 450.309,57, ou 41.5% da receita; a diferenca de R$ 92.177,08 e estoque comprado e nao consumido dentro do mes.",
        "",
        ""
       ],
@@ -30501,17 +30602,6 @@
        "IRPJ e CSLL sao apurados por TRIMESTRE e estao lancados no Omie em 2026-09, junto com a guia. Nesta DRE mensal o tributo acompanha a receita que o gerou: o trimestre foi rateado pela receita bruta de cada mes. Multa e juros de R$ 211,87 ficam inteiros em 2026-09, por serem penalidade por atraso e nao imposto sobre a receita do mes.",
        "",
        ""
-      ],
-      [
-       "6|FGTS e contribuições",
-       "30/09/2026",
-       -612.9,
-       "MINISTERIO DA FAZENDA",
-       "",
-       "",
-       "",
-       "18/12/2026",
-       "001/001"
       ]
      ],
      "fat": {
@@ -30582,18 +30672,18 @@
     "2026-10": {
      "grupos": {
       "1": 1227749.3199999998,
-      "4": -374304.22,
+      "4": -375657.48,
       "NEUTRO": 1600.0,
       "8": -59276.549999999996,
-      "6": -219395.31,
-      "5": -89728.96,
+      "6": -219965.85,
+      "5": -89728.96000000002,
       "7": -11059.8,
       "14": -47895.0,
-      "11": -60871.159999999996,
+      "11": -61309.59999999999,
       "CC": -100015.0,
       "9": -9000.0,
       "2": -51657.98000000001,
-      "3": -91524.15,
+      "3": -89024.15,
       "FAT": 1193067.36,
       "IR": -30863.89
      },
@@ -30616,7 +30706,7 @@
       "14|Artistas e couvert": -47895.0,
       "11|Investimentos diversos": -15731.529999999999,
       "5|Diversos de operação": -2392.0,
-      "4|Frete de insumos de alimentos e bebidas": -36573.490000000005,
+      "4|Frete de insumos de alimentos e bebidas": -37926.75,
       "4|Água mineral": -6530.0,
       "CC|Conta corrente YO Noronha - saída": -100015.0,
       "4|Secos e mercearia": -19723.8,
@@ -30644,18 +30734,18 @@
       "2|Cancelamentos e estornos": -1069.92,
       "3|Taxa de cartão crédito": -13590.420000000004,
       "6|Variável": -10504.0,
-      "3|Comissões sobre vendas": -77933.73000000001,
+      "3|Comissões sobre vendas": -75433.73000000001,
       "2|COFINS": -31312.13,
       "2|PIS": -6783.87,
       "4|Gelo e gases": -1298.0,
       "8|Material de escritório": -1159.0,
       "11|Obras e reformas": -1054.9,
-      "6|FGTS e contribuições": -36285.45,
+      "6|FGTS e contribuições": -36855.99,
       "2|ICMS-ST e DIFAL": -12492.060000000001,
       "8|Rateio CSC": -7000.0,
       "4|Gás de cozinha": -138.82,
       "5|Reposição de utensílios": -1496.26,
-      "11|Frete de materiais de operação": -1667.27,
+      "11|Frete de materiais de operação": -2105.71,
       "FAT|Cartão de crédito à vista": 901447.83,
       "FAT|Cartão de débito": 135945.72,
       "FAT|PIX": 92950.87,
@@ -30684,7 +30774,7 @@
       "14|Artistas e couvert": 35,
       "11|Investimentos diversos": 8,
       "5|Diversos de operação": 5,
-      "4|Frete de insumos de alimentos e bebidas": 28,
+      "4|Frete de insumos de alimentos e bebidas": 32,
       "4|Água mineral": 3,
       "CC|Conta corrente YO Noronha - saída": 2,
       "4|Secos e mercearia": 17,
@@ -30718,12 +30808,12 @@
       "4|Gelo e gases": 3,
       "8|Material de escritório": 2,
       "11|Obras e reformas": 2,
-      "6|FGTS e contribuições": 2,
+      "6|FGTS e contribuições": 3,
       "2|ICMS-ST e DIFAL": 2,
       "8|Rateio CSC": 1,
       "4|Gás de cozinha": 2,
       "5|Reposição de utensílios": 2,
-      "11|Frete de materiais de operação": 4,
+      "11|Frete de materiais de operação": 8,
       "FAT|Cartão de crédito à vista": 1,
       "FAT|Cartão de débito": 1,
       "FAT|PIX": 1,
@@ -30735,7 +30825,7 @@
      },
      "familias": {
       "cozinha": -198614.26000000013,
-      "comum": -48038.86,
+      "comum": -49392.119999999995,
       "bar": -145545.95999999993
      },
      "itens": [
@@ -40607,6 +40697,17 @@
        "001/001"
       ],
       [
+       "5|Transporte, veículo e combustível",
+       "31/10/2026",
+       -1650,
+       "SP INDUSTRIA DE CARNES LTDA",
+       "",
+       "",
+       "",
+       "10/11/2026",
+       "001/001"
+      ],
+      [
        "6|Diarista (OIA)",
        "30/10/2026",
        -1050,
@@ -43568,7 +43669,7 @@
       [
        "3|Comissões sobre vendas",
        "31/10/2026",
-       -3200,
+       -1200,
        "JOAO WICTTOR MARCELINO MEDEIROS",
        "",
        "",
@@ -43645,7 +43746,7 @@
       [
        "3|Comissões sobre vendas",
        "31/10/2026",
-       -2800,
+       -2300,
        "SEVERINO ALEXANDRE DA SILVA",
        "",
        "",
@@ -44039,6 +44140,105 @@
        ""
       ],
       [
+       "4|Frete de insumos de alimentos e bebidas",
+       "25/10/2026",
+       -338.33,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000105807/1",
+       "",
+       "",
+       "02/11/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "25/10/2026",
+       -338.31,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000105809/1",
+       "",
+       "",
+       "02/11/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "25/10/2026",
+       -338.31,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000105810/1",
+       "",
+       "",
+       "02/11/2026",
+       "001/001"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "25/10/2026",
+       -338.31,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000105811/1",
+       "",
+       "",
+       "02/11/2026",
+       "001/001"
+      ],
+      [
+       "6|FGTS e contribuições",
+       "31/10/2026",
+       -570.54,
+       "MINISTERIO DA FAZENDA",
+       "",
+       "",
+       "",
+       "18/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "03/10/2026",
+       -109.6,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000101898/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "03/10/2026",
+       -109.6,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000101896/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "03/10/2026",
+       -109.64,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000101895/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
+       "11|Frete de materiais de operação",
+       "03/10/2026",
+       -109.6,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA ME",
+       "000101897/1",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
        "FAT|Cartão de crédito à vista",
        "",
        901447.83,
@@ -44304,17 +44504,6 @@
        "Lucro Presumido, presuncao de 8% para IRPJ e 12% para CSLL sobre base de R$ 1067009,32. Provisao calculada, nao ha guia lancada.",
        "",
        ""
-      ],
-      [
-       "5|Transporte, veículo e combustível",
-       "31/10/2026",
-       -1650,
-       "SP INDUSTRIA DE CARNES LTDA",
-       "",
-       "",
-       "",
-       "10/11/2026",
-       "001/001"
       ]
      ],
      "fat": {
