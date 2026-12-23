@@ -1004,7 +1004,7 @@ function nomeCat(s){return ACENTO[s]||s}
 function pgtoTabela(){
  var F=formasDe();
  if(!F)return '<h4 class="subt">Como o cliente pagou</h4><p class="repnote">'+
-  (ENT==='yo'?'A YO não fatura.':'Depende do Extrato de Vendas Detalhado da adquirente, que só existe em agosto e setembro.')+'</p>';
+  (ENT==='yo'?'A YO não fatura.':'Depende do Extrato de Vendas Detalhado da adquirente, que só existe em agosto, setembro e novembro.')+'</p>';
  var o=F.linhas.slice().sort(function(a,b){return b[1]-a[1]});
  var h='<h4 class="subt">Como o cliente pagou · '+D.meses_nome[MES]+'</h4>'+
   '<table class="xtbl"><thead><tr><th class="l">Forma de pagamento</th><th>Valor</th>'+
@@ -1073,7 +1073,7 @@ function formasDe(mes){
 function pgtoCard(){
  var F=formasDe();
  if(!F)return ['Como o cliente pagou',emC(ENT==='yo'?'a YO não fatura'
-   :'depende do extrato detalhado da adquirente, que só existe em ago e set'),'',''];
+   :'depende do extrato detalhado da adquirente, que só existe em ago, set e nov'),'',''];
  var o=F.linhas.slice().sort(function(a,b){return b[1]-a[1]});
  function curto(n){return n.replace('Cartão de crédito à vista','crédito')
   .replace('Cartão de débito','débito').replace('Dinheiro (fundo fixo)','dinheiro')}
@@ -1845,7 +1845,8 @@ function receita(){
  var OBS={'A&B':'comida e bebida do cardápio, líquido do desconto dado no salão',
   'Taxa de servico':'item do PDV (código 100000), lançado no funcionário 0 SERVICO',
   'Couvert':'dois itens no PDV: *Couvert Artístico e Couvert (99997)',
-  'Taxa de rolha':'cobrança de rolha, item do PDV'};
+  'Taxa de rolha':'cobrança de rolha, item do PDV',
+  'Couvert e taxa de rolha':'couvert artístico, couvert (99997) e rolha: o relatório de categorias do 3LM traz couvert e rolha juntos'};
  var h='';
  if(el){
   h='<table class="xtbl soma"><thead><tr><th class="l">Composição da venda</th><th>'+
@@ -2448,12 +2449,20 @@ def ressalva():
                 'N&atilde;o h&aacute; provis&atilde;o calculada por al&iacute;quota presumida: o painel s&oacute; mostra '
                 'tributo que existe como t&iacute;tulo. '
                 % (D['meses_nome'][ult], brlpt(-ir))) if ir else (
-                'N&atilde;o h&aacute; IRPJ nem CSLL lan&ccedil;ado na base, e o resultado est&aacute; melhor do '
-                'que ser&aacute; enquanto isso n&atilde;o entrar. ')
+                '<b>%s n&atilde;o tem IRPJ nem CSLL no Omie.</b> A COFINS do m&ecirc;s (R$ 28.885,36) &eacute; a previs&atilde;o '
+                'cadastrada com o valor de setembro, e o PIS previsto (R$ 6.258,49) est&aacute; com data de dezembro: as guias '
+                'do m&ecirc;s ainda n&atilde;o chegaram. '
+                % D['meses_nome'][ult].capitalize())
 
     # outubro no caixa: a populacao que a COLUNA mostra, nao a da conciliacao
     fora = [m for m in D['meses'] if m in (D.get('sem_dre') or [])]
     bloco_out = ''
+    # 23/12/2026: mes que ja tem DRE e segue parcial (novembro, com o 3LM na base)
+    for m in (D.get('parciais') or []):
+        if m not in fora:
+            bloco_out += ('<b>%s incompleto e n&atilde;o auditado &mdash; classifica&ccedil;&otilde;es podem mudar.</b> A receita '
+                          '&eacute; a do 3LM do m&ecirc;s inteiro; a despesa &eacute; a que est&aacute; no Omie na data da leitura. '
+                          % {'2026-11': 'Novembro/26', '2026-12': 'Dezembro/26'}.get(m, D['meses_nome'][m]))
     for m in fora:
         q = []
         for emp, nome in (('boldro', 'Boldr&oacute;'), ('yo', 'Y&oacute;')):
@@ -2587,7 +2596,7 @@ SEC_REL = """<section id="relatorios"><div class="wrap">
 <div id="rep-dre" class="repwrap on"><table class="xtbl mat dre"><thead><tr id="drehead"></tr></thead><tbody id="drebody"></tbody></table>
 <div id="tbl-alerta"></div>
 <div id="dre-ajustes"></div>
-<p class="repnote"><b>A receita bruta é o faturamento do mês da venda, não o crédito no banco.</b> Clique nela para abrir por forma de pagamento, e no número de cada forma para ver dia a dia o que foi vendido. Em agosto, setembro e outubro ela vem da extração bruta do 3LM — R$ 163.548,50, R$ 1.058.984,27 e R$ 1.193.067,36 — e abre em A&amp;B, taxa de serviço, couvert e taxa de rolha. A forma de pagamento vem do Extrato de Vendas Detalhado da GetNet em agosto e setembro e do relatório de formas de pagamento do 3LM em outubro.  Competência pela data de emissão do título, mês a mês. Clique no grupo para abrir as contas e na conta para abrir os lançamentos. A conta corrente com partes relacionadas não entra no resultado.</p></div>
+<p class="repnote"><b>A receita bruta é o faturamento do mês da venda, não o crédito no banco.</b> Clique nela para abrir por forma de pagamento, e no número de cada forma para ver dia a dia o que foi vendido. De agosto a novembro ela vem do 3LM, líquida do desconto dado no salão. A forma de pagamento vem do Extrato de Vendas Detalhado da GetNet mais o dinheiro do fundo fixo em agosto, setembro e novembro, com uma linha de ajuste até o total do 3LM, e do relatório de formas de pagamento do 3LM em outubro.  Competência pela data de emissão do título, mês a mês. Clique no grupo para abrir as contas e na conta para abrir os lançamentos. A conta corrente com partes relacionadas não entra no resultado.</p></div>
 
 
 <h3 class="rep-t">Fluxo de caixa (DFC)</h3>

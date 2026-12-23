@@ -1,5 +1,5 @@
 {
- "gerado": "23/12/2026 às 01:25",
+ "gerado": "23/12/2026 às 02:11",
  "meses": [
   "2026-01",
   "2026-02",
@@ -375,7 +375,6 @@
   }
  },
  "sem_dre": [
-  "2026-11",
   "2026-12"
  ],
  "ajustes": {
@@ -6753,6 +6752,39 @@
     ]
    ],
    "formas_nota": "Relatório \"Vendas Por Tipo de Pagamento\" do 3LM, dia a dia. Veio como imagem e foi transcrito: as 7 formas e os 31 dias somam, cada um por si, o Total Geral do mês."
+  },
+  "2026-11": {
+   "fonte_3lm": "3LM",
+   "recebido": 1142608.49,
+   "produtos": 1022029.28,
+   "servico": 120579.21,
+   "servico_pc": 11.8,
+   "abertura": [
+    [
+     "A&B",
+     941282.23
+    ],
+    [
+     "Taxa de servico",
+     120579.21
+    ],
+    [
+     "Couvert e taxa de rolha",
+     80747.05
+    ]
+   ],
+   "desconto": 98141.64,
+   "itens": 17729,
+   "divergencia": null,
+   "grupos": null,
+   "pis": 0.0,
+   "cofins": 0.0,
+   "base_pis": null,
+   "base_cofins": null,
+   "declarada": null,
+   "nota": "não há PIS nem COFINS lançados nesta competência",
+   "omie": 1158935.78,
+   "extra": null
   }
  },
  "seis": {
@@ -11457,7 +11489,7 @@
       "8": -53876.46,
       "11": -88822.65,
       "9": -7500.0,
-      "6": -223425.4500000001,
+      "6": -224038.35,
       "5": -37537.69,
       "4": -358132.49,
       "14": -23215.83,
@@ -11515,7 +11547,7 @@
       "8|Pró-labore": -26000.0,
       "8|Ajuda de custo": -6000.0,
       "8|Gestor administrativo PJ": -8000.0,
-      "6|FGTS e contribuições": -23199.129999999997,
+      "6|FGTS e contribuições": -23812.03,
       "6|Variável": -26655.0,
       "2|COFINS": -28885.36,
       "2|PIS": -6258.49,
@@ -11580,7 +11612,7 @@
       "8|Pró-labore": 2,
       "8|Ajuda de custo": 3,
       "8|Gestor administrativo PJ": 1,
-      "6|FGTS e contribuições": 2,
+      "6|FGTS e contribuições": 3,
       "6|Variável": 4,
       "2|COFINS": 1,
       "2|PIS": 1,
@@ -27668,6 +27700,17 @@
        "IRPJ e CSLL sao apurados por TRIMESTRE e estao lancados no Omie em 2026-09, junto com a guia. Nesta DRE mensal o tributo acompanha a receita que o gerou: o trimestre foi rateado pela receita bruta de cada mes. Multa e juros de R$ 211,87 ficam inteiros em 2026-09, por serem penalidade por atraso e nao imposto sobre a receita do mes.",
        "",
        ""
+      ],
+      [
+       "6|FGTS e contribuições",
+       "30/09/2026",
+       -612.9,
+       "MINISTERIO DA FAZENDA",
+       "",
+       "",
+       "",
+       "18/12/2026",
+       "001/001"
       ]
      ],
      "fat": {
@@ -27742,7 +27785,7 @@
       "NEUTRO": 1600.0,
       "8": -59276.549999999996,
       "6": -219395.31,
-      "5": -88078.96000000002,
+      "5": -89728.96,
       "7": -11059.8,
       "14": -47895.0,
       "11": -60871.159999999996,
@@ -27786,7 +27829,7 @@
       "11|Frete de equipamentos e obra": -418.93,
       "8|Outras despesas administrativas": -551.6,
       "5|Manutenção de equipamentos": -1800.0,
-      "5|Transporte, veículo e combustível": -1796.0,
+      "5|Transporte, veículo e combustível": -3446.0,
       "9|Mídia paga (tráfego)": -3000.0,
       "9|Outros de marketing": -4500.0,
       "11|Prestadores de servicos gerais": -33576.53,
@@ -27854,7 +27897,7 @@
       "11|Frete de equipamentos e obra": 1,
       "8|Outras despesas administrativas": 1,
       "5|Manutenção de equipamentos": 2,
-      "5|Transporte, veículo e combustível": 4,
+      "5|Transporte, veículo e combustível": 5,
       "9|Mídia paga (tráfego)": 2,
       "9|Outros de marketing": 1,
       "11|Prestadores de servicos gerais": 22,
@@ -41460,6 +41503,17 @@
        "Lucro Presumido, presuncao de 8% para IRPJ e 12% para CSLL sobre base de R$ 1067009,32. Provisao calculada, nao ha guia lancada.",
        "",
        ""
+      ],
+      [
+       "5|Transporte, veículo e combustível",
+       "31/10/2026",
+       -1650,
+       "SP INDUSTRIA DE CARNES LTDA",
+       "",
+       "",
+       "",
+       "10/11/2026",
+       "001/001"
       ]
      ],
      "fat": {
@@ -41481,18 +41535,19 @@
       "1": 1158935.7799999996,
       "OR": 14346.74,
       "NEUTRO": 46587.6,
-      "8": -34459.8,
-      "5": -148718.07,
-      "4": -372245.08999999985,
-      "6": -273558.09999999986,
-      "11": -21190.34,
-      "14": -52421.600000000006,
+      "8": -36209.8,
+      "5": -147068.07,
+      "4": -386964.03999999986,
+      "6": -307795.77999999985,
+      "11": -21340.34,
+      "14": -67955.6,
       "7": -12846.519999999999,
       "9": -9000.0,
       "3": -95588.91999999998,
-      "2": -41212.14,
+      "2": -41448.31,
       "13": -13300.0,
-      "CC": -4285.0
+      "CC": -4285.0,
+      "FAT": 1142608.49
      },
      "contas": {
       "1|Receita operacional (salão)": 1158935.7799999996,
@@ -41500,28 +41555,28 @@
       "NEUTRO|Adiantamento de clientes": 46587.6,
       "OR|Devolução de Pagamento Indevido / A maior": 13300.0,
       "8|Sistemas": -4012.8900000000003,
-      "5|Transporte, veículo e combustível": -7868.0,
-      "4|Proteínas (carnes e frutos do mar)": -104188.61,
+      "5|Transporte, veículo e combustível": -6218.0,
+      "4|Proteínas (carnes e frutos do mar)": -108852.61,
       "5|Limpeza e descartáveis": -19115.59,
       "4|Bebidas não alcoólicas": -16065.610000000002,
-      "4|Bebidas alcoólicas": -122496.37999999999,
-      "6|Diarista (OIA)": -71654.62999999999,
-      "4|Outros insumos e diversos": -7214.660000000001,
+      "4|Bebidas alcoólicas": -128461.32999999999,
+      "6|Diarista (OIA)": -92962.96999999999,
+      "4|Outros insumos e diversos": -11304.659999999998,
       "11|Equipamentos e mobiliário": -11850.0,
       "5|Diversos de operação": -1725.0,
-      "8|Contabilidade, jurídico e consultorias": -19603.010000000002,
+      "8|Contabilidade, jurídico e consultorias": -21353.010000000002,
       "5|Alojamento e ajuda de custo para moradia": -73321.67,
       "4|Frete de insumos de alimentos e bebidas": -59251.129999999976,
       "5|Aluguel de máquinas e equipamentos": -531.9,
       "4|Gelo e gases": -6495.0,
       "5|Manutenção de equipamentos": -6240.0,
-      "14|Artistas e couvert": -52421.600000000006,
+      "14|Artistas e couvert": -67955.6,
       "6|ISS | Permanência": -9753.77,
       "7|Outros aluguéis": -10600.0,
       "9|Outros de marketing": -4500.0,
       "6|Férias": -14200.1,
-      "6|Rescisões": -1740.76,
-      "6|FGTS e contribuições": -45067.01,
+      "6|Rescisões": -4312.72,
+      "6|FGTS e contribuições": -55316.39,
       "7|Taxas distritais, TPU, TLL e IPTU": -1186.72,
       "4|Hortifrúti": -29246.72,
       "3|Taxa de cartão crédito": -25016.309999999998,
@@ -41534,7 +41589,7 @@
       "5|Energia elétrica": -4056.95,
       "2|COFINS": -28885.36,
       "6|Remuneração PJ": -17883.64,
-      "11|Prestadores de servicos gerais": -1650.0,
+      "11|Prestadores de servicos gerais": -1800.0,
       "5|Água e esgoto": -3102.56,
       "8|Ajuda de custo": -2000.0,
       "8|Gestor administrativo PJ": -8000.0,
@@ -41546,7 +41601,7 @@
       "13|Pagamento indevido / a maior": -13300.0,
       "6|13º salário": -17073.59,
       "11|Frete de materiais de operação": -1709.72,
-      "6|Salários da operação": -68576.76000000001,
+      "6|Salários da operação": -68684.76000000001,
       "2|Cancelamentos e estornos": -305.87,
       "8|Material de escritório": -843.9,
       "5|Lavanderia": -700.0,
@@ -41554,7 +41609,12 @@
       "11|Obras e reformas": -3200.0,
       "9|Agência e conteúdo": -3000.0,
       "CC|Conta corrente YO Noronha - saída": -4285.0,
-      "2|ICMS-ST e DIFAL": -12020.91
+      "2|ICMS-ST e DIFAL": -12257.08,
+      "FAT|Cartão de crédito à vista": 872279.78,
+      "FAT|Cartão de débito": 127489.07,
+      "FAT|PIX": 107355.78,
+      "FAT|Dinheiro (fundo fixo)": 49367.7,
+      "FAT|Ajuste ao total do 3LM": -13883.84
      },
      "lanc": {
       "1|Receita operacional (salão)": 168,
@@ -41562,28 +41622,28 @@
       "NEUTRO|Adiantamento de clientes": 57,
       "OR|Devolução de Pagamento Indevido / A maior": 1,
       "8|Sistemas": 4,
-      "5|Transporte, veículo e combustível": 14,
-      "4|Proteínas (carnes e frutos do mar)": 42,
+      "5|Transporte, veículo e combustível": 13,
+      "4|Proteínas (carnes e frutos do mar)": 44,
       "5|Limpeza e descartáveis": 14,
       "4|Bebidas não alcoólicas": 24,
-      "4|Bebidas alcoólicas": 38,
-      "6|Diarista (OIA)": 109,
-      "4|Outros insumos e diversos": 8,
+      "4|Bebidas alcoólicas": 39,
+      "6|Diarista (OIA)": 138,
+      "4|Outros insumos e diversos": 9,
       "11|Equipamentos e mobiliário": 3,
       "5|Diversos de operação": 2,
-      "8|Contabilidade, jurídico e consultorias": 7,
+      "8|Contabilidade, jurídico e consultorias": 8,
       "5|Alojamento e ajuda de custo para moradia": 18,
       "4|Frete de insumos de alimentos e bebidas": 39,
       "5|Aluguel de máquinas e equipamentos": 1,
       "4|Gelo e gases": 13,
       "5|Manutenção de equipamentos": 10,
-      "14|Artistas e couvert": 41,
+      "14|Artistas e couvert": 51,
       "6|ISS | Permanência": 29,
       "7|Outros aluguéis": 2,
       "9|Outros de marketing": 1,
       "6|Férias": 4,
-      "6|Rescisões": 1,
-      "6|FGTS e contribuições": 6,
+      "6|Rescisões": 2,
+      "6|FGTS e contribuições": 7,
       "7|Taxas distritais, TPU, TLL e IPTU": 1,
       "4|Hortifrúti": 26,
       "3|Taxa de cartão crédito": 33,
@@ -41596,7 +41656,7 @@
       "5|Energia elétrica": 2,
       "2|COFINS": 1,
       "6|Remuneração PJ": 2,
-      "11|Prestadores de servicos gerais": 3,
+      "11|Prestadores de servicos gerais": 4,
       "5|Água e esgoto": 1,
       "8|Ajuda de custo": 1,
       "8|Gestor administrativo PJ": 1,
@@ -41608,7 +41668,7 @@
       "13|Pagamento indevido / a maior": 1,
       "6|13º salário": 33,
       "11|Frete de materiais de operação": 4,
-      "6|Salários da operação": 32,
+      "6|Salários da operação": 33,
       "2|Cancelamentos e estornos": 1,
       "8|Material de escritório": 4,
       "5|Lavanderia": 1,
@@ -41616,12 +41676,17 @@
       "11|Obras e reformas": 3,
       "9|Agência e conteúdo": 1,
       "CC|Conta corrente YO Noronha - saída": 1,
-      "2|ICMS-ST e DIFAL": 1
+      "2|ICMS-ST e DIFAL": 2,
+      "FAT|Cartão de crédito à vista": 30,
+      "FAT|Cartão de débito": 30,
+      "FAT|Dinheiro (fundo fixo)": 29,
+      "FAT|PIX": 29,
+      "FAT|Ajuste ao total do 3LM": 1
      },
      "familias": {
-      "cozinha": -154710.8099999998,
-      "bar": -151068.4899999999,
-      "comum": -66465.78999999998
+      "cozinha": -159374.80999999982,
+      "bar": -157033.43999999992,
+      "comum": -70555.78999999998
      },
      "itens": [
       [
@@ -45343,17 +45408,6 @@
        "001/001"
       ],
       [
-       "5|Transporte, veículo e combustível",
-       "30/11/2026",
-       -1650,
-       "SP INDUSTRIA DE CARNES LTDA",
-       "",
-       "",
-       "",
-       "10/11/2026",
-       "001/001"
-      ],
-      [
        "6|Diarista (OIA)",
        "05/11/2026",
        -400,
@@ -46826,6 +46880,28 @@
        "",
        "19/11/2026",
        "001/001"
+      ],
+      [
+       "4|Proteínas (carnes e frutos do mar)",
+       "30/11/2026",
+       -2332,
+       "HELIO LEVINBUK",
+       "12403308803",
+       "",
+       "",
+       "24/11/2026",
+       "002/003"
+      ],
+      [
+       "4|Proteínas (carnes e frutos do mar)",
+       "30/11/2026",
+       -2332,
+       "HELIO LEVINBUK",
+       "12403308803",
+       "",
+       "",
+       "01/12/2026",
+       "003/003"
       ],
       [
        "4|Proteínas (carnes e frutos do mar)",
@@ -48731,6 +48807,138 @@
        "001/001"
       ],
       [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -225,
+       "ANTONIO JOSE DA SILVA JUNIOR",
+       "81 98976-4831",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -125,
+       "EDIVALDO IVAN DOS SANTOS",
+       "109.404.504-70",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -200,
+       "FLAVIA MARIA SILVA TORRES",
+       "81 99731-1777",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -525,
+       "JOSE PAULO FERREIRA",
+       "105.377.944-50",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -1100,
+       "PAULO CESAR DA SILVA",
+       "784.524.144-04",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -725,
+       "RAI VINICIUS GUIMARAES",
+       "81 99171-3294",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -325,
+       "THIAGO MACHADO STORCK",
+       "48 99638-3955",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -2225,
+       "VIVIANE DE SOUZA SILVA",
+       "118.316.074-76",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -200,
+       "VOLHA DRAZIELI SOARES DE SOUZA",
+       "87 98835-0451",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -1925,
+       "MANOELLA COSME DA SILVA",
+       "096.486.384-70",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -1925,
+       "KELLY MANUELLA PEREIRA DO NASCIMENTO",
+       "81 99938-5484",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -1254.17,
+       "DAYNARA MARYELLE DE FREITAS SANTOS",
+       "81 99803-8762",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
        "5|Alojamento e ajuda de custo para moradia",
        "27/11/2026",
        -1200,
@@ -48907,6 +49115,127 @@
        "001/001"
       ],
       [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -887.5,
+       "DIOGO BRISOLA MARTINELLI",
+       "81 99736-2728",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -916.67,
+       "JOSE EVANDRO DA SILVA",
+       "136.059.994-09",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "14|Artistas e couvert",
+       "30/11/2026",
+       -1600,
+       "JOAO LUIZ DO NASCIMENTO DA ROCHA",
+       "034.362.754-09",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "14|Artistas e couvert",
+       "30/11/2026",
+       -2500,
+       "53.011.566 CLEITON DE SANTANA NASCIMENTO",
+       "53.011.566/0001-85",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "14|Artistas e couvert",
+       "30/11/2026",
+       -1000,
+       "GEANDRO DE MOURA SILVA",
+       "16.915.885/0001-99",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "14|Artistas e couvert",
+       "30/11/2026",
+       -750,
+       "BRUNO CELIO PORTELA DE SOUZA",
+       "219.874.825-22",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "14|Artistas e couvert",
+       "30/11/2026",
+       -1200,
+       "ANDRE LUIS SANTIAGO EIRAS",
+       "071.738.944-84",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "14|Artistas e couvert",
+       "30/11/2026",
+       -2800,
+       "ANDRE LUIS SANTIAGO EIRAS",
+       "071.738.944-84",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "14|Artistas e couvert",
+       "30/11/2026",
+       -1500,
+       "JUAREZ APARECIDO GOMES DOS SANTOS",
+       "333.709.648-48",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -325,
+       "ZEILSON MEDEIROS MARTILIANO",
+       "065.107.894-69",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -1600,
+       "ANA BEATRIZ TABOSA SILVA",
+       "biatabosa864@gmail.c",
+       "",
+       "",
+       "01/12/2026",
+       "001/001"
+      ],
+      [
        "4|Hortifrúti",
        "23/11/2026",
        -3008.2,
@@ -49080,6 +49409,50 @@
        "",
        "",
        "13/12/2026",
+       "001/001"
+      ],
+      [
+       "4|Outros insumos e diversos",
+       "30/11/2026",
+       -4090,
+       "JOSE RAMALHO MIRANDA DA SILVA",
+       "84996332799",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -1600,
+       "RAMATHYS AGRYLAR MENEZES DA SILVA",
+       "084.430.904-48",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Rescisões",
+       "30/11/2026",
+       -2571.96,
+       "ROBERT DE MELO CRUZ DE JESUS",
+       "71985490520",
+       "",
+       "",
+       "03/12/2026",
+       "001/001"
+      ],
+      [
+       "8|Contabilidade, jurídico e consultorias",
+       "30/11/2026",
+       -1750,
+       "EXACT APOIO ADMINISTRATIVO LTDA",
+       "315",
+       "",
+       "",
+       "15/12/2026",
        "001/001"
       ],
       [
@@ -50601,6 +50974,17 @@
        "001/001"
       ],
       [
+       "11|Prestadores de servicos gerais",
+       "30/11/2026",
+       -150,
+       "ELIANE DA SILVA VALE",
+       "69 993404353",
+       "",
+       "",
+       "09/12/2026",
+       "001/001"
+      ],
+      [
        "4|Bebidas alcoólicas",
        "04/11/2026",
        -2279.88,
@@ -50612,6 +50996,171 @@
        "001/001"
       ],
       [
+       "4|Bebidas alcoólicas",
+       "30/11/2026",
+       -5964.95,
+       "INGA - DISTRIBUIDORA LTDA",
+       "NF 000390221",
+       "",
+       "",
+       "09/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -1225,
+       "VIVIANE DE SOUZA SILVA",
+       "118.316.074-76",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -100,
+       "THIAGO MACHADO STORCK",
+       "839.734.940-53",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -700,
+       "PAULO CESAR DA SILVA",
+       "784.524.144-04",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -250,
+       "VOLHA DRAZIELI SOARES DE SOUZA",
+       "87 98835-0451",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -575,
+       "INACIO ADRIANO DE LIMA",
+       "092.597.824-81",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -325,
+       "EDIVALDO IVAN DOS SANTOS",
+       "109.404.504-70",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -150,
+       "DIOGO BRISOLA MARTINELLI",
+       "81 99736-2728",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -600,
+       "DAYNARA MARYELLE DE FREITAS SANTOS",
+       "81 99803-8762",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -450,
+       "JOSE EVANDRO DA SILVA",
+       "136.059.994-09",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -375,
+       "ANTONIO CARLOS CHERU",
+       "014.586.677-74",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "14|Artistas e couvert",
+       "30/11/2026",
+       -2500,
+       "ANDRE LUIS SANTIAGO EIRAS",
+       "071.738.944-84",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "14|Artistas e couvert",
+       "30/11/2026",
+       -375,
+       "LUCAS FERREIRA DA SILVA",
+       "087.966.754-03",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -400,
+       "JOSE MANOEL DOS SANTOS",
+       "711.713.024-52",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "14|Artistas e couvert",
+       "30/11/2026",
+       -1309,
+       "ANDRE LUIS SANTIAGO EIRAS",
+       "071.738.944-84",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
        "6|FGTS e contribuições",
        "30/11/2026",
        -9954.73,
@@ -50620,6 +51169,28 @@
        "",
        "",
        "18/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Salários da operação",
+       "30/11/2026",
+       -108,
+       "GABRIEL IZAIAS DA SILVA",
+       "81989802593",
+       "",
+       "",
+       "10/12/2026",
+       "001/001"
+      ],
+      [
+       "6|Diarista (OIA)",
+       "30/11/2026",
+       -75,
+       "ANTONIO JOSE DA SILVA JUNIOR",
+       "81 98976-4831",
+       "",
+       "",
+       "10/12/2026",
        "001/001"
       ],
       [
@@ -51525,6 +52096,17 @@
        "002/002"
       ],
       [
+       "6|FGTS e contribuições",
+       "30/11/2026",
+       -10249.38,
+       "MINISTERIO DA FAZENDA",
+       "",
+       "",
+       "",
+       "18/12/2026",
+       "001/001"
+      ],
+      [
        "4|Bebidas alcoólicas",
        "17/11/2026",
        -3161.05,
@@ -51569,6 +52151,17 @@
        "004/004"
       ],
       [
+       "2|ICMS-ST e DIFAL",
+       "30/11/2026",
+       -236.17,
+       "SECRETARIA DA FAZENDA",
+       "",
+       "",
+       "",
+       "22/12/2026",
+       "001/001"
+      ],
+      [
        "4|Bebidas alcoólicas",
        "26/11/2026",
        -2064.92,
@@ -51611,6 +52204,1077 @@
        "",
        "27/02/2027",
        "003/003"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "01/11/2026",
+       24356.51,
+       "42 venda(s)",
+       "",
+       "",
+       "taxa R$ 268,61"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "02/11/2026",
+       29685.79,
+       "62 venda(s)",
+       "",
+       "",
+       "taxa R$ 366,03"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "03/11/2026",
+       25821.64,
+       "52 venda(s)",
+       "",
+       "",
+       "taxa R$ 286,02"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "04/11/2026",
+       23946.48,
+       "43 venda(s)",
+       "",
+       "",
+       "taxa R$ 308,53"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "05/11/2026",
+       21861.3,
+       "41 venda(s)",
+       "",
+       "",
+       "taxa R$ 252,24"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "06/11/2026",
+       25589.11,
+       "41 venda(s)",
+       "",
+       "",
+       "taxa R$ 304,09"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "07/11/2026",
+       37465.7,
+       "72 venda(s)",
+       "",
+       "",
+       "taxa R$ 452,94"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "08/11/2026",
+       38604.38,
+       "67 venda(s)",
+       "",
+       "",
+       "taxa R$ 428,76"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "09/11/2026",
+       17113.84,
+       "29 venda(s)",
+       "",
+       "",
+       "taxa R$ 184,25"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "10/11/2026",
+       26529.77,
+       "45 venda(s)",
+       "",
+       "",
+       "taxa R$ 312,26"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "11/11/2026",
+       24157.34,
+       "68 venda(s)",
+       "",
+       "",
+       "taxa R$ 304,25"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "12/11/2026",
+       47844.32,
+       "79 venda(s)",
+       "",
+       "",
+       "taxa R$ 600,10"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "13/11/2026",
+       55190.02,
+       "77 venda(s)",
+       "",
+       "",
+       "taxa R$ 708,63"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "14/11/2026",
+       28648.28,
+       "65 venda(s)",
+       "",
+       "",
+       "taxa R$ 320,98"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "15/11/2026",
+       39723.56,
+       "76 venda(s)",
+       "",
+       "",
+       "taxa R$ 443,79"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "16/11/2026",
+       20606.88,
+       "37 venda(s)",
+       "",
+       "",
+       "taxa R$ 262,33"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "17/11/2026",
+       31972.58,
+       "52 venda(s)",
+       "",
+       "",
+       "taxa R$ 365,60"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "18/11/2026",
+       27287.62,
+       "51 venda(s)",
+       "",
+       "",
+       "taxa R$ 292,05"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "19/11/2026",
+       29108.99,
+       "50 venda(s)",
+       "",
+       "",
+       "taxa R$ 317,31"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "20/11/2026",
+       43801.78,
+       "71 venda(s)",
+       "",
+       "",
+       "taxa R$ 475,86"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "21/11/2026",
+       33339.45,
+       "54 venda(s)",
+       "",
+       "",
+       "taxa R$ 412,18"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "22/11/2026",
+       28993.93,
+       "58 venda(s)",
+       "",
+       "",
+       "taxa R$ 325,63"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "23/11/2026",
+       17484.52,
+       "38 venda(s)",
+       "",
+       "",
+       "taxa R$ 208,23"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "24/11/2026",
+       20460.4,
+       "38 venda(s)",
+       "",
+       "",
+       "taxa R$ 241,34"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "25/11/2026",
+       20343.14,
+       "41 venda(s)",
+       "",
+       "",
+       "taxa R$ 229,11"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "26/11/2026",
+       21417.9,
+       "47 venda(s)",
+       "",
+       "",
+       "taxa R$ 266,27"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "27/11/2026",
+       24301.32,
+       "41 venda(s)",
+       "",
+       "",
+       "taxa R$ 284,22"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "28/11/2026",
+       33813.82,
+       "63 venda(s)",
+       "",
+       "",
+       "taxa R$ 380,95"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "29/11/2026",
+       30997.15,
+       "64 venda(s)",
+       "",
+       "",
+       "taxa R$ 381,34"
+      ],
+      [
+       "FAT|Cartão de crédito à vista",
+       "30/11/2026",
+       21812.26,
+       "32 venda(s)",
+       "",
+       "",
+       "taxa R$ 253,64"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "01/11/2026",
+       3145.86,
+       "9 venda(s)",
+       "",
+       "",
+       "taxa R$ 31,64"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "02/11/2026",
+       3065.5,
+       "18 venda(s)",
+       "",
+       "",
+       "taxa R$ 28,68"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "03/11/2026",
+       1427.53,
+       "5 venda(s)",
+       "",
+       "",
+       "taxa R$ 13,43"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "04/11/2026",
+       6286.28,
+       "11 venda(s)",
+       "",
+       "",
+       "taxa R$ 58,80"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "05/11/2026",
+       911.35,
+       "4 venda(s)",
+       "",
+       "",
+       "taxa R$ 8,19"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "06/11/2026",
+       957.8,
+       "6 venda(s)",
+       "",
+       "",
+       "taxa R$ 8,68"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "07/11/2026",
+       2938.79,
+       "17 venda(s)",
+       "",
+       "",
+       "taxa R$ 27,19"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "08/11/2026",
+       4954.34,
+       "20 venda(s)",
+       "",
+       "",
+       "taxa R$ 45,74"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "09/11/2026",
+       1593.06,
+       "6 venda(s)",
+       "",
+       "",
+       "taxa R$ 14,74"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "10/11/2026",
+       6231.18,
+       "14 venda(s)",
+       "",
+       "",
+       "taxa R$ 57,52"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "11/11/2026",
+       4945.44,
+       "17 venda(s)",
+       "",
+       "",
+       "taxa R$ 45,22"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "12/11/2026",
+       8315.92,
+       "18 venda(s)",
+       "",
+       "",
+       "taxa R$ 76,99"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "13/11/2026",
+       7907.18,
+       "13 venda(s)",
+       "",
+       "",
+       "taxa R$ 72,44"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "14/11/2026",
+       7431.19,
+       "21 venda(s)",
+       "",
+       "",
+       "taxa R$ 68,45"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "15/11/2026",
+       3679.03,
+       "10 venda(s)",
+       "",
+       "",
+       "taxa R$ 33,87"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "16/11/2026",
+       1410.22,
+       "4 venda(s)",
+       "",
+       "",
+       "taxa R$ 13,23"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "17/11/2026",
+       5371.88,
+       "10 venda(s)",
+       "",
+       "",
+       "taxa R$ 49,20"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "18/11/2026",
+       3948.22,
+       "9 venda(s)",
+       "",
+       "",
+       "taxa R$ 36,41"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "19/11/2026",
+       3963.95,
+       "15 venda(s)",
+       "",
+       "",
+       "taxa R$ 36,23"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "20/11/2026",
+       1001.07,
+       "5 venda(s)",
+       "",
+       "",
+       "taxa R$ 9,19"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "21/11/2026",
+       4905.56,
+       "11 venda(s)",
+       "",
+       "",
+       "taxa R$ 45,64"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "22/11/2026",
+       4486.03,
+       "14 venda(s)",
+       "",
+       "",
+       "taxa R$ 40,83"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "23/11/2026",
+       2537.96,
+       "9 venda(s)",
+       "",
+       "",
+       "taxa R$ 22,86"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "24/11/2026",
+       3067.27,
+       "8 venda(s)",
+       "",
+       "",
+       "taxa R$ 28,67"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "25/11/2026",
+       2025.75,
+       "7 venda(s)",
+       "",
+       "",
+       "taxa R$ 18,65"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "26/11/2026",
+       6314.94,
+       "12 venda(s)",
+       "",
+       "",
+       "taxa R$ 64,73"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "27/11/2026",
+       6795.34,
+       "12 venda(s)",
+       "",
+       "",
+       "taxa R$ 63,68"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "28/11/2026",
+       9915.5,
+       "20 venda(s)",
+       "",
+       "",
+       "taxa R$ 91,15"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "29/11/2026",
+       6215.09,
+       "16 venda(s)",
+       "",
+       "",
+       "taxa R$ 60,42"
+      ],
+      [
+       "FAT|Cartão de débito",
+       "30/11/2026",
+       1739.84,
+       "5 venda(s)",
+       "",
+       "",
+       "taxa R$ 16,72"
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "01/11/2026",
+       3438.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "02/11/2026",
+       4322.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "03/11/2026",
+       2065.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "04/11/2026",
+       3208.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "06/11/2026",
+       716.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "07/11/2026",
+       484.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "08/11/2026",
+       1374.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "09/11/2026",
+       11.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "10/11/2026",
+       929.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "11/11/2026",
+       1470.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "12/11/2026",
+       1200.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "13/11/2026",
+       220.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "14/11/2026",
+       1138.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "15/11/2026",
+       825.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "16/11/2026",
+       1644.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "17/11/2026",
+       496.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "18/11/2026",
+       5647.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "19/11/2026",
+       872.7,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "20/11/2026",
+       892.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "21/11/2026",
+       337.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "22/11/2026",
+       976.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "23/11/2026",
+       921.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "24/11/2026",
+       761.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "25/11/2026",
+       501.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "26/11/2026",
+       3070.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "27/11/2026",
+       2290.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "28/11/2026",
+       4480.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "29/11/2026",
+       2790.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Dinheiro (fundo fixo)",
+       "30/11/2026",
+       2290.0,
+       "1 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "01/11/2026",
+       6515.03,
+       "15 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "02/11/2026",
+       3362.31,
+       "6 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "03/11/2026",
+       1204.89,
+       "8 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "04/11/2026",
+       6141.88,
+       "5 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "05/11/2026",
+       3595.82,
+       "9 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "06/11/2026",
+       1385.53,
+       "4 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "07/11/2026",
+       778.88,
+       "7 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "08/11/2026",
+       1848.92,
+       "4 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "09/11/2026",
+       2002.55,
+       "7 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "10/11/2026",
+       4528.12,
+       "13 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "11/11/2026",
+       9316.32,
+       "18 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "12/11/2026",
+       5111.9,
+       "9 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "13/11/2026",
+       5208.14,
+       "13 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "14/11/2026",
+       1705.18,
+       "8 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "15/11/2026",
+       4080.26,
+       "11 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "17/11/2026",
+       1062.97,
+       "7 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "18/11/2026",
+       4190.02,
+       "10 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "19/11/2026",
+       2564.94,
+       "6 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "20/11/2026",
+       7626.07,
+       "16 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "21/11/2026",
+       5147.14,
+       "13 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "22/11/2026",
+       4815.88,
+       "15 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "23/11/2026",
+       3668.9,
+       "8 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "24/11/2026",
+       2331.54,
+       "3 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "25/11/2026",
+       790.72,
+       "3 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "26/11/2026",
+       1023.66,
+       "9 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "27/11/2026",
+       1704.64,
+       "4 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "28/11/2026",
+       3647.32,
+       "9 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "29/11/2026",
+       7931.23,
+       "15 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|PIX",
+       "30/11/2026",
+       4065.02,
+       "6 venda(s)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "FAT|Ajuste ao total do 3LM",
+       "",
+       -13883.84,
+       "diferença entre o reconstruído pela GetNet e o relatório do 3LM",
+       "",
+       "",
+       "1.22% do total"
       ],
       [
        "5|Limpeza e descartáveis",
@@ -51766,7 +53430,19 @@
        "",
        ""
       ]
-     ]
+     ],
+     "fat": {
+      "valor": 1142608.49,
+      "fonte": "3LM",
+      "detalhe": "Relatorio 'Vendas por Categoria' do 3LM, 01 a 30/11/2026, com faturamento, emitido em 18/12/2026: 17.729 itens, liquido de desconto. Curva ABC do mesmo mes: bruto R$ 1.240.750,13, desconto R$ 98.141,64. A categoria TAXA DE ROLHA do relatorio traz junto o item COUVERT (99997); como o relatorio so da o liquido por categoria, couvert e rolha entram numa linha so.",
+      "abertura": {
+       "A&B": 941282.23,
+       "Taxa de servico": 120579.21,
+       "Couvert e taxa de rolha": 80747.05
+      },
+      "desconto": 98141.64,
+      "itens": 17729
+     }
     },
     "2026-07": {
      "grupos": {
@@ -51795,126 +53471,124 @@
     },
     "2026-12": {
      "grupos": {
-      "8": -42620.93,
-      "6": -156228.1,
+      "8": -40870.93,
+      "6": -121377.52000000002,
       "5": -109404.16,
-      "11": -22063.850000000002,
+      "11": -21913.850000000002,
       "7": -11659.8,
-      "2": -35380.02,
-      "4": -273764.58999999985,
-      "14": -54550.0,
+      "2": -35143.85,
+      "4": -261377.63999999984,
       "CC": -245867.0,
       "9": -13500.0,
+      "14": -39016.0,
       "3": -1417.01
      },
      "contas": {
       "8|Sistemas": -3477.8900000000003,
-      "6|Diarista (OIA)": -50723.34,
+      "6|Diarista (OIA)": -29415.0,
       "5|Alojamento e ajuda de custo para moradia": -74292.5,
       "6|Variável": -10504.0,
       "11|Investimentos diversos": -1250.0,
       "7|Seguros": -1059.8,
-      "8|Contabilidade, jurídico e consultorias": -29143.04,
+      "8|Contabilidade, jurídico e consultorias": -27393.04,
       "2|COFINS": -28885.36,
       "2|PIS": -6258.49,
       "11|Equipamentos e mobiliário": -9765.0,
       "4|Gelo e gases": -6127.05,
       "6|Remuneração PJ": -3500.0,
-      "11|Prestadores de servicos gerais": -9747.2,
+      "11|Prestadores de servicos gerais": -9597.2,
       "7|Outros aluguéis": -10600.0,
       "5|Energia elétrica": -971.07,
       "5|Água e esgoto": -1408.68,
       "5|Transporte, veículo e combustível": -5346.0,
       "8|Ajuda de custo": -2000.0,
       "8|Gestor administrativo PJ": -8000.0,
-      "6|FGTS e contribuições": -50756.579999999994,
-      "4|Proteínas (carnes e frutos do mar)": -47159.4,
+      "6|FGTS e contribuições": -39894.299999999996,
       "5|Manutenção de equipamentos": -8117.67,
-      "14|Artistas e couvert": -54550.0,
       "4|Frete de insumos de alimentos e bebidas": -64038.79999999995,
       "4|Hortifrúti": -42840.920000000006,
-      "6|Rescisões": -4387.39,
+      "4|Proteínas (carnes e frutos do mar)": -44827.4,
+      "6|Rescisões": -1815.4299999999998,
       "6|Uniformes, EPI e exames": -540.0,
       "CC|Conta corrente YO Noronha - saída": -245867.0,
-      "4|Outros insumos e diversos": -5526.01,
       "4|Secos e mercearia": -16320.52,
       "9|Mídia paga (tráfego)": -1500.0,
       "11|Frete de materiais de operação": -1301.65,
       "6|ISS | Permanência": -4024.73,
       "9|Outros de marketing": -4500.0,
-      "6|Salários da operação": -432.0,
+      "6|Salários da operação": -324.0,
       "6|Férias": -4291.38,
       "9|Marketing e divulgação de eventos": -4500.0,
+      "4|Outros insumos e diversos": -1436.01,
       "5|Limpeza e descartáveis": -18268.24,
-      "4|Bebidas alcoólicas": -63918.549999999996,
       "4|Bebidas não alcoólicas": -6767.8200000000015,
       "4|Frios, laticínios e congelados": -16231.52,
+      "14|Artistas e couvert": -39016.0,
+      "4|Bebidas alcoólicas": -57953.6,
       "4|Água mineral": -4834.0,
       "6|Alimentação de colaboradores": -4752.7699999999995,
       "3|Comissões sobre vendas": -1417.01,
+      "6|Despesa indireta de pessoal operacional": -773.33,
       "6|Passagens aéreas da equipe": -4310.68,
       "9|Agência e conteúdo": -3000.0,
       "6|13º salário": -17231.900000000005,
-      "5|Diversos de operação": -1000.0,
-      "2|ICMS-ST e DIFAL": -236.17,
-      "6|Despesa indireta de pessoal operacional": -773.33
+      "5|Diversos de operação": -1000.0
      },
      "lanc": {
       "8|Sistemas": 3,
-      "6|Diarista (OIA)": 88,
+      "6|Diarista (OIA)": 59,
       "5|Alojamento e ajuda de custo para moradia": 21,
       "6|Variável": 1,
       "11|Investimentos diversos": 1,
       "7|Seguros": 1,
-      "8|Contabilidade, jurídico e consultorias": 12,
+      "8|Contabilidade, jurídico e consultorias": 11,
       "2|COFINS": 1,
       "2|PIS": 1,
       "11|Equipamentos e mobiliário": 7,
       "4|Gelo e gases": 7,
       "6|Remuneração PJ": 1,
-      "11|Prestadores de servicos gerais": 14,
+      "11|Prestadores de servicos gerais": 13,
       "7|Outros aluguéis": 1,
       "5|Energia elétrica": 1,
       "5|Água e esgoto": 1,
       "5|Transporte, veículo e combustível": 4,
       "8|Ajuda de custo": 1,
       "8|Gestor administrativo PJ": 1,
-      "6|FGTS e contribuições": 28,
-      "4|Proteínas (carnes e frutos do mar)": 22,
+      "6|FGTS e contribuições": 26,
       "5|Manutenção de equipamentos": 5,
-      "14|Artistas e couvert": 34,
       "4|Frete de insumos de alimentos e bebidas": 55,
       "4|Hortifrúti": 22,
-      "6|Rescisões": 3,
+      "4|Proteínas (carnes e frutos do mar)": 21,
+      "6|Rescisões": 2,
       "6|Uniformes, EPI e exames": 3,
       "CC|Conta corrente YO Noronha - saída": 7,
-      "4|Outros insumos e diversos": 4,
       "4|Secos e mercearia": 12,
       "9|Mídia paga (tráfego)": 1,
       "11|Frete de materiais de operação": 5,
       "6|ISS | Permanência": 14,
       "9|Outros de marketing": 1,
-      "6|Salários da operação": 2,
+      "6|Salários da operação": 1,
       "6|Férias": 3,
       "9|Marketing e divulgação de eventos": 2,
+      "4|Outros insumos e diversos": 3,
       "5|Limpeza e descartáveis": 11,
-      "4|Bebidas alcoólicas": 15,
       "4|Bebidas não alcoólicas": 11,
       "4|Frios, laticínios e congelados": 7,
+      "14|Artistas e couvert": 24,
+      "4|Bebidas alcoólicas": 14,
       "4|Água mineral": 2,
       "6|Alimentação de colaboradores": 6,
       "3|Comissões sobre vendas": 1,
+      "6|Despesa indireta de pessoal operacional": 1,
       "6|Passagens aéreas da equipe": 1,
       "9|Agência e conteúdo": 1,
       "6|13º salário": 37,
-      "5|Diversos de operação": 1,
-      "2|ICMS-ST e DIFAL": 1,
-      "6|Despesa indireta de pessoal operacional": 1
+      "5|Diversos de operação": 1
      },
      "familias": {
-      "bar": -81647.42000000001,
-      "cozinha": -122552.36000000002,
-      "comum": -69564.80999999994
+      "bar": -75682.47,
+      "comum": -65474.80999999996,
+      "cozinha": -120220.36000000002
      },
      "itens": [
       [
@@ -52358,17 +54032,6 @@
        "012/012"
       ],
       [
-       "4|Proteínas (carnes e frutos do mar)",
-       "17/12/2026",
-       -2332,
-       "HELIO LEVINBUK",
-       "12403308803",
-       "",
-       "",
-       "24/11/2026",
-       "002/003"
-      ],
-      [
        "8|Contabilidade, jurídico e consultorias",
        "19/12/2026",
        -3519.37,
@@ -52391,138 +54054,6 @@
        "002/003"
       ],
       [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -225,
-       "ANTONIO JOSE DA SILVA JUNIOR",
-       "81 98976-4831",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -125,
-       "EDIVALDO IVAN DOS SANTOS",
-       "109.404.504-70",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -200,
-       "FLAVIA MARIA SILVA TORRES",
-       "81 99731-1777",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -525,
-       "JOSE PAULO FERREIRA",
-       "105.377.944-50",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -1100,
-       "PAULO CESAR DA SILVA",
-       "784.524.144-04",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -725,
-       "RAI VINICIUS GUIMARAES",
-       "81 99171-3294",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -325,
-       "THIAGO MACHADO STORCK",
-       "48 99638-3955",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -2225,
-       "VIVIANE DE SOUZA SILVA",
-       "118.316.074-76",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -200,
-       "VOLHA DRAZIELI SOARES DE SOUZA",
-       "87 98835-0451",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -1925,
-       "MANOELLA COSME DA SILVA",
-       "096.486.384-70",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -1925,
-       "KELLY MANUELLA PEREIRA DO NASCIMENTO",
-       "81 99938-5484",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -1254.17,
-       "DAYNARA MARYELLE DE FREITAS SANTOS",
-       "81 99803-8762",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
        "5|Manutenção de equipamentos",
        "01/12/2026",
        -1377.58,
@@ -52534,132 +54065,11 @@
        "001/001"
       ],
       [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -887.5,
-       "DIOGO BRISOLA MARTINELLI",
-       "81 99736-2728",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -916.67,
-       "JOSE EVANDRO DA SILVA",
-       "136.059.994-09",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "14|Artistas e couvert",
-       "01/12/2026",
-       -1600,
-       "JOAO LUIZ DO NASCIMENTO DA ROCHA",
-       "034.362.754-09",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "14|Artistas e couvert",
-       "01/12/2026",
-       -2500,
-       "53.011.566 CLEITON DE SANTANA NASCIMENTO",
-       "53.011.566/0001-85",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "14|Artistas e couvert",
-       "01/12/2026",
-       -1000,
-       "GEANDRO DE MOURA SILVA",
-       "16.915.885/0001-99",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "14|Artistas e couvert",
-       "01/12/2026",
-       -750,
-       "BRUNO CELIO PORTELA DE SOUZA",
-       "219.874.825-22",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "14|Artistas e couvert",
-       "01/12/2026",
-       -1200,
-       "ANDRE LUIS SANTIAGO EIRAS",
-       "071.738.944-84",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "14|Artistas e couvert",
-       "01/12/2026",
-       -2800,
-       "ANDRE LUIS SANTIAGO EIRAS",
-       "071.738.944-84",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "14|Artistas e couvert",
-       "01/12/2026",
-       -1500,
-       "JUAREZ APARECIDO GOMES DOS SANTOS",
-       "333.709.648-48",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
        "4|Frete de insumos de alimentos e bebidas",
        "01/12/2026",
        -7327,
        "TORRE ALTA SERVICOS E REPRESENTACOES LTDA",
        "",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -325,
-       "ZEILSON MEDEIROS MARTILIANO",
-       "065.107.894-69",
-       "",
-       "",
-       "01/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "01/12/2026",
-       -1600,
-       "ANA BEATRIZ TABOSA SILVA",
-       "biatabosa864@gmail.c",
        "",
        "",
        "01/12/2026",
@@ -52776,17 +54186,6 @@
        "001/001"
       ],
       [
-       "4|Outros insumos e diversos",
-       "03/12/2026",
-       -4090,
-       "JOSE RAMALHO MIRANDA DA SILVA",
-       "84996332799",
-       "",
-       "",
-       "03/12/2026",
-       "001/001"
-      ],
-      [
        "4|Secos e mercearia",
        "02/12/2026",
        -676.8,
@@ -52820,44 +54219,11 @@
        "001/007"
       ],
       [
-       "6|Diarista (OIA)",
-       "03/12/2026",
-       -1600,
-       "RAMATHYS AGRYLAR MENEZES DA SILVA",
-       "084.430.904-48",
-       "",
-       "",
-       "03/12/2026",
-       "001/001"
-      ],
-      [
        "9|Mídia paga (tráfego)",
        "03/12/2026",
        -1500,
        "AZION MARKETING E PERFORMANCE LTDA",
        "",
-       "",
-       "",
-       "15/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Rescisões",
-       "03/12/2026",
-       -2571.96,
-       "ROBERT DE MELO CRUZ DE JESUS",
-       "71985490520",
-       "",
-       "",
-       "03/12/2026",
-       "001/001"
-      ],
-      [
-       "8|Contabilidade, jurídico e consultorias",
-       "02/12/2026",
-       -1750,
-       "EXACT APOIO ADMINISTRATIVO LTDA",
-       "315",
        "",
        "",
        "15/12/2026",
@@ -53315,17 +54681,6 @@
        "001/001"
       ],
       [
-       "11|Prestadores de servicos gerais",
-       "05/12/2026",
-       -150,
-       "ELIANE DA SILVA VALE",
-       "69 993404353",
-       "",
-       "",
-       "09/12/2026",
-       "001/001"
-      ],
-      [
        "11|Equipamentos e mobiliário",
        "03/12/2026",
        -65,
@@ -53392,50 +54747,6 @@
        "001/001"
       ],
       [
-       "4|Bebidas alcoólicas",
-       "09/12/2026",
-       -5964.95,
-       "INGA - DISTRIBUIDORA LTDA",
-       "NF 000390221",
-       "",
-       "",
-       "09/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -1225,
-       "VIVIANE DE SOUZA SILVA",
-       "118.316.074-76",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -100,
-       "THIAGO MACHADO STORCK",
-       "839.734.940-53",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -700,
-       "PAULO CESAR DA SILVA",
-       "784.524.144-04",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
        "4|Bebidas não alcoólicas",
        "01/12/2026",
        -486,
@@ -53450,41 +54761,8 @@
        "6|Diarista (OIA)",
        "10/12/2026",
        -250,
-       "VOLHA DRAZIELI SOARES DE SOUZA",
-       "87 98835-0451",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -250,
        "FLAVIA MARIA SILVA TORRES",
        "064.472.324-10",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -575,
-       "INACIO ADRIANO DE LIMA",
-       "092.597.824-81",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -325,
-       "EDIVALDO IVAN DOS SANTOS",
-       "109.404.504-70",
        "",
        "",
        "10/12/2026",
@@ -53507,50 +54785,6 @@
        -300,
        "ZEILSON MEDEIROS MARTILIANO",
        "065.107.894-68",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -150,
-       "DIOGO BRISOLA MARTINELLI",
-       "81 99736-2728",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -600,
-       "DAYNARA MARYELLE DE FREITAS SANTOS",
-       "81 99803-8762",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -450,
-       "JOSE EVANDRO DA SILVA",
-       "136.059.994-09",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -375,
-       "ANTONIO CARLOS CHERU",
-       "014.586.677-74",
        "",
        "",
        "10/12/2026",
@@ -53614,42 +54848,9 @@
       [
        "14|Artistas e couvert",
        "10/12/2026",
-       -2500,
-       "ANDRE LUIS SANTIAGO EIRAS",
-       "071.738.944-84",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "14|Artistas e couvert",
-       "10/12/2026",
-       -375,
-       "LUCAS FERREIRA DA SILVA",
-       "087.966.754-03",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "14|Artistas e couvert",
-       "10/12/2026",
        -1500,
        "ANDRE LUIS SANTIAGO EIRAS",
        "071.738.944-84",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -400,
-       "JOSE MANOEL DOS SANTOS",
-       "711.713.024-52",
        "",
        "",
        "10/12/2026",
@@ -53753,17 +54954,6 @@
        "",
        "10/12/2026",
        "001/013"
-      ],
-      [
-       "14|Artistas e couvert",
-       "10/12/2026",
-       -1309,
-       "ANDRE LUIS SANTIAGO EIRAS",
-       "071.738.944-84",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
       ],
       [
        "6|ISS | Permanência",
@@ -53953,33 +55143,11 @@
        "002/002"
       ],
       [
-       "6|Salários da operação",
-       "10/12/2026",
-       -108,
-       "GABRIEL IZAIAS DA SILVA",
-       "81989802593",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
        "6|Uniformes, EPI e exames",
        "10/12/2026",
        -180,
        "CRISTIANE MARIA DE OLIVEIRA SANDES",
        "035.734.724-27",
-       "",
-       "",
-       "10/12/2026",
-       "001/001"
-      ],
-      [
-       "6|Diarista (OIA)",
-       "10/12/2026",
-       -75,
-       "ANTONIO JOSE DA SILVA JUNIOR",
-       "81 98976-4831",
        "",
        "",
        "10/12/2026",
@@ -54621,17 +55789,6 @@
        "",
        "",
        "19/12/2026",
-       "001/001"
-      ],
-      [
-       "6|FGTS e contribuições",
-       "14/12/2026",
-       -612.9,
-       "MINISTERIO DA FAZENDA",
-       "",
-       "",
-       "",
-       "18/12/2026",
        "001/001"
       ],
       [
@@ -56241,17 +57398,6 @@
        "001/001"
       ],
       [
-       "6|FGTS e contribuições",
-       "18/12/2026",
-       -10249.38,
-       "MINISTERIO DA FAZENDA",
-       "",
-       "",
-       "",
-       "18/12/2026",
-       "001/001"
-      ],
-      [
        "14|Artistas e couvert",
        "18/12/2026",
        -1200,
@@ -57038,17 +58184,6 @@
        -1500,
        "ANDRE LUIS SANTIAGO EIRAS",
        "071.738.944-84",
-       "",
-       "",
-       "22/12/2026",
-       "001/001"
-      ],
-      [
-       "2|ICMS-ST e DIFAL",
-       "22/12/2026",
-       -236.17,
-       "SECRETARIA DA FAZENDA",
-       "",
        "",
        "",
        "22/12/2026",
@@ -101682,7 +102817,7 @@
      "grupos": {
       "4": -323224.8599999998,
       "5": -114945.36000000002,
-      "6": -244923.76,
+      "6": -244923.76000000013,
       "11": -23875.56,
       "14": -40892.0,
       "7": -11659.8,
@@ -101739,14 +102874,14 @@
       "6|FGTS e contribuições": -66180.84,
       "3|Comissões sobre vendas": -68879.61,
       "11|Investimentos diversos": -2780.62,
+      "6|Despesa indireta de pessoal operacional": -773.33,
       "6|Passagens aéreas da equipe": -4310.68,
       "6|Variável": -10051.0,
       "9|Agência e conteúdo": -3000.0,
       "2|ICMS-ST e DIFAL": -12020.91,
       "6|13º salário": -18154.43,
       "1|Receita operacional (salão)": 23552.1,
-      "3|Taxa de cartão crédito": -602.35,
-      "6|Despesa indireta de pessoal operacional": -773.33
+      "3|Taxa de cartão crédito": -602.35
      },
      "lanc": {
       "4|Hortifrúti": 21,
@@ -101793,14 +102928,14 @@
       "6|FGTS e contribuições": 33,
       "3|Comissões sobre vendas": 36,
       "11|Investimentos diversos": 2,
+      "6|Despesa indireta de pessoal operacional": 1,
       "6|Passagens aéreas da equipe": 1,
       "6|Variável": 1,
       "9|Agência e conteúdo": 1,
       "2|ICMS-ST e DIFAL": 1,
       "6|13º salário": 38,
       "1|Receita operacional (salão)": 3,
-      "3|Taxa de cartão crédito": 1,
-      "6|Despesa indireta de pessoal operacional": 1
+      "3|Taxa de cartão crédito": 1
      },
      "familias": {
       "cozinha": -116043.80000000005,
@@ -131868,8 +133003,8 @@
      "grupos": {
       "12": 336114.96,
       "OR": 217.94,
-      "8": -44841.1,
-      "6": -54976.450000000004,
+      "8": -44961.06,
+      "6": -54651.450000000004,
       "11": -99061.03000000004,
       "5": -23506.65,
       "7": -31486.91,
@@ -131886,7 +133021,7 @@
       "6|Uniformes, EPI e exames": -536.71,
       "11|Equipamentos e mobiliário": -28805.42,
       "11|Frete de materiais de operação": -5580.599999999999,
-      "6|Benefícios (VT, VR e saúde)": -622.4,
+      "6|Benefícios (VT, VR e saúde)": -297.4,
       "11|Investimentos diversos": -27523.690000000002,
       "5|Material de copa e cozinha": -26.0,
       "7|Arrendamento e aluguel do ponto": -25000.0,
@@ -131910,7 +133045,7 @@
       "6|Diarista (OIA)": -500.0,
       "4|Outros insumos e diversos": -377.94,
       "6|Alimentação de colaboradores": -1829.94,
-      "8|Telefonia e internet": -2111.96,
+      "8|Telefonia e internet": -2231.92,
       "7|Outros aluguéis": -6174.0,
       "8|Material de escritório": -359.94,
       "6|13º salário": -4488.92,
@@ -131932,7 +133067,7 @@
       "6|Uniformes, EPI e exames": 2,
       "11|Equipamentos e mobiliário": 5,
       "11|Frete de materiais de operação": 8,
-      "6|Benefícios (VT, VR e saúde)": 2,
+      "6|Benefícios (VT, VR e saúde)": 1,
       "11|Investimentos diversos": 7,
       "5|Material de copa e cozinha": 1,
       "7|Arrendamento e aluguel do ponto": 1,
@@ -131956,7 +133091,7 @@
       "6|Diarista (OIA)": 1,
       "4|Outros insumos e diversos": 1,
       "6|Alimentação de colaboradores": 2,
-      "8|Telefonia e internet": 2,
+      "8|Telefonia e internet": 3,
       "7|Outros aluguéis": 3,
       "8|Material de escritório": 1,
       "6|13º salário": 5,
@@ -132869,17 +134004,6 @@
        "001/003"
       ],
       [
-       "6|Benefícios (VT, VR e saúde)",
-       "26/11/2026",
-       -325,
-       "KARINE MACIEL VITOR RODRIGUES",
-       "81988085617",
-       "",
-       "",
-       "26/11/2026",
-       "001/001"
-      ],
-      [
        "7|Taxas distritais, TPU, TLL e IPTU",
        "26/11/2026",
        -289.2,
@@ -133064,6 +134188,17 @@
        "",
        "",
        "30/11/2026",
+       "001/001"
+      ],
+      [
+       "8|Telefonia e internet",
+       "30/11/2026",
+       -119.96,
+       "TIM S A",
+       "",
+       "",
+       "",
+       "20/12/2026",
        "001/001"
       ],
       [
@@ -142765,9 +143900,9 @@
      "grupos": {
       "CC": 120000.0,
       "4": 2560.74,
-      "8": -39638.36,
+      "8": -39518.4,
       "11": -55680.06,
-      "6": -41116.51000000001,
+      "6": -41441.51000000001,
       "5": -8126.89,
       "7": -25701.58,
       "12": -13648.15,
@@ -142782,7 +143917,7 @@
       "6|Variável": -31513.0,
       "11|Obras e reformas": -40288.42,
       "8|Salario csc": -5799.0,
-      "6|Benefícios (VT, VR e saúde)": -1422.4,
+      "6|Benefícios (VT, VR e saúde)": -1747.4,
       "6|FGTS e contribuições": -897.23,
       "5|Energia elétrica": -2443.1600000000003,
       "7|Arrendamento e aluguel do ponto": -25000.0,
@@ -142798,7 +143933,6 @@
       "11|Frete de materiais de operação": -2961.87,
       "5|Material de manutenção": -82.72,
       "4|Secos e mercearia": -415.38,
-      "8|Telefonia e internet": -119.96,
       "5|Transporte, veículo e combustível": -3111.01,
       "11|Frete de equipamentos e obra": -3050.77,
       "10|Juros e multas": -191.49,
@@ -142813,7 +143947,7 @@
       "6|Variável": 2,
       "11|Obras e reformas": 8,
       "8|Salario csc": 2,
-      "6|Benefícios (VT, VR e saúde)": 3,
+      "6|Benefícios (VT, VR e saúde)": 4,
       "6|FGTS e contribuições": 1,
       "5|Energia elétrica": 2,
       "7|Arrendamento e aluguel do ponto": 1,
@@ -142829,7 +143963,6 @@
       "11|Frete de materiais de operação": 1,
       "5|Material de manutenção": 1,
       "4|Secos e mercearia": 1,
-      "8|Telefonia e internet": 1,
       "5|Transporte, veículo e combustível": 2,
       "11|Frete de equipamentos e obra": 3,
       "10|Juros e multas": 1,
@@ -143116,6 +144249,17 @@
        "002/003"
       ],
       [
+       "6|Benefícios (VT, VR e saúde)",
+       "31/12/2026",
+       -325,
+       "KARINE MACIEL VITOR RODRIGUES",
+       "81988085617",
+       "",
+       "",
+       "26/11/2026",
+       "001/001"
+      ],
+      [
        "8|Sistemas",
        "31/12/2026",
        -600,
@@ -143245,17 +144389,6 @@
        "",
        "",
        "15/12/2026",
-       "001/001"
-      ],
-      [
-       "8|Telefonia e internet",
-       "14/12/2026",
-       -119.96,
-       "TIM S A",
-       "",
-       "",
-       "",
-       "20/12/2026",
        "001/001"
       ],
       [
