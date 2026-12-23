@@ -20,7 +20,7 @@ from gera_painel import CSS, D
 GRUPOS = ['2', '3', '4', '5', '6', '7', '8', '9', '14', '10']
 # o lado do CAIXA precisa dos grupos que a competencia nao usa: recebimento,
 # investimento, financiamento e as neutras entram na projecao da diretoria.
-GRUPOS_CX = GRUPOS + ['1', '11', '12', '13', 'CC', 'OR', 'NEUTRO']
+GRUPOS_CX = GRUPOS + ['1', '11', '12', '15', '13', 'CC', 'OR', 'NEUTRO']
 
 # Orcamento da diretoria — "Orcamento_DRE_FC_Projetado_YO_Boldro_DFC_Semanal",
 # abas "Simulacao DRE" (o mes tipico) e "Projecao Caixa" (o faturamento mes a
@@ -436,7 +436,7 @@ function orcReal(){
   comuns.forEach(function(m){
    var o=(L[r[1]]||{})[m];
    var re = r[1]==='saldo_fim' ? saldoFim(m)
-          : r[1]==='ger_final' ? realCx(m,['1','OR','3','4','5','6','7','8','9','14','11','12','13','CC','NEUTRO','2','10'])
+          : r[1]==='ger_final' ? realCx(m,['1','OR','3','4','5','6','7','8','9','14','11','12','15','13','CC','NEUTRO','2','10'])
           : realCx(m,r[2]);
    if(o===undefined||o===null){h+='<td class="n">—</td><td class="n">'+brl(re)+'</td><td class="n">—</td>';return}
    if(r[2]&&!r[2].length){h+='<td class="n">'+brl(o)+'</td><td class="n">—</td><td class="n">—</td>';return}

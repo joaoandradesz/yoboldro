@@ -51,7 +51,8 @@
   "CC": "Transferência entre empresas do grupo",
   "OR": "Outros recebimentos (reembolso e rateio)",
   "NEUTRO": "Movimentações neutras",
-  "NAO MAPEADA": "Sem classificação"
+  "NAO MAPEADA": "Sem classificação",
+  "15": "Entradas não operacionais"
  },
  "premissas": {
   "ponto_equilibrio": 1050000,
@@ -135790,7 +135791,7 @@
     },
     "2026-11": {
      "grupos": {
-      "12": 336114.96,
+      "12": -13885.04,
       "OR": 217.94,
       "8": -44961.06,
       "6": -54651.450000000004,
@@ -135801,10 +135802,10 @@
       "2": -344.85,
       "4": -21802.9,
       "9": -1500.0,
-      "13": -23.58
+      "13": -23.58,
+      "15": 350000.0
      },
      "contas": {
-      "12|Patrocínio": 350000.0,
       "OR|Devolução de Pagamento Indevido / A maior": 217.94,
       "8|Sistemas": -3718.2,
       "6|Uniformes, EPI e exames": -536.71,
@@ -135847,10 +135848,10 @@
       "6|Passagens aéreas da equipe": -11235.93,
       "13|Pagamento indevido / a maior": -23.58,
       "5|Material de manutenção": -633.94,
-      "4|Frete de insumos de alimentos e bebidas": -644.9599999999999
+      "4|Frete de insumos de alimentos e bebidas": -644.9599999999999,
+      "15|Patrocínio": 350000.0
      },
      "lanc": {
-      "12|Patrocínio": 1,
       "OR|Devolução de Pagamento Indevido / A maior": 1,
       "8|Sistemas": 5,
       "6|Uniformes, EPI e exames": 2,
@@ -135893,7 +135894,8 @@
       "6|Passagens aéreas da equipe": 1,
       "13|Pagamento indevido / a maior": 1,
       "5|Material de manutenção": 2,
-      "4|Frete de insumos de alimentos e bebidas": 4
+      "4|Frete de insumos de alimentos e bebidas": 4,
+      "15|Patrocínio": 1
      },
      "familias": {
       "bar": -1040.0,
@@ -135902,7 +135904,7 @@
      },
      "itens": [
       [
-       "12|Patrocínio",
+       "15|Patrocínio",
        "03/11/2026",
        350000,
        "AMBEV S.A.",
@@ -189991,7 +189993,7 @@
       "5": -46285.75000000001,
       "11": -198955.39999999997,
       "7": -31486.91,
-      "12": 336114.96,
+      "12": -13885.04,
       "8": -16885.469999999998,
       "3": -38.66,
       "13": -188.17,
@@ -190001,7 +190003,8 @@
       "4": -1757.94,
       "OR": 217.94,
       "9": -1500.0,
-      "IR": -3.43
+      "IR": -3.43,
+      "15": 350000.0
      },
      "contas": {
       "6|Benefícios (VT, VR e saúde)": -1719.8,
@@ -190010,7 +190013,6 @@
       "11|Obras e reformas": -77341.79999999999,
       "7|Arrendamento e aluguel do ponto": -25000.0,
       "11|Frete de materiais de operação": -41170.979999999996,
-      "12|Patrocínio": 350000.0,
       "6|Passagens aéreas da equipe": -9680.46,
       "8|Telefonia e internet": -2025.16,
       "8|Sistemas": -3683.8999999999996,
@@ -190055,7 +190057,8 @@
       "10|Rendimentos de aplicações": 19.71,
       "10|IOF": -5.56,
       "IR|IRPJ": -3.43,
-      "5|Material de manutenção": -716.6600000000001
+      "5|Material de manutenção": -716.6600000000001,
+      "15|Patrocínio": 350000.0
      },
      "lanc": {
       "6|Benefícios (VT, VR e saúde)": 4,
@@ -190064,7 +190067,6 @@
       "11|Obras e reformas": 7,
       "7|Arrendamento e aluguel do ponto": 1,
       "11|Frete de materiais de operação": 10,
-      "12|Patrocínio": 1,
       "6|Passagens aéreas da equipe": 1,
       "8|Telefonia e internet": 2,
       "8|Sistemas": 5,
@@ -190109,7 +190111,8 @@
       "10|Rendimentos de aplicações": 1,
       "10|IOF": 1,
       "IR|IRPJ": 1,
-      "5|Material de manutenção": 3
+      "5|Material de manutenção": 3,
+      "15|Patrocínio": 1
      },
      "familias": {
       "bar": -1040.0,
@@ -190228,7 +190231,7 @@
        ""
       ],
       [
-       "12|Patrocínio",
+       "15|Patrocínio",
        "03/11/2026",
        350000,
        "AMBEV S.A.",

@@ -60,10 +60,11 @@ BLOCOS_DRE = [
     ('*LUCRO LIQUIDO', ['FAT', '2', '3', '4', '5', '6', '7', '8', '9', '14', '10', 'IR']),
     ('(-) Investimentos (capex)', ['11']),
     ('(+-) Financiamento', ['12']),
+    ('(+) Entradas nao operacionais', ['15']),
     ('(+) Outros recebimentos', ['OR']),
     ('(+-) Transferencias e ajustes', ['CC', 'NEUTRO', '13']),
     ('*RESULTADO APOS INVESTIMENTOS',
-     ['FAT', '2', '3', '4', '5', '6', '7', '8', '9', '14', '10', 'IR', '11', '12', 'OR',
+     ['FAT', '2', '3', '4', '5', '6', '7', '8', '9', '14', '10', 'IR', '11', '12', '15', 'OR',
       'CC', 'NEUTRO', '13']),
 ]
 GRUPOS_OP_DFC = ['1', 'OR', '2', '3', '4', '5', '6', '7', '8', '9', '14', '10', 'IR']
@@ -77,8 +78,9 @@ BLOCOS_DFC = [
     ('=GERACAO DE CAIXA OPERACIONAL', GRUPOS_OP_DFC),
     ('(-) Investimentos', ['11']),
     ('(+-) Financiamento', ['12']),
-    ('(+-) Nao operacional e transferencias', ['CC', 'NEUTRO', '13']),
-    ('*GERACAO DE CAIXA FINAL', GRUPOS_OP_DFC + ['11', '12', 'CC', 'NEUTRO', '13']),
+    ('(+) Entradas nao operacionais', ['15']),
+    ('(+-) Transferencias e ajustes', ['CC', 'NEUTRO', '13']),
+    ('*GERACAO DE CAIXA FINAL', GRUPOS_OP_DFC + ['11', '12', '15', 'CC', 'NEUTRO', '13']),
 ]
 
 # virtuais: FAT e AJC nao sao grupos da base, saem de fatDe()
@@ -246,7 +248,7 @@ def confere(D):
                              ('+LAIR', acum + ['10']),
                              ('*LUCRO LIQUIDO', acum + ['10', 'IR']),
                              ('*RESULTADO APOS INVESTIMENTOS',
-                              acum + ['10', 'IR', '11', '12', 'OR', 'CC', 'NEUTRO', '13'])]
+                              acum + ['10', 'IR', '11', '12', '15', 'OR', 'CC', 'NEUTRO', '13'])]
                     for rot, gs in casos:
                         linha = soma(D, ent, reg, mes, gs)
                         peca = sum(soma(D, ent, reg, mes, [g]) for g in gs)

@@ -1172,7 +1172,7 @@ function kpis(){
     'corre mesmo sem venda'],
    ['Queima do mês',brl(-(inv+cus)),'investimento mais estrutura',
     'no período: '+brl(-qT)],
-   ['Aporte no mês',brl(apo),'entrada de sócio','no período: '+brl(aT)],
+   ['Financiamento no mês',brl(apo),'aporte de sócio menos empréstimo pago','no período: '+brl(aT)],
    ['Receita no mês',brl(rec),'reembolso e outras receitas','não é venda de salão'],
    ['Dinheiro em caixa',brl(s.fim),parcial()&&s.fim<0?'saldo do Omie, não do banco: faltam lançamentos do mês':'conta corrente mais aplicação',
     cus&&s.fim>=0?('dá para '+(s.fim/-cus).toFixed(1).replace('.',',')+' mês de estrutura'):''],
@@ -1547,8 +1547,11 @@ var BLOCOS_DFC=[
  ['%Margem de caixa operacional · % do recebimento',GRUPOS_OP],
  ['(−) Investimentos',['11']],
  ['(±) Financiamento',['12']],
- ['(±) Não operacional e transferências',['CC','NEUTRO','13']],
- ['*GERAÇÃO DE CAIXA FINAL',GRUPOS_OP.concat(['11','12','CC','NEUTRO','13'])]
+ /* 23/12/2026 (Tiago): patrocinio e entrada nao operacional, nao financiamento.
+    A perna "Não operacional e transferências" da ponte e a soma destas duas linhas. */
+ ['(+) Entradas não operacionais',['15']],
+ ['(±) Transferências e ajustes',['CC','NEUTRO','13']],
+ ['*GERAÇÃO DE CAIXA FINAL',GRUPOS_OP.concat(['11','12','15','CC','NEUTRO','13'])]
 ];
 var BLOCOS_DRE=[
  ['Receita bruta (faturamento)',['FAT']],
@@ -1571,9 +1574,10 @@ var BLOCOS_DRE=[
  ['§ABAIXO DO EBITDA — CAPEX E NÃO OPERACIONAL',null],
  ['(−) Investimentos (capex)',['11']],
  ['(±) Financiamento',['12']],
+ ['(+) Entradas não operacionais',['15']],
  ['(+) Outros recebimentos',['OR']],
  ['(±) Transferências e ajustes',['CC','NEUTRO','13']],
- ['*RESULTADO APÓS INVESTIMENTOS',['FAT','2','3','4','5','6','7','8','9','14','10','IR','11','12','OR','CC','NEUTRO','13']],
+ ['*RESULTADO APÓS INVESTIMENTOS',['FAT','2','3','4','5','6','7','8','9','14','10','IR','11','12','15','OR','CC','NEUTRO','13']],
  /* 09/11/2026: o bloco de reconciliacao da receita saiu da DRE por decisao do
     Joao, "nao precisa ter isso na DRE". A linha do meio era um RESIDUO
     (faturamento menos grupo 1) com nome que afirmava causa — "ajuste de
@@ -1864,7 +1868,7 @@ function operacao(){
   el.innerHTML=[
    ['Investimento no mês',brl(-tI),'obra, equipamento, frete de obra e pré-operação',
     'no período todo: '+brl(-tA)],
-   ['Aporte no mês',brl(fin),'entrada de sócio','é o que banca a obra'],
+   ['Financiamento no mês',brl(fin),'aporte de sócio menos empréstimo pago',''],
    ['Estoque e insumo já comprado',brl(-cmv),'comprado antes de abrir a casa',
     'está quase todo em uma conta genérica de insumos'],
    ['Equipe já contratada',brl(-pes),'folha, diarista, alimentação e passagem',
@@ -2327,7 +2331,7 @@ addEventListener('afterprint',function(){
    duas series cobrem. Fonte: versao corrigida do Tiago, aba Projecao Caixa Acompanhamento. */
 var ORXRE=[
  ['(+) Entradas da operação','entradas',['1','OR'],1],
- ['(+) Entradas não operacionais (aporte, patrocínio)','entradas_nao_op',['12'],1],
+ ['(+) Entradas não operacionais (aporte, patrocínio)','entradas_nao_op',['12','15'],1],
  ['(–) Custos variáveis (impostos, cartão, taxa de serviço)','variaveis',['2','3'],-1],
  ['(–) Insumos e frete','insumos',['4'],-1],
  ['(–) Pessoal','pessoal',['6'],-1],
