@@ -68,6 +68,27 @@ for _m, _dt, _v, _n, _t in _det['oia']:
         if _i[0] == '6|Diarista (OIA)' and _i[1] == _dt and abs(_i[2] + _v) < .005 and _i[3] == _n:
             _i[3] = _n + ' · ' + _t
             break
+# Reclassificacao de UM titulo por decisao do cliente, na DRE e no caixa, sem tocar no
+# Omie. Aqui e nao no JSON lido: assim sobrevive a proxima leitura. Quando o CSC
+# corrigir na fonte, o titulo ja chega na conta certa e a regra nao faz nada.
+# 23/12/2026 (Tiago): os R$ 5 mil lancados como OIA sao do tempo de obra = investimento.
+for _e, _m, _v, _n, _de, _pa, _t in _det['reclass']:
+    for _reg in ('comp', 'caixa'):
+        _b = D['ents'][_e][_reg].get(_m)
+        if not _b:
+            continue
+        _i = [i for i in _b['itens'] if i[0] == _de and i[3] == _n and abs(i[2] + _v) < .005]
+        if not _i:
+            assert any(i[3] == _n and i[0] == _pa and abs(i[2] + _v) < .005 for i in _b['itens']), ('reclass sem titulo', _n, _reg)
+            continue
+        assert len(_i) == 1, ('reclass ambigua', _n, _reg)
+        _i[0][0] = _pa
+        _i[0][3] = _n + ' · ' + _t
+        for _k, _s in ((_de, 1), (_pa, -1)):
+            _b['contas'][_k] = round(_b['contas'].get(_k, 0) + _s * _v, 2)
+            _b['lanc'][_k] = _b['lanc'].get(_k, 0) - _s
+            _gk = _k.split('|')[0]
+            _b['grupos'][_gk] = round(_b['grupos'].get(_gk, 0) + _s * _v, 2)
 
 CSS = r"""
 :root{--navy:#0D0F1A;--navy2:#141726;--navy3:#1C2032;--line:#262B40;--orange:#F97316;

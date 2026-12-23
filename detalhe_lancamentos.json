@@ -1875,13 +1875,6 @@
 ],
 [
 "2026-11",
-"09/11/2026",
-5000,
-"EDMILSON DE LIMA JUNIOR",
-"Bonificação dos meses de obra da YO"
-],
-[
-"2026-11",
 "10/11/2026",
 100,
 "MARIA GORETE PEREIRA DA SILVA",
@@ -2537,6 +2530,17 @@
 75,
 "ANTONIO JOSE DA SILVA JUNIOR",
 "Cozinha · dias 28"
+]
+],
+"reclass": [
+[
+"boldro",
+"2026-11",
+5000.0,
+"EDMILSON DE LIMA JUNIOR",
+"6|Diarista (OIA)",
+"11|Obras e reformas",
+"Bonificação dos meses de obra da YO"
 ]
 ]
 }
