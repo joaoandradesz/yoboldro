@@ -90,6 +90,26 @@ for _e, _m, _v, _n, _de, _pa, _t in _det['reclass']:
             _gk = _k.split('|')[0]
             _b['grupos'][_gk] = round(_b['grupos'].get(_gk, 0) + _s * _v, 2)
 
+# 23/12/2026 (Tiago): "reposicao de utensilios - lancar como investimento". A conta
+# inteira, na DRE e no caixa, sem tocar no Omie.
+# ponytail: vale de nov/26 em diante; ago a out estao fechados e so entram por ordem
+# do Joao — basta recuar UTENS_DESDE.
+UTENS_DESDE = '2026-11'
+for _e in D['ents'].values():
+    for _reg in ('comp', 'caixa'):
+        for _m, _b in (_e.get(_reg) or {}).items():
+            _de, _pa = '5|Reposição de utensílios', '11|Reposição de utensílios'
+            if _m < UTENS_DESDE or _de not in _b['contas']:
+                continue
+            _v = _b['contas'].pop(_de)
+            _b['contas'][_pa] = _v
+            _b['lanc'][_pa] = _b['lanc'].pop(_de)
+            _b['grupos']['5'] = round(_b['grupos']['5'] - _v, 2)
+            _b['grupos']['11'] = round(_b['grupos'].get('11', 0) + _v, 2)
+            for _i in _b['itens']:
+                if _i[0] == _de:
+                    _i[0] = _pa
+
 CSS = r"""
 :root{--navy:#0D0F1A;--navy2:#141726;--navy3:#1C2032;--line:#262B40;--orange:#F97316;
  --orange-soft:#FFF7ED;--offwhite:#FAFAF7;--ink:#0D0F1A;--ink2:#374151;--g400:#9CA3AF;
