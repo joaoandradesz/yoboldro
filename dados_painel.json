@@ -44534,7 +44534,7 @@
       "7": -12846.519999999999,
       "9": -9000.0,
       "3": -95588.91999999998,
-      "2": -41448.31,
+      "2": -47706.8,
       "13": -13300.0,
       "CC": -4285.0,
       "FAT": 1142608.49
@@ -44604,7 +44604,8 @@
       "FAT|Cartão de débito": 127489.07,
       "FAT|PIX": 107355.78,
       "FAT|Dinheiro (fundo fixo)": 49367.7,
-      "FAT|Ajuste ao total do 3LM": -13883.84
+      "FAT|Ajuste ao total do 3LM": -13883.84,
+      "2|PIS": -6258.49
      },
      "lanc": {
       "1|Receita operacional (salão)": 168,
@@ -44671,7 +44672,8 @@
       "FAT|Cartão de débito": 30,
       "FAT|Dinheiro (fundo fixo)": 29,
       "FAT|PIX": 29,
-      "FAT|Ajuste ao total do 3LM": 1
+      "FAT|Ajuste ao total do 3LM": 1,
+      "2|PIS": 1
      },
      "familias": {
       "cozinha": -159374.80999999982,
@@ -49043,7 +49045,18 @@
        "SEM NF",
        "",
        "",
-       "23/12/2026",
+       "24/12/2026",
+       "002/014"
+      ],
+      [
+       "2|PIS",
+       "30/11/2026",
+       -6258.49,
+       "MINISTERIO DA FAZENDA",
+       "SEM NF",
+       "",
+       "",
+       "24/12/2026",
        "002/014"
       ],
       [
@@ -56455,7 +56468,7 @@
       "5": -109404.16,
       "11": -21913.850000000002,
       "7": -11659.8,
-      "2": -35143.85,
+      "2": -28885.36,
       "4": -261377.63999999984,
       "CC": -245867.0,
       "9": -13500.0,
@@ -56471,7 +56484,6 @@
       "7|Seguros": -1059.8,
       "8|Contabilidade, jurídico e consultorias": -27393.04,
       "2|COFINS": -28885.36,
-      "2|PIS": -6258.49,
       "11|Equipamentos e mobiliário": -9765.0,
       "4|Gelo e gases": -6127.05,
       "6|Remuneração PJ": -3500.0,
@@ -56522,7 +56534,6 @@
       "7|Seguros": 1,
       "8|Contabilidade, jurídico e consultorias": 11,
       "2|COFINS": 1,
-      "2|PIS": 1,
       "11|Equipamentos e mobiliário": 7,
       "4|Gelo e gases": 7,
       "6|Remuneração PJ": 1,
@@ -56723,17 +56734,6 @@
        "",
        "23/01/2027",
        "003/014"
-      ],
-      [
-       "2|PIS",
-       "31/12/2026",
-       -6258.49,
-       "MINISTERIO DA FAZENDA",
-       "SEM NF",
-       "",
-       "",
-       "23/12/2026",
-       "002/014"
       ],
       [
        "6|Diarista (OIA)",
