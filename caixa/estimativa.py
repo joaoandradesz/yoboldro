@@ -247,7 +247,11 @@ def receita_boldro(x, H, F):
         dow[d.weekday()].append(v)
     media = {k: sum(v) / len(v) for k, v in dow.items()}
     mref = ult.strftime('%Y-%m')
-    formas = dict(P['receita'][mref]['formas'])
+    # 24/12/2026: a abertura por forma saiu de receita[mes] e vive nas linhas FAT| da
+    # competencia do painel; o ajuste ao total do 3LM nao e forma de pagamento.
+    formas = dict(P['receita'][mref].get('formas') or
+                  {k[4:]: v for k, v in P['ents']['boldro']['comp'][mref]['contas'].items()
+                   if k.startswith('FAT|') and not k.startswith('FAT|Ajuste')})
     tot = sum(formas.values())
     cartao = sum(v for k, v in formas.items() if k.lower().startswith(('cartão', 'crédito')))
     pix = sum(v for k, v in formas.items() if 'pix' in k.lower())

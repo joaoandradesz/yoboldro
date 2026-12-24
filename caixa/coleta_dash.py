@@ -44,7 +44,10 @@ def dt(s):
 # que apareceu entre 15 e 16/10 por edicao de movimento de setembro, ainda sem
 # explicacao. Fica declarada em DIVERGE para o painel mostrar, nao ser tapada.
 # 26/11/2026, Joao: a posicao parte de 31/10 com o saldo do DFC do painel.
-ANCORA_DATA = datetime.date(2026, 10, 31)
+# 24/12/2026, Joao: ancora em 30/11, novembro conferido linha a linha contra os
+# extratos (Santander c/c 0,00; ContaMax bruto 772.367,96; Bradesco c/c 1,00;
+# Invest Facil bruto 53.799,32; Mercado Pago 85,02; GetNet zera).
+ANCORA_DATA = datetime.date(2026, 11, 30)
 # Saldo DOCUMENTADO na data da ancora, conferido em 27/10.
 #
 # Qual documento: o da APLICACAO, nao o extrato "C.C" do banco. Os dois existem
@@ -60,7 +63,7 @@ ANCORA_DATA = datetime.date(2026, 10, 31)
 # conta corrente, fecha em 142.258,66, que e o que o Omie marca.
 # 31/10: ContaMax da Boldro bruto 592.999,13 (POSICAO EM ABERTO OUTUBRO.26).
 # YO sem documento do Invest Facil em 31/10: sem conferencia de ancora.
-EXTRATO = {'boldro': 592999.13}
+EXTRATO = {'boldro': 772367.96}
 # A ancora da Boldro soma mais que o documento do banco de proposito: inclui o
 # Fundo Fixo. Isso e declarado no painel, nao escondido.
 NOTA_DIVERGE = {'boldro': 'e o Fundo Fixo - Restaurante, dinheiro em especie do '
@@ -77,11 +80,11 @@ EMP = {
         # documento do banco, e por isso entra declarado a parte.
         # Fundo Fixo FORA do saldo (Joao, 26/11/2026): vale o DFC, e o dinheiro
         # em especie so o CSC confirma. Fica como observacao, com o valor do Omie.
-        'ancora': {'Santander c/c': 0.00, 'Santander ContaMax': 592999.13,
+        'ancora': {'Santander c/c': 0.00, 'Santander ContaMax': 772367.96,
                    'Santander CDB': 0.00, 'GetNet': 0.00},
         'contas': [(2886694320, 'Santander c/c'), (2886694903, 'Santander ContaMax'),
                    (2886695824, 'Santander CDB'), (2899732241, 'GetNet')],
-        'obs': ('Fora do saldo: <b>R$ 22.234,43</b> em Fundo Fixo - Restaurante em 31/10, '
+        'obs': ('Fora do saldo: <b>R$ 13.034,00</b> em Fundo Fixo - Restaurante em 30/11, '
                 'como está no Omie. É dinheiro em espécie, sem extrato bancário: não temos '
                 'como confirmar, só o CSC, pela contagem do caixa. O saldo desta aba é o do '
                 'fluxo de caixa do painel.'),
@@ -89,8 +92,8 @@ EMP = {
     },
     'yo': {
         'nome': 'YO Noronha',
-        'ancora': {'Bradesco c/c': -7.00, 'Bradesco Invest Fácil': 92087.85,
-                   'Bradesco CDB': 0.00, 'Mercado Pago': 1215.77},
+        'ancora': {'Bradesco c/c': 1.00, 'Bradesco Invest Fácil': 53799.32,
+                   'Bradesco CDB': 0.00, 'Mercado Pago': 85.02},
         'contas': [(11806749900, 'Bradesco c/c'), (11806752455, 'Bradesco Invest Fácil'),
                    (11806755245, 'Bradesco CDB'), (11811341545, 'Mercado Pago')],
         'getnet': None,          # a YO nao tem conta de adquirente no Omie
