@@ -93,18 +93,22 @@ for _m, _dt, _v, _n, _t in _det['oia']:
 # Omie. Aqui e nao no JSON lido: assim sobrevive a proxima leitura. Quando o CSC
 # corrigir na fonte, o titulo ja chega na conta certa e a regra nao faz nada.
 # 23/12/2026 (Tiago): os R$ 5 mil lancados como OIA sao do tempo de obra = investimento.
-for _e, _m, _v, _n, _de, _pa, _t in _det['reclass']:
+# O nome casa pelo comeco (o caixa abrevia) e o 8o campo e o mes do caixa, quando o
+# pagamento saiu em outro mes. Titulos gemeos (peixe em 2x) sao uma regra para cada.
+for _e, _m, _v, _n, _de, _pa, _t, *_mc in _det['reclass']:
     for _reg in ('comp', 'caixa'):
-        _b = D['ents'][_e][_reg].get(_m)
+        _b = D['ents'][_e][_reg].get(_mc[0] if _mc and _reg == 'caixa' else _m)
         if not _b:
             continue
-        _i = [i for i in _b['itens'] if i[0] == _de and i[3] == _n and abs(i[2] + _v) < .005]
+        _i = [i for i in _b['itens'] if i[0] == _de and i[3].startswith(_n) and abs(i[2] + _v) < .005]
         if not _i:
-            assert any(i[3] == _n and i[0] == _pa and abs(i[2] + _v) < .005 for i in _b['itens']), ('reclass sem titulo', _n, _reg)
+            assert any(i[3].startswith(_n) and i[0] == _pa and abs(i[2] + _v) < .005 for i in _b['itens']), ('reclass sem titulo', _n, _reg)
             continue
-        assert len(_i) == 1, ('reclass ambigua', _n, _reg)
+        assert len(_i) <= sum(r[:6] == [_e, _m, _v, _n, _de, _pa] for r in _det['reclass']), ('reclass ambigua', _n, _reg)
         _i[0][0] = _pa
-        _i[0][3] = _n + ' · ' + _t
+        _i[0][3] = _i[0][3].split(' · ')[0].strip() + ' · ' + _t
+        if _pa.startswith('4|Prote') and 'familias' in _b:
+            _b['familias']['cozinha'] = round(_b['familias'].get('cozinha', 0) - _v, 2)
         for _k, _s in ((_de, 1), (_pa, -1)):
             _b['contas'][_k] = round(_b['contas'].get(_k, 0) + _s * _v, 2)
             _b['lanc'][_k] = _b['lanc'].get(_k, 0) - _s
@@ -158,6 +162,40 @@ for _e in D['ents'].values():
             assert abs(_b['contas'].get(_de, 0) + _v - _tot) < .005, ('utensilios', _m)
             _b['grupos']['5'] = round(_b['grupos']['5'] - _v, 2)
             _b['grupos']['11'] = round(_b['grupos'].get('11', 0) + _v, 2)
+
+# 23/12/2026 (Tiago): o "pro-labore" de 20 mil da YO sao 18 mil de pro-labore e 2 mil
+# de ajuda de custo, como ja vem separado em set e out na Boldro.
+_de, _pa = '8|Pró-labore', '8|Ajuda de custo'
+for _reg, _m in (('comp', '2026-11'), ('comp', '2026-12'), ('caixa', '2026-12')):
+    _b = D['ents']['yo'][_reg][_m]
+    for _i in [i for i in _b['itens'] if i[0] == _de and i[2] == -20000 and i[3].startswith('RENATO')]:
+        _i[2] = -18000
+        _b['itens'].append([_pa, _i[1], -2000] + _i[3:])
+        _b['contas'][_de] = round(_b['contas'][_de] + 2000, 2)
+        _b['contas'][_pa] = round(_b['contas'].get(_pa, 0) - 2000, 2)
+        _b['lanc'][_pa] = _b['lanc'].get(_pa, 0) + 1
+
+# 23/12/2026 (Tiago): CMV de nov pela saida de estoque (Movimentado_Nov26.xlsx, suprimentos).
+# As compras seguem abertas linha a linha; uma linha de ajuste leva o total para o consumo,
+# como ja se faz em ago/set. O frete fica a parte: as entradas do estoque (328.590,75)
+# batem com a compra da Boldro SEM frete (327.712,91). O estoque e um so para as duas
+# empresas: o consumo inteiro vai na Boldro e a compra da YO sai do CMV dela.
+CMV_ESTOQUE = {'2026-11': {'cozinha': 179554.27, 'bar': 141061.08, 'refeitorio': 28185.35,
+                           'uso': 23420.83, 'perdas': 5912.45}}
+_fr, _aj = '4|Frete de insumos de alimentos e bebidas', '4|Ajuste para a saída de estoque'
+for _m, _c in CMV_ESTOQUE.items():
+    _cons, _log = round(_c['cozinha'] + _c['bar'], 2), dict(_c)
+    for _e, _alvo in (('boldro', -_cons), ('yo', 0)):
+        _b = D['ents'][_e]['comp'][_m]
+        _f = _b['contas'].get(_fr, 0)
+        _v = round(_alvo - (_b['grupos']['4'] - _f), 2)
+        _log[_e] = {'compra': round(_f - _b['grupos']['4'], 2), 'frete': round(-_f, 2), 'ajuste': _v}
+        _b['contas'][_aj], _b['lanc'][_aj] = _v, 1
+        _b['grupos']['4'] = round(_alvo + _f, 2)
+        _b['itens'].append([_aj, '30/11/2026', _v, 'Saída de estoque de novembro menos a compra do mês',
+                            '', '', '', '', ''])
+    _log['cmv'] = _cons
+    D.setdefault('ajustes', {}).setdefault('cmv_estoque', {})[_m] = _log
 
 CSS = r"""
 :root{--navy:#0D0F1A;--navy2:#141726;--navy3:#1C2032;--line:#262B40;--orange:#F97316;
@@ -407,7 +445,7 @@ td.av{color:var(--g500);font-size:12px}
 .cx-fundo{position:fixed;inset:0;background:rgba(13,15,26,.45);display:none;z-index:90;
  align-items:center;justify-content:center;padding:28px}
 .cx-fundo.on{display:flex}
-.cx{background:#fff;border-radius:14px;max-width:900px;width:100%;max-height:82vh;
+.cx{background:#fff;border-radius:14px;max-width:1240px;width:100%;max-height:82vh;
  overflow:auto;box-shadow:0 24px 70px rgba(13,15,26,.3)}
 .cx-cab{display:flex;align-items:center;gap:12px;padding:18px 22px;border-bottom:1px solid var(--g200);
  position:sticky;top:0;background:#fff}
@@ -423,10 +461,12 @@ td.av{color:var(--g500);font-size:12px}
 .cx-tbl{width:100%;border-collapse:collapse;font-size:12.5px}
 .cx-tbl th{background:#F6F7F9;color:var(--g500);font-family:'Plus Jakarta Sans',sans-serif;
  font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
- padding:9px 22px;text-align:left}
+ padding:9px 9px;text-align:left}
 .cx-tbl th.r,.cx-tbl td.r{text-align:right}
-.cx-tbl td{padding:9px 22px;border-bottom:1px solid #F0F0ED}
+.cx-tbl td{padding:9px 9px;border-bottom:1px solid #F0F0ED}
 .cx-tbl td.pos{color:var(--in);font-weight:600}
+.cx-tbl td.obs{color:var(--ink2);font-size:11.5px;line-height:1.4;min-width:180px;overflow-wrap:anywhere}
+.cx-tbl td.neg,.cx-tbl td.pos{white-space:nowrap}
 .cx-tbl tr.clA td{background:#F6FBF8}
 .cx-tbl tr.clC td{color:var(--g500)}
 .pil{display:inline-block;padding:1px 7px;border-radius:9px;font-size:10px;font-weight:700}
@@ -1533,6 +1573,8 @@ function abreABC(cat){
 }
 
 /* caixa de lancamentos: clicar no numero da conta abre a lista daquele mes */
+/* a observacao e texto livre digitado no Omie: entra escapada */
+function txt(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function abreCaixa(ev,ck,mes,reg){
  if(SOCIOS)return;
  ev.stopPropagation();
@@ -1558,10 +1600,12 @@ function abreCaixa(ev,ck,mes,reg){
      a coluna simplesmente nao nasce, em vez de nascer vazia. */
   var temVenc=its.some(function(i){return i[7]});
   var temParc=its.some(function(i){return i[8]});
+  var temObs=its.some(function(i){return i[9]});
   h+='<table class="cx-tbl"><thead><tr><th>'+(reg==='comp'?'Emissão':'Pagamento')+'</th>'+
      (temVenc?'<th>Vencimento</th>':'')+(temParc?'<th>Parcela</th>':'')+
      '<th>Cliente / fornecedor</th>'+
-     '<th>Banco / conta</th><th>Documento</th><th class="r">Valor</th></tr></thead><tbody>';
+     '<th>Banco / conta</th><th>Documento</th>'+(temObs?'<th>Observação</th>':'')+
+     '<th class="r">Valor</th></tr></thead><tbody>';
   its.sort(function(a,b2){return Math.abs(b2[2])-Math.abs(a[2])}).forEach(function(i){
    var av=i[6]?' <span class="flag" title="'+i[6].replace(/"/g,'&quot;')+'">100% na competência</span>':'';
    /* "FALTA NF" e marca que o proprio CSC digita. Em venda de salao, forma de
@@ -1575,7 +1619,8 @@ function abreCaixa(ev,ck,mes,reg){
       (temVenc?('<td>'+((i[7]||'').slice(0,5)||'—')+'</td>'):'')+
       (temParc?('<td>'+(i[8]||'—')+'</td>'):'')+
       '<td>'+(i[3]||'—')+av+'</td><td>'+(i[5]||'—')+'</td>'+
-      '<td>'+cdoc+'</td><td class="r '+(i[2]<0?'neg':'pos')+'">'+mv(i[2])+'</td></tr>';
+      '<td>'+cdoc+'</td>'+(temObs?('<td class="obs">'+txt(i[9]||'—')+'</td>'):'')+
+      '<td class="r '+(i[2]<0?'neg':'pos')+'">'+mv(i[2])+'</td></tr>';
   });
   h+='</tbody></table>';
  }
@@ -1826,7 +1871,7 @@ function pintaRelatorios(){
      ms.map(function(m){return D.meses_nome[m]+' <b>'+brl(aj[m].comprado)+'</b> ('+
        pc(aj[m].comprado,soma('boldro','comp',m,['FAT'])||1)+' da receita)'}).join(' · ')+
      '. A diferença é o que foi comprado acima de '+meta+'% da receita. Sem inventário, o painel não mede '+
-     'quanto disso foi consumido — o CMV deste painel é compra pela data da nota.';
+     'quanto disso foi consumido.';
    if(ENT==='yo'){
     corpo='A YO não fatura — quem vende é a Boldró. O teto de '+meta+'% foi aplicado '+
       'à DRE da Boldró; aqui o insumo de pré-operação saiu da linha de CMV e está em '+
@@ -1848,7 +1893,7 @@ function pintaRelatorios(){
      'Nada disso toca o fluxo de caixa.';
    h='<div class="aviso nota"><h4>'+tit+'</h4><p>'+corpo+'</p></div>';
   }
-  h+=notaLimpeza();
+  h+=notaEstoque()+notaLimpeza();
   /* 26/11/2026, ressalva do Tiago (YB-03): servico e frete da operacao que o Omie
      classifica como investimento, na Boldro. Valores lidos da propria DRE. */
   if(ENT!=='yo'&&mesesDe('comp').indexOf('2026-10')>=0){
@@ -1876,6 +1921,25 @@ function pintaRelatorios(){
    prazo do fornecedor — e ele decidiu assim; entao a excecao vai DECLARADA na
    tela, com o que a casa comprou ao lado do que pagou. O painel pode divergir
    do criterio geral, mas nunca em silencio. */
+/* 23/12/2026 (Tiago): CMV pela saida de estoque. Valores de D.ajustes, nenhum a mao. */
+function notaEstoque(){
+ var CE=(D.ajustes||{}).cmv_estoque||{};
+ return mesesDe('comp').filter(function(m){return CE[m]}).map(function(m){
+  var x=CE[m], b=x.boldro, y=x.yo, n=D.meses_nome[m], p;
+  if(ENT==='yo')p='O estoque é um só e o consumo está na DRE da Boldró. A compra de insumo da YO no mês, <b>'+
+    brl(y.compra)+'</b>, sai desta linha; fica o frete de '+brl(y.frete)+'.';
+  else{
+   var fr=b.frete+(ENT==='consol'?y.frete:0), co=b.compra+(ENT==='consol'?y.compra:0);
+   p='CMV pela movimentação de estoque enviada por suprimentos: cozinha <b>'+brl(x.cozinha)+'</b> e bar <b>'+
+    brl(x.bar)+'</b>, total <b>'+brl(x.cmv)+'</b> ('+pc(x.cmv,soma('boldro','comp',m,['FAT'])||1)+
+    ' da receita). O frete de insumos, <b>'+brl(fr)+'</b>, entra à parte, e a linha soma <b>'+brl(x.cmv+fr)+
+    '</b>. A compra de insumo do mês, sem frete, foi '+brl(co)+'; as notas seguem abertas uma a uma, e a diferença está em <b>Ajuste para a saída de estoque</b>. '+
+    'O relatório também traz refeitório '+brl(x.refeitorio)+', uso e consumo '+brl(x.uso)+' e perdas '+brl(x.perdas)+
+    ', que não estão no CMV. O fluxo de caixa não muda.';
+  }
+  return '<div class="aviso nota"><h4>CMV de '+n+' pela saída de estoque</h4><p>'+p+'</p></div>';
+ }).join('');
+}
 function notaLimpeza(){
  var AJ=D.ajustes||{}, PP=(AJ.por_pagamento||{})['5|Limpeza e descartáveis'];
  if(!PP||ENT==='yo')return '';
@@ -1997,11 +2061,13 @@ function operacao(){
     o mesmo valor — dois percentuais para um numero so na mesma pagina.
     Ver 03 Padroes/painel-uma-definicao-por-metrica. */
  var base=soma(ENT,'comp',MES,['FAT'])||k.venda;
- var aj=((D.ajustes||{}).cmv||{})[MES];
+ var aj=((D.ajustes||{}).cmv||{})[MES], est=((D.ajustes||{}).cmv_estoque||{})[MES];
+ if(ENT==='yo')est=null;
  el.innerHTML=[
   ['Insumo de A&B',pc(k.cmv,base),
-   aj?(brl(k.cmv)+' lançados no mês'):(brl(k.cmv)+' de compra no mês'),
-   aj?('a compra do mês foi '+brl(aj.comprado)+' — o CMV entra a '+
+   (aj||est)?(brl(k.cmv)+' lançados no mês'):(brl(k.cmv)+' de compra no mês'),
+   est?('saída de estoque de '+brl(est.cmv)+' mais o frete de insumos')
+   :aj?('a compra do mês foi '+brl(aj.comprado)+' — o CMV entra a '+
        Math.round((D.ajustes.cmv_meta||0)*100)+'% por decisão da diretoria')
      :'a abertura por cozinha e bar entra quando o insumo deixar de vir num balde só'],
   ['Equipe',pc(k.pessoal,base),brl(k.pessoal)+' entre fixos, diaristas e PJ — o alojamento fica em custos de operação',
@@ -2035,7 +2101,8 @@ function operacao(){
   +'<p class="repnote">Soma das três famílias: <b>'+brl(tot)+'</b>. É a '+
    '<b>compra de insumo pela data da nota</b>'+(ENT==='consol'?', das duas empresas':'')+
    ', não o CMV da DRE'+(aj?(' — que está lançado a '+
-    Math.round((D.ajustes.cmv_meta||0)*100)+'% da receita, '+brl(k.cmv)+' no mês'):'')+'.</p>';
+    Math.round((D.ajustes.cmv_meta||0)*100)+'% da receita, '+brl(k.cmv)+' no mês'):est?(', que entra pela saída de estoque mais o frete, '+
+    brl(k.cmv)+' no mês'):'')+'.</p>';
 }
 
 
@@ -2665,11 +2732,19 @@ def ressalva():
             '<b>Em %s o CMV da DRE est&aacute; lan&ccedil;ado a %d%% da receita</b>, por decis&atilde;o '
             'da diretoria em 07/11/2026, e n&atilde;o pela compra do m&ecirc;s; nos demais meses entra a compra. %s. '
             'A diferen&ccedil;a &eacute; o que foi comprado acima de %d%% da receita; sem invent&aacute;rio, '
-            'o painel n&atilde;o mede quanto disso foi consumido. O CMV deste painel &eacute; <b>compra pela data da nota</b>. O ajuste aparece como '
+            'o painel n&atilde;o mede quanto disso foi consumido. O ajuste aparece como '
             'linha pr&oacute;pria dentro do CMV, clic&aacute;vel, e n&atilde;o toca o fluxo de caixa. '
             % (' e '.join(D['meses_nome'][m] for m in sorted(cmv)), teto, linhas, teto))
     else:
         bloco_cmv = ''
+
+    for m, x in sorted((aju.get('cmv_estoque') or {}).items()):
+        fr = x['boldro']['frete'] + x['yo']['frete']
+        bloco_cmv += ('<b>Em %s o CMV &eacute; a sa&iacute;da de estoque</b> informada por suprimentos: %s de cozinha e %s de '
+                      'bar, mais %s de frete de insumos. A linha "Ajuste para a sa&iacute;da de estoque" leva a compra do '
+                      'm&ecirc;s a esse valor. Refeit&oacute;rio, uso e consumo e perdas do mesmo relat&oacute;rio (%s) n&atilde;o est&atilde;o no CMV. '
+                      % (D['meses_nome'][m], brlpt(x['cozinha']), brlpt(x['bar']), brlpt(fr),
+                         brlpt(x['refeitorio'] + x['uso'] + x['perdas'])))
 
     # IRPJ/CSLL: so o que esta na base
     ir = soma(ult, ['IR'])
@@ -3011,7 +3086,8 @@ def pagina(socios=False):
         SEC_AUD + SEC_ANO,
         '',
         ressalva(),
-        json.dumps(sem_itens(D) if socios else D, ensure_ascii=False),
+        # '</' dentro de texto livre (observacao) fecharia o <script>
+        json.dumps(sem_itens(D) if socios else D, ensure_ascii=False).replace('</', '<\\/'),
         'true' if socios else 'false',
         LOGO_W,
         JS)
