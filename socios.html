@@ -1550,7 +1550,7 @@ function abreCaixa(ev,ck,mes,reg){
    h+='<tr'+(i[6]?' class="flagged"':'')+'><td>'+i[1].slice(0,5)+'</td>'+
       (temVenc?('<td>'+((i[7]||'').slice(0,5)||'—')+'</td>'):'')+
       (temParc?('<td>'+(i[8]||'—')+'</td>'):'')+
-      '<td>'+(i[3]||'—')+av+'</td><td>'+(i[5]||'—')+'</td>'+
+      '<td>'+(i[3]||'—')+av+'</td><td>'+(i[5]||'—').replace(/^Santander$/,'Santander c/c')+'</td>'+
       '<td>'+cdoc+'</td>'+(temObs?('<td class="obs">'+txt(i[9]||'—')+'</td>'):'')+
       '<td class="r '+(i[2]<0?'neg':'pos')+'">'+mv(i[2])+'</td></tr>';
   });
