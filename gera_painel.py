@@ -55,6 +55,17 @@ for _f in _det['cartao_yo']:
         _b = D['ents']['yo'][_reg].get(_m)
         if not _b:
             continue
+        # desde 23/12/2026 a fatura de 01/10 vem do Omie ja dividida entre passagens e o resto:
+        # junta de novo para abrir compra a compra
+        _q = _f.get('oper')
+        for _j in [i for i in _b['itens'] if _q and i[0] == _q['cat'] and abs(i[2] + _q['total']) < .005 and 'BRADESCO' in i[3]]:
+            _k = next(i for i in _b['itens'] if i[0] == _f['cat'] and abs(i[2] + _f['total'] - _q['total']) < .005 and 'BRADESCO' in i[3])
+            _b['itens'] = [i for i in _b['itens'] if i is not _j]
+            _k[2] = -_f['total']
+            for _c, _s in ((_q['cat'], 1), (_f['cat'], -1)):
+                _b['contas'][_c] = round(_b['contas'][_c] + _s * _q['total'], 2)
+                _b['grupos'][_c.split('|')[0]] = round(_b['grupos'][_c.split('|')[0]] + _s * _q['total'], 2)
+            _b['lanc'][_q['cat']] -= 1
         _i = [n for n, i in enumerate(_b['itens']) if i[0] == _f['cat'] and abs(i[2] + _f['total']) < .005
               and 'BRADESCO' in i[3]]
         assert len(_i) == 1, ('fatura do cartao nao achada', _f['fatura'], _f['cat'], _reg, _m)
@@ -89,8 +100,8 @@ for _m, _dt, _v, _n, _t in _det['oia']:
         if _i[0] == '6|Diarista (OIA)' and _i[1] == _dt and abs(_i[2] + _v) < .005 and _i[3] == _n:
             _i[3] = _n + ' · ' + _t
             break
-# Reclassificacao de UM titulo por decisao do cliente, na DRE e no caixa, sem tocar no
-# Omie. Aqui e nao no JSON lido: assim sobrevive a proxima leitura. Quando o CSC
+# Reclassificacao de UM titulo por decisao do cliente, na DRE e no caixa. O Omie foi
+# corrigido em 23/12/2026 a noite (omie-boldro/fonte_tiago_23-12.py). Aqui e nao no JSON lido: assim sobrevive a proxima leitura. Quando o CSC
 # corrigir na fonte, o titulo ja chega na conta certa e a regra nao faz nada.
 # 23/12/2026 (Tiago): os R$ 5 mil lancados como OIA sao do tempo de obra = investimento.
 # O nome casa pelo comeco (o caixa abrevia) e o 8o campo e o mes do caixa, quando o
@@ -126,7 +137,8 @@ for _i in [i for i in _o['itens'] if i[1] == '12/11/2026' and i[2] == -890.4 and
     for _b, _s in ((_o, -1), (_d, 1)):
         _b['contas'][_i[0]] = round(_b['contas'].get(_i[0], 0) + _s * _i[2], 2)
         _b['lanc'][_i[0]] = _b['lanc'].get(_i[0], 0) + _s
-        _b['grupos']['5'] = round(_b['grupos']['5'] + _s * _i[2], 2)
+        _gk = _i[0].split('|')[0]
+        _b['grupos'][_gk] = round(_b['grupos'].get(_gk, 0) + _s * _i[2], 2)
 
 # 23/12/2026 (Tiago): "reposicao de utensilios - lancar como investimento". Na DRE e
 # no caixa, sem tocar no Omie. O Joao mandou conferir compra a compra: de ago a out so
@@ -146,6 +158,9 @@ for _e in D['ents'].values():
             for _i in _b['itens']:
                 if _i[0] == _de and (_i[1], _i[2]) not in UTENS_CUSTO:
                     _fica = next((v for k, v in UTENS_PARTE.items() if _i[4].startswith(k)), 0)
+                    if _fica == _i[2]:      # o Omie ja trouxe so os contentores
+                        _novos.append(_i)
+                        continue
                     if _fica:
                         _novos.append(_i[:2] + [_fica] + _i[3:])
                         _i[2] = round(_i[2] - _fica, 2)
@@ -2755,10 +2770,10 @@ def ressalva():
                 'N&atilde;o h&aacute; provis&atilde;o calculada por al&iacute;quota presumida: o painel s&oacute; mostra '
                 'tributo que existe como t&iacute;tulo. '
                 % (D['meses_nome'][ult], brlpt(-ir))) if ir else (
-                '<b>%s n&atilde;o tem IRPJ nem CSLL no Omie.</b> A COFINS do m&ecirc;s (R$ 28.885,36) &eacute; a previs&atilde;o '
-                'cadastrada com o valor de setembro, e o PIS previsto (R$ 6.258,49) est&aacute; com data de dezembro: as guias '
-                'do m&ecirc;s ainda n&atilde;o chegaram. '
-                % D['meses_nome'][ult].capitalize())
+                '<b>%s n&atilde;o tem IRPJ nem CSLL no Omie.</b> PIS (%s) e COFINS (%s) do m&ecirc;s s&atilde;o os das guias '
+                'lan&ccedil;adas no Omie, com vencimento em 24/12/2026. '
+                % (D['meses_nome'][ult].capitalize(), brlpt(-D['ents']['boldro']['comp'][ult]['contas']['2|PIS']),
+                   brlpt(-D['ents']['boldro']['comp'][ult]['contas']['2|COFINS'])))
 
     # outubro no caixa: a populacao que a COLUNA mostra, nao a da conciliacao
     fora = [m for m in D['meses'] if m in (D.get('sem_dre') or [])]

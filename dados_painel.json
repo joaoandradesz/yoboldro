@@ -47474,7 +47474,7 @@
       "7": -12846.519999999999,
       "9": -9000.0,
       "3": -95588.91999999998,
-      "2": -47706.8,
+      "2": -49091.09,
       "13": -13300.0,
       "CC": -4285.0,
       "FAT": 1142608.49
@@ -47517,7 +47517,7 @@
       "6|Passagens aéreas da equipe": -1270.0,
       "6|Alimentação de colaboradores": -15721.940000000002,
       "5|Energia elétrica": -4056.95,
-      "2|COFINS": -28885.36,
+      "2|COFINS": -30023.57,
       "6|Remuneração PJ": -17883.64,
       "11|Prestadores de servicos gerais": -1800.0,
       "5|Água e esgoto": -3102.56,
@@ -47545,7 +47545,7 @@
       "FAT|PIX": 107355.78,
       "FAT|Dinheiro (fundo fixo)": 49367.7,
       "FAT|Ajuste ao total do 3LM": -13883.84,
-      "2|PIS": -6258.49
+      "2|PIS": -6504.57
      },
      "lanc": {
       "1|Receita operacional (salão)": 168,
@@ -52376,26 +52376,26 @@
       [
        "2|COFINS",
        "30/11/2026",
-       -28885.36,
+       -30023.57,
        "MINISTERIO DA FAZENDA",
        "SEM NF",
        "",
        "",
        "24/12/2026",
        "002/014",
-       ""
+       "RECEITA FEDERAL - COFINS COMP 11/2026"
       ],
       [
        "2|PIS",
        "30/11/2026",
-       -6258.49,
+       -6504.57,
        "MINISTERIO DA FAZENDA",
        "SEM NF",
        "",
        "",
        "24/12/2026",
        "002/014",
-       ""
+       "RECEITA FEDERAL - PIS COMP 11/2026"
       ],
       [
        "11|Equipamentos e mobiliário",
