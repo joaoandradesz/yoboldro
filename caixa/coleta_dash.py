@@ -312,7 +312,9 @@ if __name__ == '__main__':
                       'omie-boldro', 'backtest.json')
     if os.path.exists(bt):
         D['backtest'] = json.load(open(bt))
-    json.dump(D, open(os.path.join(AQUI, 'dados_caixa.json'), 'w'), ensure_ascii=False)
+    sys.path.insert(0, os.path.dirname(AQUI))
+    from mascara import mascara            # repositorio publico: sem CPF, telefone ou e-mail
+    json.dump(mascara(D), open(os.path.join(AQUI, 'dados_caixa.json'), 'w'), ensure_ascii=False)
     f = (lambda v: format(R2(v), ',.2f').replace(',', '@').replace('.', ',').replace('@', '.'))
     for e, x in D['ents'].items():
         s = sum(c['hoje'] for c in x['contas'])

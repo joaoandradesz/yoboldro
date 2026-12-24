@@ -13,6 +13,8 @@ Rodar:  python3 gera_painel.py
 import json
 import os
 
+from mascara import mascara
+
 BASE = os.path.expanduser('~/Library/Mobile Documents/com~apple~CloudDocs/Claude VS/omie-boldro')
 D = json.load(open(os.path.join(BASE, 'dados_painel.json')))
 
@@ -3102,7 +3104,7 @@ def pagina(socios=False):
         '',
         ressalva(),
         # '</' dentro de texto livre (observacao) fecharia o <script>
-        json.dumps(sem_itens(D) if socios else D, ensure_ascii=False).replace('</', '<\\/'),
+        json.dumps(mascara(sem_itens(D) if socios else D), ensure_ascii=False).replace('</', '<\\/'),
         'true' if socios else 'false',
         LOGO_W,
         JS)
@@ -3113,9 +3115,9 @@ if __name__ == '__main__':
     # a copia do JSON ao lado da pagina tem que ser a MESMA que gerou a pagina:
     # uma copia velha aqui ja me fez diffar o painel novo contra o painel novo e
     # concluir "delta zero". Escrever sempre, junto.
-    import shutil
-    shutil.copyfile(os.path.join(BASE, 'dados_painel.json'),
-                    os.path.join(d, 'dados_painel.json'))
+    # (so muda o CPF/telefone/e-mail, que saem mascarados: o repositorio e publico)
+    json.dump(mascara(json.load(open(os.path.join(BASE, 'dados_painel.json')))),
+              open(os.path.join(d, 'dados_painel.json'), 'w'), ensure_ascii=False, indent=1)
     for nome, soc in (('index.html', False), ('socios.html', True)):
         p = os.path.join(d, nome)
         open(p, 'w').write(pagina(soc))
