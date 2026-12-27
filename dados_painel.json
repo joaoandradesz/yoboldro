@@ -403,6 +403,12 @@
     "irpj": 19340.19,
     "csll": 11523.7,
     "total": 30863.89
+   },
+   "2026-11": {
+    "base": 1177910.65,
+    "irpj": 21558.21,
+    "csll": 12721.44,
+    "total": 34279.65
    }
   },
   "piscofins": {},
@@ -412,7 +418,8 @@
   },
   "base": {
    "2026-09": 962844.97,
-   "2026-10": 1067009.32
+   "2026-10": 1067009.32,
+   "2026-11": 1177910.65
   },
   "rateio_ir": [
    {
@@ -47466,7 +47473,7 @@
       "OR": 14346.74,
       "NEUTRO": 46587.6,
       "8": -36209.8,
-      "5": -130885.17,
+      "5": -128644.68,
       "4": -400152.03999999986,
       "6": -307795.77999999985,
       "11": -21340.34,
@@ -47477,7 +47484,8 @@
       "2": -49091.09,
       "13": -13300.0,
       "CC": -4285.0,
-      "FAT": 1142608.49
+      "FAT": 1142608.49,
+      "IR": -34279.65
      },
      "contas": {
       "1|Receita operacional (salão)": 1158935.7799999996,
@@ -47516,7 +47524,7 @@
       "7|Seguros": -1059.8,
       "6|Passagens aéreas da equipe": -1270.0,
       "6|Alimentação de colaboradores": -15721.940000000002,
-      "5|Energia elétrica": -4056.95,
+      "5|Energia elétrica": -1816.46,
       "2|COFINS": -30023.57,
       "6|Remuneração PJ": -17883.64,
       "11|Prestadores de servicos gerais": -1800.0,
@@ -47545,7 +47553,9 @@
       "FAT|PIX": 107355.78,
       "FAT|Dinheiro (fundo fixo)": 49367.7,
       "FAT|Ajuste ao total do 3LM": -13883.84,
-      "2|PIS": -6504.57
+      "2|PIS": -6504.57,
+      "IR|IRPJ e adicional de 10% (provisão)": -21558.21,
+      "IR|CSLL (provisão)": -12721.44
      },
      "lanc": {
       "1|Receita operacional (salão)": 168,
@@ -47584,7 +47594,7 @@
       "7|Seguros": 1,
       "6|Passagens aéreas da equipe": 2,
       "6|Alimentação de colaboradores": 11,
-      "5|Energia elétrica": 2,
+      "5|Energia elétrica": 1,
       "2|COFINS": 1,
       "6|Remuneração PJ": 2,
       "11|Prestadores de servicos gerais": 4,
@@ -47613,7 +47623,9 @@
       "FAT|Dinheiro (fundo fixo)": 29,
       "FAT|PIX": 29,
       "FAT|Ajuste ao total do 3LM": 1,
-      "2|PIS": 1
+      "2|PIS": 1,
+      "IR|IRPJ e adicional de 10% (provisão)": 1,
+      "IR|CSLL (provisão)": 1
      },
      "familias": {
       "cozinha": -172562.80999999982,
@@ -52432,18 +52444,6 @@
        "05/12/2026",
        "001/013",
        "JOSE FORTUNATO DA COSTA - JARDINEIRO - RARTEIO COM TOPAZIO 1.000,00 PARA CADA COMP 11/2026"
-      ],
-      [
-       "5|Energia elétrica",
-       "12/11/2026",
-       -2240.49,
-       "NEOENERGIA S.A",
-       "",
-       "Santander",
-       "",
-       "22/12/2026",
-       "001/013",
-       "CELPE - NEOENERGIA EM NOME DE CICERO VITAL NUNES [CPF] - NF 441522541 - COD 7008545388 ALOJAMENTO YO - COMP 12/2026"
       ],
       [
        "5|Água e esgoto",
@@ -60355,6 +60355,30 @@
        "04/01/2027",
        "003/003",
        "CARAPITANGA PESCADOS DO BRASIL - NF0184511 - PROTEINA - PARC 3.3"
+      ],
+      [
+       "IR|IRPJ e adicional de 10% (provisão)",
+       "30/11/2026",
+       -21558.21,
+       "Diretoria",
+       "AJUSTE",
+       "",
+       "Provisão, não é guia: lucro presumido, 8% para IRPJ e 12% para CSLL sobre a receita total de R$ 1.177.910,65 do demonstrativo da contabilidade.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "IR|CSLL (provisão)",
+       "30/11/2026",
+       -12721.44,
+       "Diretoria",
+       "AJUSTE",
+       "",
+       "Provisão, não é guia: lucro presumido, 8% para IRPJ e 12% para CSLL sobre a receita total de R$ 1.177.910,65 do demonstrativo da contabilidade.",
+       "",
+       "",
+       ""
       ]
      ],
      "fat": {
@@ -60400,7 +60424,7 @@
      "grupos": {
       "8": -40870.93,
       "6": -121377.52000000002,
-      "5": -109404.16,
+      "5": -111644.65,
       "11": -21913.850000000002,
       "7": -11659.8,
       "2": -35143.85,
@@ -60424,7 +60448,7 @@
       "6|Remuneração PJ": -3500.0,
       "11|Prestadores de servicos gerais": -9597.2,
       "7|Outros aluguéis": -10600.0,
-      "5|Energia elétrica": -971.07,
+      "5|Energia elétrica": -3211.56,
       "5|Água e esgoto": -1408.68,
       "5|Transporte, veículo e combustível": -5346.0,
       "8|Ajuda de custo": -2000.0,
@@ -60475,7 +60499,7 @@
       "6|Remuneração PJ": 1,
       "11|Prestadores de servicos gerais": 13,
       "7|Outros aluguéis": 1,
-      "5|Energia elétrica": 1,
+      "5|Energia elétrica": 2,
       "5|Água e esgoto": 1,
       "5|Transporte, veículo e combustível": 4,
       "8|Ajuda de custo": 1,
@@ -65749,6 +65773,18 @@
        "",
        "",
        "ADHFLEX EMBALAGENS FLEXIVEIS - NF001980 - SACOLAS | PAGAMENTO DE BOLETO OUTROS BANCOS ADHFLEX EMBALAGENS FLEXIV"
+      ],
+      [
+       "5|Energia elétrica",
+       "31/12/2026",
+       -2240.49,
+       "NEOENERGIA S.A",
+       "",
+       "Santander",
+       "",
+       "22/12/2026",
+       "001/013",
+       "CELPE - NEOENERGIA EM NOME DE CICERO VITAL NUNES [CPF] - NF 441522541 - COD 7008545388 ALOJAMENTO YO - COMP 12/2026"
       ]
      ]
     }

@@ -2768,13 +2768,11 @@ def ressalva():
 
     # IRPJ/CSLL: so o que esta na base
     ir = soma(ult, ['IR'])
-    bloco_ir = ('<b>IRPJ e CSLL de %s somam %s</b> e entram abaixo do EBITDA, entre o LAIR '
-                'e o lucro l&iacute;quido — imposto sobre o lucro n&atilde;o &eacute; dedu&ccedil;&atilde;o de venda. '
-                'S&atilde;o t&iacute;tulos lan&ccedil;ados pelo CSC em 06/11/2026, com compet&ecirc;ncia declarada '
-                'na observa&ccedil;&atilde;o, e estavam <b>em aberto</b> na leitura desta p&aacute;gina. '
-                'N&atilde;o h&aacute; provis&atilde;o calculada por al&iacute;quota presumida: o painel s&oacute; mostra '
-                'tributo que existe como t&iacute;tulo. '
-                % (D['meses_nome'][ult], brlpt(-ir))) if ir else (
+    bloco_ir = ('<b>IRPJ e CSLL de %s somam %s e s&atilde;o provis&atilde;o</b>, n&atilde;o guia: lucro presumido, '
+                '8%% para IRPJ e 12%% para CSLL sobre a receita total de %s do demonstrativo da contabilidade. '
+                'O valor fecha com a apura&ccedil;&atilde;o do trimestre. Entram abaixo do EBITDA, entre o LAIR e o '
+                'lucro l&iacute;quido. '
+                % (D['meses_nome'][ult], brlpt(-ir), brlpt(aju['ir'][ult]['base']))) if ir else (
                 '<b>%s n&atilde;o tem IRPJ nem CSLL no Omie.</b> PIS (%s) e COFINS (%s) do m&ecirc;s s&atilde;o os das guias '
                 'lan&ccedil;adas no Omie, com vencimento em 24/12/2026. '
                 % (D['meses_nome'][ult].capitalize(), brlpt(-D['ents']['boldro']['comp'][ult]['contas']['2|PIS']),
