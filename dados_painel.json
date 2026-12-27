@@ -47467,7 +47467,7 @@
       "NEUTRO": 46587.6,
       "8": -36209.8,
       "5": -130885.17,
-      "4": -386964.03999999986,
+      "4": -400152.03999999986,
       "6": -307795.77999999985,
       "11": -21340.34,
       "14": -67955.6,
@@ -47486,7 +47486,7 @@
       "OR|Devolução de Pagamento Indevido / A maior": 13300.0,
       "8|Sistemas": -4012.8900000000003,
       "5|Transporte, veículo e combustível": -6218.0,
-      "4|Proteínas (carnes e frutos do mar)": -108852.61,
+      "4|Proteínas (carnes e frutos do mar)": -122040.61,
       "5|Limpeza e descartáveis": -19115.59,
       "4|Bebidas não alcoólicas": -16065.610000000002,
       "4|Bebidas alcoólicas": -128461.32999999999,
@@ -47554,7 +47554,7 @@
       "OR|Devolução de Pagamento Indevido / A maior": 1,
       "8|Sistemas": 4,
       "5|Transporte, veículo e combustível": 13,
-      "4|Proteínas (carnes e frutos do mar)": 44,
+      "4|Proteínas (carnes e frutos do mar)": 47,
       "5|Limpeza e descartáveis": 14,
       "4|Bebidas não alcoólicas": 24,
       "4|Bebidas alcoólicas": 39,
@@ -47616,7 +47616,7 @@
       "2|PIS": 1
      },
      "familias": {
-      "cozinha": -159374.80999999982,
+      "cozinha": -172562.80999999982,
       "bar": -157033.43999999992,
       "comum": -70555.78999999998
      },
@@ -60319,6 +60319,42 @@
        "",
        "",
        "SWELL DISTRIBUIDORA ATACADISTA DE PRODUTOS ALIMENTICIOS E CONGENERES LTDA - NF029589 - MATERIAL DE LIMPEZA | PAGAMENTO DE BOLETO OUTROS BANCOS SWELL DISTRIBUIDORA A P A"
+      ],
+      [
+       "4|Proteínas (carnes e frutos do mar)",
+       "27/11/2026",
+       -4396,
+       "CARAPITANGA INDUSTRIA DE PESCADOS DO BRASIL LT",
+       "000184511/1",
+       "Em aberto",
+       "",
+       "18/12/2026",
+       "001/003",
+       "CARAPITANGA PESCADOS DO BRASIL - NF0184511 - PROTEINA - PARC 1.3"
+      ],
+      [
+       "4|Proteínas (carnes e frutos do mar)",
+       "27/11/2026",
+       -4396,
+       "CARAPITANGA INDUSTRIA DE PESCADOS DO BRASIL LT",
+       "000184511/2",
+       "Em aberto",
+       "",
+       "28/12/2026",
+       "002/003",
+       "CARAPITANGA PESCADOS DO BRASIL - NF0184511 - PROTEINA - PARC 1.3"
+      ],
+      [
+       "4|Proteínas (carnes e frutos do mar)",
+       "27/11/2026",
+       -4396,
+       "CARAPITANGA INDUSTRIA DE PESCADOS DO BRASIL LT",
+       "000184511/3",
+       "Em aberto",
+       "",
+       "04/01/2027",
+       "003/003",
+       "CARAPITANGA PESCADOS DO BRASIL - NF0184511 - PROTEINA - PARC 3.3"
       ]
      ],
      "fat": {
