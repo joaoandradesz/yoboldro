@@ -115,6 +115,9 @@ for _e, _m, _v, _n, _de, _pa, _t, *_mc in _det['reclass']:
             continue
         _i = [i for i in _b['itens'] if i[0] == _de and i[3].startswith(_n) and abs(i[2] + _v) < .005]
         if not _i:
+            # mes lido so em parte: o pagamento pode ainda nao estar no caixa
+            if _reg == 'caixa' and _m == D['meses'][-1] and D.get('leitura_parcial'):
+                continue
             assert any(i[3].startswith(_n) and i[0] == _pa and abs(i[2] + _v) < .005 for i in _b['itens']), ('reclass sem titulo', _n, _reg)
             continue
         assert len(_i) <= sum(r[:6] == [_e, _m, _v, _n, _de, _pa] for r in _det['reclass']), ('reclass ambigua', _n, _reg)
