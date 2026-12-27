@@ -768,7 +768,8 @@ LOGO_W = _b64.b64encode(open(os.path.join(os.path.dirname(os.path.abspath(__file
                                           'caixa', 'logo-branca.png'), 'rb').read()).decode()
 
 JS = r"""
-var ENT=(typeof ENT0!=='undefined'?ENT0:'consol'), MES=(D.meses.filter(function(m){return (D.parciais||[]).indexOf(m)<0}).slice(-1)[0]||D.meses[D.meses.length-1]), REG='caixa';
+/* 27/12/2026, Joao: o painel abre no "Todos" (periodo inteiro); o mes se escolhe nas pilulas. */
+var ENT=(typeof ENT0!=='undefined'?ENT0:'consol'), MES='T', REG='caixa';
 var SOCIOS=(typeof SOCIOS!=='undefined')&&SOCIOS;
 function brl(v,c){c=c||0;var s=Math.abs(v).toLocaleString('pt-BR',{minimumFractionDigits:c,maximumFractionDigits:c});
  return (v<0?'−':'')+'R$ '+s}
