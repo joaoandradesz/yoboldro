@@ -48,6 +48,8 @@ body{font-family:'Inter',sans-serif;background:var(--offwhite);color:var(--ink);
 .mespills button.on{background:var(--orange);color:var(--navy);border-color:var(--orange)}
 .mespills button.parc i{font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-left:5px}
 .mespills button.parc{border-style:dashed}
+.mespills button.todos{border-color:var(--orange);color:#F0A868}
+.mespills button.todos.on{color:var(--navy)}
 .aviso-parc{background:#FEF2F2;border:1px solid #FCA5A5;color:#991B1B;border-radius:8px;padding:8px 12px;font-size:12.5px;margin:0 0 10px}
 .regsw{display:flex;align-items:center;gap:7px;margin-bottom:8px}
 .reglab{font-size:12px;color:#8A91A6}
@@ -689,6 +691,12 @@ function elim(k){return /YO Noronha|Yo - Boldr|corrente Boldr/i.test(k)}
 /* entidade virtual: consolidado soma as duas e elimina a conta corrente entre elas,
    mas só no resultado — no caixa o dinheiro passou pelos dois bancos */
 function bloco(ent,reg,mes){
+ if(mes==='T'){var t={grupos:{},contas:{},lanc:{},familias:{},itens:[]};
+  mesesT(reg).forEach(function(m){var b=bloco(ent,reg,m);
+   ['grupos','contas','lanc','familias'].forEach(function(f){var x=b[f]||{};
+    Object.keys(x).forEach(function(k){t[f][k]=(t[f][k]||0)+x[k]})});
+   t.itens=t.itens.concat(b.itens||[])});
+  return t}
  if(ent==='consol'){
   var o={grupos:{},contas:{},lanc:{},familias:{},itens:[]};
   ['boldro','yo'].forEach(function(e){
@@ -739,8 +747,28 @@ var JANELA=null;
 function mesesDe(reg){var ms=reg==='comp'
  ?D.meses.filter(function(m){return !semDre(m)}):D.meses;
  return JANELA?ms.filter(function(m){return JANELA[reg].indexOf(m)>=0}):ms}
+/* 27/12/2026, Joao: botao "Todos" ao lado dos meses, para voltar a ver o periodo
+   inteiro. "Todos" e o mes virtual 'T': bloco(), fatDe() e saldos() somam os meses
+   e o resto da tela le como se fosse um mes. Vai ate o ultimo mes com DRE — o mes
+   sem DRE ainda esta em carga (saldo do Omie, nao do banco) e ficaria somado como
+   fechado. E a mesma lista de meses das tabelas, entao o total bate coluna a coluna. */
+function mesesT(reg){var ult=D.meses.filter(function(m){return !semDre(m)}).slice(-1)[0];
+ return mesesDe(reg).filter(function(m){return m<=ult})}
+function comDado(reg){return mesesT(reg).filter(function(m){var b=bloco(ENT,reg,m);
+ return (b.itens||[]).length||Object.keys(b.grupos).some(function(g){return Math.abs(b.grupos[g])>=.005})})}
+function nomeT(){var ms=comDado(REG);if(!ms.length)return 'todos os meses';
+ var a=D.meses_nome[ms[0]], z=D.meses_nome[ms[ms.length-1]];
+ return a===z?a:(a.slice(-2)===z.slice(-2)?a.slice(0,3):a)+' a '+z}
+/* dias de operacao: so a partir da abertura, que antes o mes conta dias de calendario */
+function diasDe(m){if(m!=='T')return (D.dias||{})[m];
+ var t=0;mesesT('comp').forEach(function(x){if(x>=ABERTURA)t+=(D.dias||{})[x]||0});return t}
+var TODOS_MSG='Escolha um mês nas pílulas: este quadro vem de relatório mensal e não se soma de um mês para o outro.';
 function fatDe(ent,reg,mes){
  if(reg!=='comp')return null;
+ /* Todos: mes sem faturamento declarado entra pelo grupo 1, como em soma() */
+ if(mes==='T'){var tt=0,ach=false;mesesT('comp').forEach(function(m){var f=fatDe(ent,'comp',m);
+   if(f===null)tt+=bloco(ent,'comp',m).grupos['1']||0;else{tt+=f;ach=true}});
+  return ach?tt:null}
  if(ent==='consol'){
   var t=0,achou=false;
   ['boldro','yo'].forEach(function(e){
@@ -759,6 +787,11 @@ function soma(ent,reg,mes,ks){var b=bloco(ent,reg,mes),t=0;
   t+=b.grupos[k]||0});
  return t}
 function saldos(ent,mes){
+ if(mes==='T'){var ms=mesesT('caixa').filter(function(m){return saldos(ent,m)});
+  if(!ms.length)return null;
+  var o2={ini:saldos(ent,ms[0]).ini,fim:saldos(ent,ms[ms.length-1]).fim,entradas:0,saidas:0};
+  ms.forEach(function(m){var x=saldos(ent,m);o2.entradas+=x.entradas;o2.saidas+=x.saidas});
+  return o2}
  if(ent!=='consol')return ((D.ents[ent]||{}).saldos||{})[mes];
  var o=null;['boldro','yo'].forEach(function(e){var s=((D.ents[e]||{}).saldos||{})[mes];if(!s)return;
   o=o||{ini:0,fim:0,entradas:0,saidas:0};
@@ -976,6 +1009,7 @@ function vendasBloco(){
  var dia=document.getElementById('v-dia'), mix=document.getElementById('v-mix');
  if(!dia||!mix)return;
  var V=vd();
+ if(!V&&MES==='T'&&ENT!=='yo'){dia.innerHTML=mix.innerHTML='<div class="vazio"><h4>Venda por dia e curva ABC são do mês</h4><p>'+TODOS_MSG+'</p></div>';return}
  if(!V){
   var temMes=!!D.vendas;
   dia.innerHTML=mix.innerHTML='<div class="vazio"><h4>'+
@@ -1225,25 +1259,26 @@ function kpis(){
   D.meses.forEach(function(m){qT+=soma(ENT,'comp',m,['4','5','6','7','8','9','14','11']);
    iT+=soma(ENT,'comp',m,['11']);aT+=soma(ENT,'comp',m,['12'])});
   var ccq=soma(ENT,'comp',MES,['CC']);
+  var TT=MES==='T', NM=TT?'no período':'no mês', DM=TT?'do período':'do mês';
   return [
    ['Fase','Implantação','a casa ainda não fatura no CNPJ da YO',
     'a venda de salão está na Boldró'],
-   ['Investimento no mês',brl(-inv),'obra, equipamento, frete de obra e pré-operação',
-    'no período: '+brl(-iT)],
-   ['Custo de estrutura no mês',brl(-cus),'insumo, equipe, arrendamento e administrativo',
+   ['Investimento '+NM,brl(-inv),'obra, equipamento, frete de obra e pré-operação',
+    TT?'':'no período: '+brl(-iT)],
+   ['Custo de estrutura '+NM,brl(-cus),'insumo, equipe, arrendamento e administrativo',
     'corre mesmo sem venda'],
-   ['Queima do mês',brl(-(inv+cus)),'investimento mais estrutura',
-    'no período: '+brl(-qT)],
-   ['Financiamento no mês',brl(apo),'aporte de sócio menos empréstimo pago','no período: '+brl(aT)],
-   ['Receita no mês',brl(rec),'reembolso e outras receitas','não é venda de salão'],
+   ['Queima '+DM,brl(-(inv+cus)),'investimento mais estrutura',
+    TT?'':'no período: '+brl(-qT)],
+   ['Financiamento '+NM,brl(apo),'aporte de sócio menos empréstimo pago',TT?'':'no período: '+brl(aT)],
+   ['Receita '+NM,brl(rec),'reembolso e outras receitas','não é venda de salão'],
    ['Dinheiro em caixa',brl(s.fim),parcial()&&s.fim<0?'saldo do Omie, não do banco: faltam lançamentos do mês':'conta corrente mais aplicação',
-    cus&&s.fim>=0?('dá para '+(s.fim/-cus).toFixed(1).replace('.',',')+' mês de estrutura'):''],
+    !TT&&cus&&s.fim>=0?('dá para '+(s.fim/-cus).toFixed(1).replace('.',',')+' mês de estrutura'):''],
    semDre(MES)?['Resultado do mês',emC('o custo do mês ainda está entrando no Omie'),'','']
-    :['Resultado do mês',brl(soma(ENT,'comp',MES,GR_RES)),'pela DRE, sem investimento nem aporte',
+    :['Resultado '+DM,brl(soma(ENT,'comp',MES,GR_RES)),'pela DRE, sem investimento nem aporte',
       parcial(MES)?'mês parcial, ainda há lançamento a entrar':'a casa ainda não fatura neste CNPJ']
   ].map(card).join('');
  }
- var k=cozinha(MES), A=acumCozinha(), dias=(D.dias||{})[MES]||30;
+ var k=cozinha(MES), A=acumCozinha(), dias=diasDe(MES)||30, TT=MES==='T';
  var ebitda=k.venda+soma(ENT,'comp',MES,['4','5','3','6','7','8','9','14']);
  var cc=soma(ENT,'comp',MES,['CC']);
  var fixo=k.pessoal+k.ocupacao+k.adm+k.mkt+k.operacao;
@@ -1263,31 +1298,33 @@ function kpis(){
  var custoEmCarga=semDre(MES);
  return [
   semVenda?['Vendas brutas',emC('a venda do 3LM não entra na DRE enquanto o custo do mês estiver em carga — ela está na abertura da venda'),'','']
-         :['Vendas brutas',brl(bruta),'o que a casa vendeu em '+D.meses_nome[MES],
+         :['Vendas brutas',brl(bruta),'o que a casa vendeu '+(TT?'de ':'em ')+D.meses_nome[MES],
            'antes dos tributos · líquida: '+brl(k.venda)],
   semVenda?['Venda por dia',emC('depende da venda do mês'),'','']
          :MES<ABERTURA?['Venda por dia','—','a casa abriu em 18/08/2026','antes disso a YO estava em obra']
          :['Venda por dia',brl(bruta/dias),dias+' dias de operação','é o número que o salão sente'],
-  tkCard(),
+  TT?null:tkCard(),
   (semVenda||custoEmCarga)
     ?['Margem EBITDA',emC(semVenda?'depende da venda do mês'
         :'a venda do mês já está medida, mas o custo ainda está em carga: margem aqui seria elogio falso'),'','']
-    :['Margem EBITDA',pc(ebitda,bruta),brl(ebitda)+' no mês','sobre a venda bruta'+
-      (parcial(MES)?' · mês parcial, ainda há lançamento a entrar':'')],
+    :['Margem EBITDA',pc(ebitda,bruta),brl(ebitda)+(TT?' no período':' no mês'),'sobre a venda bruta'+
+      (parcial(MES)?' · mês parcial, ainda há lançamento a entrar'
+       :TT&&mesesT('comp').some(parcial)?' · inclui '+mesesT('comp').filter(parcial).map(function(m){return D.meses_nome[m]}).join(' e ')+', ainda não auditado':'')],
   ['Geração de caixa operacional',brl(gco),'entrou menos saiu na operação, pelo extrato',
-   'investimento e aporte ficam fora · caixa do mês: '+brl(s.fim-s.ini)],
-  pgtoCard(), contasCard(),
-  ['Dinheiro em caixa',brl(s.fim),parcial()&&s.fim<0?'saldo do Omie, não do banco: faltam lançamentos do mês':'no banco e no fundo fixo ao fim do mês',
-   (fixo&&MES>=ABERTURA&&s.fim>=0)?('dá para '+(s.fim/fixo).toFixed(1).replace('.',',')+' mês de casa aberta'):''],
-  turnoCard(), diaForteCard()
- ].map(card).join('')+notaEbitdaCmv();
+   'investimento e aporte ficam fora · caixa '+(TT?'do período':'do mês')+': '+brl(s.fim-s.ini)],
+  TT?null:pgtoCard(), TT?null:contasCard(),
+  ['Dinheiro em caixa',brl(s.fim),parcial()&&s.fim<0?'saldo do Omie, não do banco: faltam lançamentos do mês'
+   :'no banco e no fundo fixo ao fim '+(TT?'de '+D.meses_nome[mesesT('caixa').slice(-1)[0]]:'do mês'),
+   (!TT&&fixo&&MES>=ABERTURA&&s.fim>=0)?('dá para '+(s.fim/fixo).toFixed(1).replace('.',',')+' mês de casa aberta'):''],
+  TT?null:turnoCard(), TT?null:diaForteCard()
+ ].filter(Boolean).map(card).join('')+notaEbitdaCmv();
 }
 /* 26/11/2026, ressalva pedida pelo Tiago (dossie de auditoria v2, decisao 2):
    o ajuste de CMV a 33% fica ao lado do EBITDA, nao so no rodape. Tudo calculado
    de D.ajustes e da propria DRE da tela: nenhum valor escrito a mao. */
 function notaEbitdaCmv(){
  var aj=(D.ajustes||{}).cmv||{}, meta=Math.round(((D.ajustes||{}).cmv_meta||0)*100);
- if(ENT==='yo'||!aj[MES])return '';
+ if(ENT==='yo'||(!aj[MES]&&MES!=='T')||!Object.keys(aj).length)return '';
  var ms=Object.keys(aj).sort(), tot=0;
  ms.forEach(function(m){tot+=aj[m].ajuste});
  var per=mesesDe('comp'), eb=0;
@@ -1320,7 +1357,8 @@ function mudou(){
  var tit=document.getElementById('mudou-t');
  if(ix<1||!temDado(ENT)){
   tit.innerHTML='O que mudou <span class="light">no mês</span>';
-  el.innerHTML='<div class="vazio"><h4>'+(semDre(MES)?nm[MES]+' ainda não tem DRE':'Sem mês anterior para comparar')+'</h4><p>'+
+  el.innerHTML=MES==='T'?'<div class="vazio"><h4>A comparação é mês contra mês</h4><p>Escolha um mês nas pílulas para ver o que mudou em relação ao anterior.</p></div>'
+   :'<div class="vazio"><h4>'+(semDre(MES)?nm[MES]+' ainda não tem DRE':'Sem mês anterior para comparar')+'</h4><p>'+
    (semDre(MES)?'O custo do mês ainda está entrando no Omie. Escolha um mês fechado nas pílulas.':'A comparação é sempre com o mês imediatamente anterior.')+'</p></div>';
   return;
  }
@@ -1383,6 +1421,7 @@ function custoReceber(){
  var el=document.getElementById('tx-kpis'), tb=document.getElementById('tx-tab');
  if(!el||!tb)return;
  var T=txDe();
+ if(!T&&MES==='T'&&ENT!=='yo'){el.innerHTML='<div class="vazio"><h4>O custo de receber é do mês</h4><p>'+TODOS_MSG+'</p></div>';tb.innerHTML='';return}
  if(!T){
   el.innerHTML='<div class="vazio"><h4>'+(ENT==='yo'?'A YO não recebe de cliente'
     :'Sem extrato detalhado da adquirente em '+(D.meses_nome[MES]||'')) +'</h4><p>'+
@@ -1951,16 +1990,17 @@ function operacao(){
   var tA=0;Object.keys(ac).forEach(function(c){tA+=ac[c]});
   var fin=soma(ENT,'comp',MES,['12']), cmv=soma(ENT,'comp',MES,['4']),
       pes=soma(ENT,'comp',MES,['6']), ocu=soma(ENT,'comp',MES,['7']);
+  var TO=MES==='T', NO=TO?'no período':'no mês';
   el.innerHTML=[
-   ['Investimento no mês',brl(-tI),'obra, equipamento, frete de obra e pré-operação',
-    'no período todo: '+brl(-tA)],
-   ['Financiamento no mês',brl(fin),'aporte de sócio menos empréstimo pago',''],
+   ['Investimento '+NO,brl(-tI),'obra, equipamento, frete de obra e pré-operação',
+    TO?'':'no período todo: '+brl(-tA)],
+   ['Financiamento '+NO,brl(fin),'aporte de sócio menos empréstimo pago',''],
    ['Estoque e insumo já comprado',brl(-cmv),'comprado antes de abrir a casa',
     'está quase todo em uma conta genérica de insumos'],
    ['Equipe já contratada',brl(-pes),'folha, diarista, alimentação e passagem',
     'a casa paga equipe antes de faturar'],
    ['Arrendamento do ponto',brl(-ocu),'corre desde antes da abertura',''],
-   ['Receita no mês',brl(soma(ENT,'comp',MES,['1','OR'])),'não é venda de salão',
+   ['Receita '+NO,brl(soma(ENT,'comp',MES,['1','OR'])),'não é venda de salão',
     'são reembolsos e outras receitas']
   ].map(card).join('');
   var mx0=document.getElementById('op-mix');
@@ -1981,7 +2021,7 @@ function operacao(){
   var mxv=document.getElementById('op-mix'); if(mxv)mxv.innerHTML='';
   return;
  }
- var k=cozinha(MES), A=acumCozinha(), dias=(D.dias||{})[MES]||30;
+ var k=cozinha(MES), A=acumCozinha(), dias=diasDe(MES)||30;
  /* fixo = custo de casa aberta: NAO entra o variavel de venda, porque ele e o
     divisor do card "por dia de operacao". A sobra, sim, desconta tudo — e com
     isso ela passa a ser o MESMO EBITDA da DRE. Antes dava 20,5% contra 9,5%
@@ -1995,10 +2035,16 @@ function operacao(){
  var base=soma(ENT,'comp',MES,['FAT'])||k.venda;
  var aj=((D.ajustes||{}).cmv||{})[MES], est=((D.ajustes||{}).cmv_estoque||{})[MES];
  if(ENT==='yo')est=null;
+ /* Todos: cada mes entrou com o seu criterio de CMV, e o card diz quais */
+ var cT=MES==='T'&&ENT!=='yo'?[].concat(
+   Object.keys((D.ajustes||{}).cmv||{}).filter(function(m){return mesesT('comp').indexOf(m)>=0}).length
+    ?[Math.round(((D.ajustes||{}).cmv_meta||0)*100)+'% da receita em '+Object.keys(D.ajustes.cmv).sort().map(function(m){return D.meses_nome[m]}).join(' e ')]:[],
+   Object.keys((D.ajustes||{}).cmv_estoque||{}).filter(function(m){return mesesT('comp').indexOf(m)>=0}).length
+    ?['saída de estoque em '+Object.keys(D.ajustes.cmv_estoque).sort().map(function(m){return D.meses_nome[m]}).join(' e ')]:[]):[];
  el.innerHTML=[
   ['Insumo de A&B',pc(k.cmv,base),
-   (aj||est)?(brl(k.cmv)+' lançados no mês'):(brl(k.cmv)+' de compra no mês'),
-   est?('saída de estoque de '+brl(est.cmv)+' mais o frete de insumos')
+   MES==='T'?(brl(k.cmv)+' lançados no período'):(aj||est)?(brl(k.cmv)+' lançados no mês'):(brl(k.cmv)+' de compra no mês'),
+   cT.length?('cada mês com o seu critério: '+cT.join('; ')):est?('saída de estoque de '+brl(est.cmv)+' mais o frete de insumos')
    :aj?('a compra do mês foi '+brl(aj.comprado)+' — o CMV entra a '+
        Math.round((D.ajustes.cmv_meta||0)*100)+'% por decisão da diretoria')
      :'a abertura por cozinha e bar entra quando o insumo deixar de vir num balde só'],
@@ -2057,7 +2103,8 @@ function txPc(v){return v.toFixed(2).replace('.',',')+'%'}
 function receita(){
  var el=document.getElementById('vendas'), au=document.getElementById('rec-cruz');
  var R=D.receita&&ENT!=='yo'?D.receita[MES]:null;
- if(el&&!R)el.innerHTML='<div class="vazio"><h4>'+(ENT==='yo'?'A YO não fatura'
+ if(el&&!R&&MES==='T'&&ENT!=='yo')el.innerHTML='<div class="vazio"><h4>A composição da venda é do mês</h4><p>'+TODOS_MSG+'</p></div>';
+ else if(el&&!R)el.innerHTML='<div class="vazio"><h4>'+(ENT==='yo'?'A YO não fatura'
    :'Sem relatório de vendas de '+D.meses_nome[MES])+'</h4><p>'+
    (ENT==='yo'?'A venda de salão acontece no CNPJ da Boldró. Troque de empresa no topo.'
              :'A composição vem da extração do 3LM, que não tem API e entra por PDF.')+'</p></div>';
@@ -2465,10 +2512,11 @@ function renderOrc(){
 }
 function render(){
  var e=E();
+ D.meses_nome.T=nomeT();
  renderOrc();
  document.getElementById('heroTitle').innerHTML=temDado(ENT)
   ? (SOCIOS?'Visão dos <b>sócios</b>':(fase(ENT)==='pre_operacao'
-     ?'Implantação em <b>'+D.meses_nome[MES]+'</b>':'A casa em <b>'+D.meses_nome[MES]+'</b>'))
+     ?'Implantação '+(MES==='T'?'de':'em')+' <b>'+D.meses_nome[MES]+'</b>':'A casa '+(MES==='T'?'de':'em')+' <b>'+D.meses_nome[MES]+'</b>'))
   : '<b>'+e.nome+'</b> — aguardando carga';
  var sl=document.getElementById('selo'); if(sl)sl.textContent=D.gerado;
  document.getElementById('heroCnpj').textContent=e.nome+' · '+(e.cnpj?'CNPJ '+e.cnpj:'')+
@@ -2490,7 +2538,8 @@ function render(){
 document.getElementById('mespills').innerHTML=D.meses.map(function(m){
  return '<button data-m="'+m+'" class="'+(m===MES?'on':'')+(parcial(m)?' parc':'')+
   '" onclick="setMes(\''+m+'\')" title="'+(parcial(m)?avisoParcial():'')+'">'+
-  D.meses_nome[m]+(parcial(m)?' <i>em andamento</i>':'')+'</button>'}).join('');
+  D.meses_nome[m]+(parcial(m)?' <i>em andamento</i>':'')+'</button>'}).join('')+
+ '<button data-m="T" class="todos'+(MES==='T'?' on':'')+'" onclick="setMes(\'T\')" title="Soma dos meses até o último com DRE">Todos</button>';
 ajustaMeses();
 window.addEventListener('scroll',function(){
  var y=scrollY+90,at='geral';
