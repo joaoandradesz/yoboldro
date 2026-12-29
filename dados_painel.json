@@ -395,7 +395,7 @@
   "cmv_yo": {
    "2026-08": 90306.9,
    "2026-09": 79190.48,
-   "2026-10": 15789.1
+   "2026-10": 16016.6
   },
   "ir": {
    "2026-10": {
@@ -47472,7 +47472,7 @@
       "1": 1158935.7799999996,
       "OR": 14346.74,
       "NEUTRO": 46587.6,
-      "8": -40209.8,
+      "8": -40937.2,
       "5": -128644.68,
       "4": -397627.54,
       "6": -307795.77999999985,
@@ -47541,7 +47541,7 @@
       "11|Frete de materiais de operação": -1709.72,
       "6|Salários da operação": -68684.76000000001,
       "2|Cancelamentos e estornos": -305.87,
-      "8|Material de escritório": -843.9,
+      "8|Material de escritório": -1571.3,
       "5|Lavanderia": -700.0,
       "3|Comissões sobre vendas": -70572.61000000002,
       "11|Obras e reformas": -3200.0,
@@ -47611,7 +47611,7 @@
       "11|Frete de materiais de operação": 4,
       "6|Salários da operação": 33,
       "2|Cancelamentos e estornos": 1,
-      "8|Material de escritório": 4,
+      "8|Material de escritório": 5,
       "5|Lavanderia": 1,
       "3|Comissões sobre vendas": 42,
       "11|Obras e reformas": 3,
@@ -54754,7 +54754,7 @@
        "26/11/2026",
        -2250,
        "ISADORA PRICILA CARLOS DE ARAUJO",
-       "81 9 8130-7902",
+       "*******7902",
        "Santander",
        "",
        "26/11/2026",
@@ -60379,6 +60379,18 @@
        "01/11/2026",
        "001/001",
        "KARINA PONTES SANTOS LIMA ARAUJO | KARINA PONTES SANTOS LIMA ARAUJO - PAGAMENTO DA ASSOSSORIA DE RH DO YO PARC 4/6"
+      ],
+      [
+       "8|Material de escritório",
+       "24/11/2026",
+       -727.4,
+       "CIL COMERCIO DE INFORMATICA LTDA",
+       "000326971/1",
+       "Em aberto",
+       "",
+       "29/12/2026",
+       "001/001",
+       "CIL COMERCIO DE INFORMATICA LTDA - NF326971 - MATERIAL DE ESCRITORIO"
       ]
      ],
      "fat": {
@@ -104347,7 +104359,7 @@
        "26/11/2026",
        -2250,
        "ISADORA PRICILA CARLOS DE ARAUJO",
-       "81 9 8130-7902",
+       "*******7902",
        "Santander",
        "",
        "",
@@ -145291,7 +145303,7 @@
      "grupos": {
       "CC": 94199.0,
       "12": 200000.0,
-      "11": -270206.54,
+      "11": -271527.7,
       "8": -20905.46,
       "5": -38458.99,
       "6": -56698.53,
@@ -145312,7 +145324,7 @@
       "6|Diarista (OIA)": -2000.0,
       "CC|Adiantamento a reembolsar - saída": -5801.0,
       "7|Arrendamento e aluguel do ponto": -25000.0,
-      "11|Frete de equipamentos e obra": -17145.16,
+      "11|Frete de equipamentos e obra": -18238.82,
       "11|Frete de materiais de operação": -22806.63,
       "6|Salários da operação": -6223.0,
       "5|Água e esgoto": -7802.14,
@@ -145340,8 +145352,9 @@
       "6|FGTS e contribuições": -2645.16,
       "5|Reposição de utensílios": -7606.9,
       "5|Energia elétrica": -7704.06,
-      "4|Insumo de pré-operação fora do CMV (ver nota)": 15789.1,
-      "11|Insumo de pré-operação (vindo do CMV)": -15789.1
+      "4|Insumo de pré-operação fora do CMV (ver nota)": 16016.6,
+      "11|Insumo de pré-operação (vindo do CMV)": -16016.6,
+      "4|Frete de insumos de alimentos e bebidas": -227.5
      },
      "lanc": {
       "CC|Conta corrente Boldró - entrada": 1,
@@ -145354,7 +145367,7 @@
       "6|Diarista (OIA)": 1,
       "CC|Adiantamento a reembolsar - saída": 2,
       "7|Arrendamento e aluguel do ponto": 1,
-      "11|Frete de equipamentos e obra": 3,
+      "11|Frete de equipamentos e obra": 4,
       "11|Frete de materiais de operação": 9,
       "6|Salários da operação": 2,
       "5|Água e esgoto": 2,
@@ -145383,10 +145396,11 @@
       "5|Reposição de utensílios": 3,
       "5|Energia elétrica": 2,
       "4|Insumo de pré-operação fora do CMV (ver nota)": 1,
-      "11|Insumo de pré-operação (vindo do CMV)": 1
+      "11|Insumo de pré-operação (vindo do CMV)": 1,
+      "4|Frete de insumos de alimentos e bebidas": 1
      },
      "familias": {
-      "comum": -15519.1,
+      "comum": -15746.6,
       "cozinha": -270.0
      },
      "itens": [
@@ -147037,11 +147051,11 @@
       [
        "4|Insumo de pré-operação fora do CMV (ver nota)",
        "31/10/2026",
-       15789.1,
+       16016.6,
        "Diretoria",
        "AJUSTE",
        "",
-       "insumo comprado pela YO em 2026-10: R$ 15.789,10. Sai do CMV porque a YO nao tem receita para dividir (decisao do Joao em 27/11/2026, como em ago e set). O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
+       "insumo comprado pela YO em 2026-10: R$ 16.016,60. Sai do CMV porque a YO nao tem receita para dividir (decisao do Joao em 27/11/2026, como em ago e set). O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
        "",
        "",
        ""
@@ -147049,11 +147063,11 @@
       [
        "11|Insumo de pré-operação (vindo do CMV)",
        "31/10/2026",
-       -15789.1,
+       -16016.6,
        "Diretoria",
        "AJUSTE",
        "",
-       "insumo comprado pela YO em 2026-10: R$ 15.789,10. Sai do CMV porque a YO nao tem receita para dividir (decisao do Joao em 27/11/2026, como em ago e set). O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
+       "insumo comprado pela YO em 2026-10: R$ 16.016,60. Sai do CMV porque a YO nao tem receita para dividir (decisao do Joao em 27/11/2026, como em ago e set). O valor nao desaparece: vai para pre-operacao, abaixo do EBITDA.",
        "",
        "",
        ""
@@ -147069,6 +147083,30 @@
        "20/11/2026",
        "001/001",
        "TIM S.A. - FATURA DE PAGAMENTO: 5913176280 - PLANO DE TELEFONIA EMPRESARIAL COMP OUTUBRO 2026"
+      ],
+      [
+       "11|Frete de equipamentos e obra",
+       "15/10/2026",
+       -1093.66,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA",
+       "000103676/1",
+       "Bradesco c/c",
+       "",
+       "21/12/2026",
+       "001/001",
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA - MANIFESTO 67264 - DACTE0103676 - NF997344 HORFRAN"
+      ],
+      [
+       "4|Frete de insumos de alimentos e bebidas",
+       "25/10/2026",
+       -227.5,
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA",
+       "000105975/1",
+       "Bradesco c/c",
+       "",
+       "21/12/2026",
+       "001/001",
+       "ALEM-MAR TRANSPORTES E NAVEGACAO LTDA - MANIFESTO 67901 - INSUMOS YO"
       ]
      ]
     },
