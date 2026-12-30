@@ -90,7 +90,7 @@ def call(emp, ep, cn, param, tent=6):
             continue
         s = json.dumps(j)
         if 'MISUSE_API_PROCESS' in s:
-            m = re.search(r'Aguarde (\d+) segundos', s)
+            m = re.search(r'(?:Aguarde|novamente em) (\d+) segundos', s)
             time.sleep(int(m.group(1)) + 3 if m else 60)
             continue
         if 'REDUNDANT' in s:
