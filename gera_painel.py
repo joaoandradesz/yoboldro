@@ -1783,6 +1783,10 @@ var BLOCOS_DRE=[
     externa ja isenta o grupo 1 em SO_RECONCILIACAO. */
 ];
 
+var FRETE_CMV='4|Frete de insumos de alimentos e bebidas';
+/* as duas linhas do CMV ja aparecem ao abrir a pagina e no PDF */
+BLOCOS_DRE.forEach(function(B,i){if((B[1]||[]).join()==='4')ABERTO['comp|b'+i]=1});
+
 function matriz(reg){
  if(!temDado(ENT))return '<tr><td class="l" colspan="'+(mesesDe(reg).length+2)+'">Sem lançamento no Omie.</td></tr>';
  var MS=mesesDe(reg), bl={}, out='';
@@ -1834,10 +1838,10 @@ function matriz(reg){
                 vazia?null:k,0);
   if(vazia||!ABERTO[k])return;
   /* as contas de um grupo, ordenadas pelo peso no periodo */
-  function contasDe(g,nivel){
+  function contasDe(g,nivel,filtro){
    var contas={};
    MS.forEach(function(m){Object.keys(bl[m].contas).forEach(function(ck){
-    if(ck.split('|')[0]===g)contas[ck]=1})});
+    if(ck.split('|')[0]===g&&(!filtro||filtro(ck)))contas[ck]=1})});
    Object.keys(contas).sort(function(a,b){
     var sa=0,sb=0;MS.forEach(function(m){sa+=Math.abs(bl[m].contas[a]||0);sb+=Math.abs(bl[m].contas[b]||0)});
     return sb-sa}).forEach(function(ck){
@@ -1848,6 +1852,19 @@ function matriz(reg){
   }
   /* bloco de um grupo so: o nivel do grupo repetiria o nome do bloco, entao o
      clique vai direto para as contas. Com mais de um grupo o nivel informa. */
+  /* 30/12/2026 (Tiago/Joao): o CMV da DRE sai em duas linhas, insumo e frete. O frete
+     continua dentro do CMV; o insumo e a soma das demais contas e abre nelas. */
+  if(reg==='comp'&&gs[0]==='4'&&ENT!=='yo'){   /* na YO o ajuste de pre-operacao ja leva o frete junto */
+   var ki=k+'|insumo', semFr=function(ck){return ck!==FRETE_CMV},
+       vi=MS.map(function(m){return Object.keys(bl[m].contas).reduce(function(a,ck){
+        return a+(ck.split('|')[0]==='4'&&semFr(ck)?bl[m].contas[ck]:0)},0)}),
+       est=MS.filter(function(m){return ((D.ajustes||{}).cmv_estoque||{})[m]});
+   out+=linhaMat('Insumos de cozinha e bar'+(est.length?' <small>· saída de estoque em '+
+     est.map(function(m){return D.meses_nome[m]}).join(' e ')+'</small>':''),vi,base,'lvl1'+(ABERTO[ki]?' open':''),ki,1);
+   if(ABERTO[ki])contasDe('4',2,semFr);
+   contasDe('4',1,function(ck){return !semFr(ck)});
+   return;
+  }
   if(gs.length===1){contasDe(gs[0],1);return}
   gs.forEach(function(g){
    var vg=MS.map(function(m){return (bl[m].grupos[g]||0)});
