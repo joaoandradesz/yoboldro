@@ -688,6 +688,15 @@ td.av{color:var(--g500);font-size:12px}
  padding:5mm!important;margin:0!important;color:var(--ink)!important}
 .pdoc .pg-b .waterfall .t,.pdoc .pg-b .waterfall .h,.pdoc .pg-b .wf-x span{color:var(--ink2)!important}
 .pdoc .pg-b .waterfall svg{max-height:92mm}
+/* 30/12/2026: a folha nao depende da largura da tela de quem exporta */
+.pdoc .pg-b .mudg{display:grid!important;grid-template-columns:1fr 1fr!important;gap:7mm!important;margin:0 0 3mm!important}
+.pdoc .pg-b .pmud h4{font-size:11px!important;margin:0 0 2mm!important}
+.pdoc .pg-b .pmud .rsm-wrap{overflow:visible!important;border:none!important;margin:0!important;max-width:none!important}
+.pdoc .pg-b .pmud table.xtbl{display:table!important;width:100%!important;min-width:0!important;table-layout:fixed!important}
+.pdoc .pg-b .pmud table.xtbl th:first-child,.pdoc .pg-b .pmud table.xtbl td:first-child{width:auto!important;min-width:0!important}
+.pdoc .pg-b .pmud table.xtbl th:not(:first-child),.pdoc .pg-b .pmud table.xtbl td:not(:first-child){width:21mm!important;display:table-cell!important;text-align:right!important}
+.pdoc .pg-b .pmud>.rsm-wrap .xtbl th:last-child{width:32mm!important}
+.pdoc .pg-b .pmud .mq{font-size:6.8px!important;line-height:1.3!important;margin-top:0!important}
 .pdoc .pg-b .pz-grid{grid-template-columns:230px 1fr!important;align-items:center;gap:8mm!important}
 .pdoc .pg-b .pz-chart svg{max-height:66mm}
 .pdoc .pg-b .pz-leg{display:grid!important;grid-template-columns:1fr 1fr!important;
@@ -2400,14 +2409,16 @@ function pdocBuild(){
   var b=page(tit,sub);
   ns.forEach(function(n){ if(!b)b=page(tit,sub+' (continuação)'); b.appendChild(n);
    if(cabe(b))return;
-   var ts=[].slice.call(n.querySelectorAll('table')).filter(function(t){return t.tBodies[0]&&t.tBodies[0].rows.length>6});
+   var ts=[].slice.call(n.querySelectorAll('table')).filter(function(t){return t.tBodies[0]&&t.tBodies[0].rows.length>14});
    if(ts.length===1){ b.removeChild(n);
     if(!b.children.length){b.parentNode.remove(); b=null}
     var big=ts[0], pre=n.cloneNode(true), k=[].slice.call(n.querySelectorAll('table')).indexOf(big);
     var tp=pre.querySelectorAll('table')[k], cx=tp;
     while(cx.parentNode!==pre&&cx.parentNode.children.length===1)cx=cx.parentNode;
+    var pos=document.createElement('div');
+    if(cx.parentNode===pre&&[].some.call(pre.children,function(e){return (e.compareDocumentPosition(cx)&2)&&e.querySelector('table')||(e.compareDocumentPosition(cx)&2)&&e.matches('table')}))while(cx.nextSibling)pos.appendChild(cx.nextSibling);
     cx.remove();
-    tabela2(big,b?tit:tit,(b?sub+' (continuação)':sub),pre); b=null; return; }
+    tabela2(big,b?tit:tit,(b?sub+' (continuação)':sub),pre); if(pos.children.length)bloco(tit,sub+' (continuação)',[pos]); b=null; return; }
    if(b.children.length>1){ b.removeChild(n); b=page(tit,sub+' (continuação)'); b.appendChild(n); } });
  }
  /* tabela longa: quebra linha a linha, repetindo o cabecalho */
@@ -2534,7 +2545,7 @@ function pdocBuild(){
   ABERTO=_ab2; pinta();
  }
  /* padrao fixo: novidade entra sempre no fim (Tiago, 23/12/2026) */
- bloco('O que mudou no mês','Conta a conta, contra o mês anterior',[vz('#mudou')]);
+ bloco('O que mudou no mês','Conta a conta, contra o mês anterior',[(function(){var e=vz('#mudou');if(e)e.className='pmud';return e})()]);
 
  /* trava: folha que passar da pagina REDUZ ate caber, nunca corta.
     O piso era .52 e o piso cortava — a folha "Quando a casa vende" passava
